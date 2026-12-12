@@ -1,0 +1,931 @@
+<?xml version="1.0" encoding="utf-8"?>
+<language>
+
+	<!-- Generic -->
+	<entry name="AutoFlavor" value="Hetaja nadziejnaja aŭtamatyčnaja ahniastrelnaja zbroja sama pierazaradžajecca i stralaje čerhami vysakachutkasnych biazhilzavych bojeprypasaŭ. Jana maje mnostva raznavidnaściaŭ: ad zvyčajnaha aŭtapistaleta da ciažkaj zbroi padtrymki, takoj jak hatlinh-harmata «Karnik»."/>
+	<entry name="BarrageFlavor" value="Zbroja naviasnoha ahniu zakidvaje snarady vysoka ŭ pavietra, adkul jany padajuć u samuju hušču vorahaŭ."/>
+	<entry name="BlastFlavor" value="Vybuchovaja zbroja stralaje snaradami, rakietami ci zhustkami enerhii, jakija vybuchajuć pry sutyknieńni."/>
+	<entry name="BoltFlavor" value="Bołt-puška, ci bołtar, stralaje maleńkimi rakietami, viadomymi jak «bołty». Kožny bołt z ułasnym ruchavikom vybuchaje z razburalnaj siłaj, praniknuŭšy ŭ cel. Isnuje mnostva raznavidnaściaŭ bołtarnaj zbroi: ad karotkastvolnaha bołtarnaha pistaleta da miehabołtara «Vułkan», jaki časta ŭstaloŭvajuć na Tytanach i inšych zvyšciažkich mašynach."/>
+	<entry name="BurstFlavor" value="Chutkastrelnaja zbroja šyroka ŭžyvajecca ŭ vojsku T'aŭ, pieravažna na bajavych harniturach i mašynach. Chutkastrelnyja harmaty — šmatstvolnaja zbroja, zdolnaja padtrymlivać vysoki temp ahniu dziakujučy plazmavaj indukcyjnaj technalohii, padobnaj da toj, što ŭžyvajecca ŭ impulsnaj zbroi T'aŭ."/>
+	<entry name="CognisFlavor" value="Choć zbroja kohnis vonkava padobnaja da zbroi astatniaha Impieryumu, jana maje adno istotnaje adroźnieńnie: jaje duch mašyny nazaŭždy abudžany abradami Boha Mašyn. Kali strałok nia moža całkam zasiarodzicca, vajaŭničy duch zbroi biare kiravańnie na siabie."/>
+	<entry name="DestroyerFlavor" value="Razburalnaja zbroja, viadomaja taksama jak zabojca Tytanaŭ, nanosić žachlivyja paškodžańni."/>
+	<entry name="DarklightFlavor" value="Ciomnaśviatło ŭstupaje z cellu ŭ katastrafičnuju reakcyju, vyklikajučy vybuch, jaki moža prabić vielizarnuju dzirku ŭ mašynie niezaležna ad jaje brani ci imhnienna vyparyć piachotnika. Navat pohlad na pramień ciomnaśviatła biez naležnaj abarony nazaŭsiody pakidaje na siatčatcy rubcy, padobnyja da parezaŭ."/>
+	<entry name="DistortionFlavor" value="Najniebiaśpiečniejšaja zbroja Aeldary dazvalaje svajmu ŭładalniku adkryvać partał u Varp. Hetyja technalahičnyja žachi, jakija časta nazyvajuć D-zbrojaj, abvalvajuć ceły ŭčastak materyjalnaha suśvietu. Vuzki razłom ci šyroki — vynik zaŭsiody śmiarotny dla tych, chto apynuŭsia pobač."/>
+	<entry name="FlamerFlavor" value="Ahniakidy — zbroja małoj dalokaści, jakaja vyviarhaje vobłaki nadzvyčaj latučych vadkich chimikataŭ, što zaharajucca pry kantakcie z pavietram. Ich pieravažna vykarystoŭvajuć, kab vypalvać voraha z abaronienych pazycyjaŭ: ścieny nia ratujuć ad strumieniaŭ pierahretaj pary."/>
+	<entry name="ForceFlavor" value="Psichičnaja zbroja vałodaje vialikaj mocaj i vykarystoŭvajecca vyklučna padrychtavanymi psajkierami. Ukłaŭšy ŭ jaje častku svajoj razumovaj siły, psajkier moža abrynuć na voraha nievierahodnuju buru enerhii, jakaja razburaje i pierahružaje jahonuju nervovuju systemu, pakidajučy tolki biazdumnuju abałonku."/>
+	<entry name="FusionFlavor" value="Fuzijonnaja zbroja — heta supraćtankavaja zbroja, jakaja ŭ imhnieńnie voka pieratvaraje ŭzmocnienuju braniu ŭ raspłaŭlenuju dzyndru."/>
+	<entry name="GaussFlavor" value="Haŭsavaja zbroja byvaje samaha roznaha vyhladu: ad skurałupaŭ pamieram sa strelbu da masiŭnaj ciažkaj haŭs-harmaty. U adroźnieńnie ad zvyčajnaj enerhietyčnaj zbroi, haŭsavy vypramieńnik vypuskaje pramień, jaki razburaje malekularnyja suviazi, raskładajučy płoć, kostki i navat braniu na asobnyja atamy."/>
+	<entry name="GhostFlavor" value="Zarodkavaja śviadomaść u kamieni dušy, jaki składaje jadro kožnaj pryvidnaj siakiery, hlefy ci miača, nadaje lazu moc i skiroŭvaje ŭdary nośbita ŭ žyćciova važnyja miescy voraha."/>
+	<entry name="IonFlavor" value="Vysakaenerhietyčnyja strumieni ijonnaj zbroi razburalna ŭzajemadziejničajuć z cellu, adnolkava lohka vyparvajučy płoć i metał. Ijonnuju zbroju možna pierahruzić dziela bolš razburalnaha ŭdaru, ale pry hetym uźnikaje ryzyka pierahrevu asnoŭnych enerhaelementaŭ."/>
+	<entry name="KlawFlavor" value="Orki addajuć pieravahu hrubym siłavym klušniam pierad bolš składanymi siłavymi kułakami inšych narodaŭ. Hetyja vielizarnyja hidraŭličnyja nažnicy zdolnyja razryvać i raźdušvać navat najmacniejšych vorahaŭ. Na orčyja krokachody ŭstaloŭvajuć klušni adpaviednaha pamieru, jakija mohuć razarvać usio, što maje nieaściarožnaść stać na šlachu pilota."/>
+	<entry name="LasFlavor" value="Łaziernaja zbroja stralaje vybuchovymi zhustkami łaziernaj enerhii: čym bolšaja puška, tym macniejšy streł. Niezaležna ad pamieru, jana nadzvyčaj nadziejnaja, tamu jaje achvotna vykarystoŭvajuć u vojnach pa ŭsim Impieryumie."/>
+	<entry name="LaserFlavor" value="Łaziery Aeldary vykarystoŭvajuć kryštali, vyraščanyja psichičnaj siłaj, kab davieści i biez taho intensiŭnyja impulsy da najbolšaj mahutnaści. Mnohija Aeldary ličać łaziernuju zbroju najvytančańniejšaj z usich i ciešacca, što ichnaje technalahičnaje majsterstva padparadkoŭvaje navat samo śviatło."/>
+	<entry name="MeltaFlavor" value="Mieltazbroja — śmiarotnaja supraćbraniavaja zbroja, najbolš efektyŭnaja na vielmi karotkaj adlehłaści. Pry strele pierahretaje pavietra vydaje charakternaje złaviesnaje šypieńnie. Ćviordy kamień pieratvarajecca ŭ raspłaŭlenuju dzyndru, a žyvyja istoty imhnienna vyparajucca!"/>
+	<entry name="MeleeFlavor" value="Vajary pa ŭsioj halaktycy karystajucca raznastajnaj zbrojaj blizkaha boju. Zapyrskanyja kryvioju łancuhovyja miačy i hrubyja nažy susiedničajuć z usimi vidami siłavoj zbroi: miačami, siakierami, małatami dy mnohim inšym. Usia hetaja zbroja stvoranaja, kab nieści vorahu chutkuju i pakutlivuju śmierć, bo kožnaje imhnieńnie pramarudžańnia nabližaje parazu."/>
+	<entry name="MonofilamentFlavor" value="Mnohija padraździaleńni Aeldary vykarystoŭvajuć monanitkavuju zbroju. Usie jaje vidy dziejničajuć padobna: sa składanaha arhanapalimernaha rečyva ŭtvarajecca hustaja sietka z monanitki. Rečyva vypuskajecca praz tysiačy mikraskapičnych kanałaŭ, a hravitacyjnyja zaciski, jakija kruciacca, splatajuć jaho ŭ sietku. Sproby achviary vyrvacca tolki nabližajuć jaje kaniec: sietka nastolki vostraja, što za ličanyja sekundy pieratvaraje zabłytanaha voraha ŭ kryvavyja kavałki płoci."/>
+	<entry name="ParticleFlavor" value="Hetaja zbroja vypuskaje strumień drabniutkich čaścinak antymateryi, jakija vybuchajuć pry kantakcie z cellu. Jana nadzvyčaj nadziejnaja i patrabuje tolki stolki enerhii, kolki patrebna dla padtrymki strymalnaha pola, što nie daje antymateryi vybuchnuć unutry strałkovaha mechanizmu."/>
+	<entry name="PhosphorFlavor" value="Fosfarnaja zbroja var'jujecca ad ručnoj serpienty, ulubionaj mnohimi technažracami, da ciažkaha fosfarnaha błastara, ustalavanaha na bajavych servitarach Katafronach. Piakučyja biełyja šary, jakija vylatajuć z hetaj zbroi, mocna prylipajuć da celaŭ i luta šypiać, prapalvajučy płoć, braniu i ekzaškilet. Čaściej za ŭsio mienavita hetyja śviatlivyja šary nanosiać śmiarotny ŭdar. Navat kali cel dastatkova tryvałaja, kab pieražyć piakučy bol, ichnaje fosfarnaje śviačeńnie dapamahaje chaŭruśnikam skiravać załp u tuju ž cel."/>
+	<entry name="PlasmaFlavor" value="Plazmavaja zbroja stralaje impulsami raspalenaj enerhii, nadzvyčaj efektyŭnymi suprać ciažkaj piachoty i lohkich mašynaŭ. Adnak pry strele ŭźnikajuć vielizarnyja temperatury, tamu jana schilnaja da pierahrevu, jaki časam zabivaje samoha strałka."/>
+	<entry name="PowerFlavor" value="Siłavaja zbroja achutanaja śmiarotnaj imhłoj razburalnaha enerhietyčnaha pola, jakoje ź lohkaściu prajadaje braniu, płoć i kostki."/>
+	<entry name="PulseFlavor" value="Impulsnyja technalohii šyroka raspaŭsiudžanyja ŭ Kaście Ahniu. Usia impulsnaja zbroja vykarystoŭvaje impulsnyja indukcyjnyja pali, kab pasyłać śmiarotnyja zhustki plazmy na vialikija adlehłaści. Impulsnaja strelba ci karabin — standartnaja zbroja Vajaroŭ Ahniu, a Praryŭnyja Vajary Ahniu nosiać impulsnyja błastary, jakija pry dapamozie technalohii admoŭna zaradžanych ijonaŭ A.R.C. abrušvajuć na blizkija celi karotkija čerhi razburalnaha ahniu. Bujniejšaja impulsnaja zbroja T'aŭ, u tym liku impulsnyja drajvier-harmaty i vybuchovyja harmaty, užyvaje pierahretuju plazmu ŭ zusim inšym maštabie: tam, dzie stajali achviary, zastajucca tolki śviatlivyja kratery."/>
+	<entry name="RadiumFlavor" value="Radyjevaja zbroja nastolki niebiaśpiečnaja, što z časam zabivaje svaich nośbitaŭ. Za jaje baročnaj pryhažościu chavajecca asabliva ahidnaje pryznačeńnie: nia tolki nanosić udary, ale i rabić pole boju takim ža śmiertanosnym, jak radyjacyjnyja pustki Marsa. Kulavyja cylindry hetaj zbroi nastolki nasyčanyja radyjem, što adzin załp moža vyklikać miascovuju radyjacyjnuju buru. Nieŭzabavie płoć tych, chto apynuŭsia ŭ joj, čarnieje i pačynaje adpadać."/>
+	<entry name="RailFlavor" value="Rejkavaja zbroja T'aŭ vykarystoŭvaje technalohiju liniejnaha paskaralnika, kab vypuskać sucelnyja snarady sa zvyšvysokaj chutkaściu. Jana zdolnaja prabivać najtaŭściejšuju braniu i valić najbujniejšych vorahaŭ."/>
+	<entry name="ShootaFlavor" value="Štralały — šumnyja bujnakalibernyja kulamioty. Ichnyja pamiery i kanstrukcyi mocna adroźnivajucca: ad zbroi piešych Chłopcaŭ da daŭhastvolnych šupier štralałaŭ, ustalavanych na samalotach. Ale lubaja štralała, niezaležna ad kanstrukcyi, adnolkava ahłušalnaja i śmiarotnaja."/>
+	<entry name="ShurikenFlavor" value="Šurykienavaja zbroja z ašałamlalnaj chutkaściu vypuskaje dyski z monamalekularnymi lozami. Kožny ź ich amal niabačny niaŭzbrojenym vokam, ale dastatkova ćviordy, kab ź lohkaściu raśsiakać vorahaŭ. Hetaja zbroja moža vypuścić da sotni šurykienaŭ za ličanyja sekundy: seryja vysokaenerhietyčnych impulsaŭ u jaje zadniaj častcy prahaniaje maleńkija, ale śmiertanosnyja snarady praz stvoł ź nievierahodnaj chutkaściu."/>
+	<entry name="SplinterFlavor" value="Askiepkavaja zbroja mahutnym mahnitaelektryčnym impulsam vypuskaje askiepki kryštalu, pakrytyja nadzvyčaj mocnymi taksynami."/>
+	<entry name="StubFlavor" value="Heta prostaja zbroja dla dalokaha boju na vysokatechnalahičnych palach bitvaŭ. Drabaviki, stabiernyja pistalety, ciažkija stabiery, jakija časam nazyvajuć špurlałami, — usiu hetuju zbroju ab'jadnoŭvaje toje, što jana niaźmienna hruvastkaja, šumnaja i davoli prymityŭnaja. Joju časta karystajucca bandyty, pravaachoŭniki i navat cyvilnyja pa ŭsim Impieryumie. Jana vydaje strašenny hrukat pry stralbie i prostaja ŭ absłuhoŭvańni."/>
+	<entry name="TailBiomorphFlavor" value="Chvasty niekatorych Tyranidaŭ — śmiarotnaja zbroja: ad kaścianych narastaŭ, dastatkova ščylnych, kab prałamać bort tanka, da džałaŭ z zapasam atruty, jakoha chopić na cełyja pałki."/>
+	<entry name="TaserFlavor" value="Elektrašokavaja zbroja, jakaja siłkujecca ad hiperdynamakandensataraŭ, nazapašvaje nievierahodnuju kolkaść patencyjnaj enerhii. Mocny ŭdar vyzvalaje hetuju enerhiju piakučym vybucham, paśla čaho elektrapahłynalnyja zubcy na končyku zbroi znoŭ jaje źbirajuć."/>
+	<entry name="TeslaFlavor" value="Zbroja Tesła vypuskaje razrad žyvoj małanki, jaki, trapiŭšy ŭ cel, z treskam pieraskokvaje ad voraha da voraha, abvuhlivajučy płoć i płaviačy braniu. Razrady Tesła siłkujucca enerhijaj, jakaja vyzvalajecca pry razbureńni, i kožnaja novaja duha robić małanku jašče bolš lutaj."/>
+	<entry name="ThoraxBiomorphFlavor" value="U hrudnych połaściach niekatorych Tyranidaŭ žyvuć rai parazytaŭ. Adny z hetych drabniutkich istotaŭ vysmoktvajuć žyćciovyja vadkaści achviaraŭ, druhija vypuskajuć elektryčny razrad, jaki vyvodzić sa stroju varožyja mašyny, a trecija zabirajucca ŭ braniu voraha i žachliva vybuchajuć."/>
+	
+	<!-- Specific -->
+	<entry name="Afflicted" value="Pakutny"/>
+	<entry name="AfflictedFlavor" value="<string name='Actions/ChaosSpaceMarines/NurglesGiftFlavor'/>"/>
+	<entry name="Agoniser" value="Ahonizatar"/>
+	<entry name="AgoniserFlavor" value="Ahonizatar — nadzvyčaj składanaja zbroja, jakaja parušaje pracu orhanaŭ pačućciaŭ achviary i vyklikaje nievynosny bol, kali nervy zharajuć ad pierahruzki. Ahonizatary majuć roznyja formy, ale najčaściej heta prasiaknutyja taksynami puhi."/>
+	<entry name="AnointedHalberd" value="Pamazanaja Alebarda"/>
+	<entry name="AnointedHalberdFlavor" value="Pamazanyja alebardy — ciažkija siłavyja alebardy Najśviaciejšych Seleścinaŭ Adepta Sarorytas. U spraktykavanych rukach, pad prykryćciom nieprabivalnych ščytoŭ Najśviaciejšych, jany śmiertanosnyja ŭ bai."/>
+	<entry name="AnguishOfTheUnredeemed" value="Pakuty Niezbaŭlenych"/>
+	<entry name="AnguishOfTheUnredeemedFlavor" value="Siostry Pakajańnia, zamknionyja ŭ kajalnych mašynach Umiartvialnicach, prahnuć dźviuch rečaŭ: adpuščeńnia hrachoŭ praz boj i ŭłasnaj śmierci. Ale ichny bol taki mocny, što jany nie razumiejuć, kali pamirajuć, i praciahvajuć bić voraha, imknučysia da adkupleńnia navat u śmierci, jakoj užo jaho zasłužyli."/>
+	<entry name="AquilaMacroCannon" value="Makraharmata Akviła"/>
+	<entry name="AquilaMacroCannonFlavor" value="Bojeprypasnaja šachta dazvalaje makraharmacie «Akviła» stralać admysłovymi siejśmičnymi snaradami. Kožny ź ich maje niekalki futaŭ u daŭžyniu i mahutny zarad, jaki pry strele razhaniaje jaho da hiperhukavoj chutkaści."/>
+	<entry name="ArcClaw" value="Duhavy Kipciur"/>
+	<entry name="ArcClawFlavor" value="U bai moc duhavoj zbroi Katafrona-Prabivalnika biassprečnaja: źziajučyja parabały elektryčnaści prapalvajuć vorahaŭ. Adnak jana stvoranaja dla źniščeńnia mašynaŭ, i tolki suprać ich raskryvaje svaju sapraŭdnuju siłu, imhnienna vyhaniajučy ichnych duchaŭ mašynaŭ."/>
+	<entry name="ArcoFlail" value="Arka-Cep"/>
+	<entry name="ArcoFlailFlavor" value="Ruki Arka-Fłahilanta časta zamianiajuć bijaničnymi puhami, lozami ci cepami."/>
+	<entry name="ArchiteGlaive" value="Archickaja Hlefa"/>
+	<entry name="ArchiteGlaiveFlavor" value="Hetyja majsterska vyrablenyja siłavyja hlefy — śmiertanosnaja dreŭkavaja zbroja Sukubusaŭ jak na hladyjatarskich arenach Kamorahu, tak i na palach bitvaŭ realnaj prastory. Ich možna trymać abiedźviuma rukami, ź lohkaściu raśsiakajučy voraha napałam, ci spałučać ź inšaj zbrojaj, prasiakajučy šlach praz natoŭpy achviaraŭ."/>
+	<entry name="ArmigerAutocannon" value="Aŭtaharmata Armihiera"/>
+	<entry name="ArmigerAutocannonFlavor" value="Navat adna aŭtaharmata Armihiera, zdolnaja vypuskać sotni braniabojnych snaradaŭ za soniečnuju chvilinu, moža chutka praredzić šerahi piachoty ci pašmatvać lohkabraniavanyja mašyny. Kožny Chelvieryn niasie dźvie takija hroznyja harmaty. Palujučy zhrajami da troch Rycaraŭ, jany razburalnymi załpami chutka źniščajuć flanh armii ci zryvajuć varožy nastup zadoŭha da sutyknieńnia."/>
+	<entry name="AssaultCannon" value="Šturmavaja Harmata"/>
+	<entry name="AssaultCannonFlavor" value="<string name='Weapons/AutoFlavor'/>"/>
+	<entry name="AtomiserBeam" value="Atamizujučy Pramień"/>
+	<entry name="AtomiserBeamFlavor" value="Kanaptekavyja Reanimatary błukajuć uzdoŭž šerahaŭ Niekronaŭ i vypuskajuć pryvidnyja pramiani, poŭnyja nanaskarabiejaŭ. Niekrony, jakich kranaje hetaje vuścišnaje śviatło, chistajučysia, ustajuć na nohi — uvaskrešanyja, adramantavanyja i hatovyja znoŭ bicca. Voraham šancuje mienš: jany vyjuć ad pakutaŭ, kali ichnyja atamy raździrajuć i znoŭ złučajuć u žachlivaj kryvavaj sumiesi."/>
+	<entry name="Autogun" value="Aŭtapuška"/>
+	<entry name="AutogunFlavor" value="<string name='Weapons/AutoFlavor'/>"/>
+	<entry name="AttackSquig" value="Bajavy Skvih"/>
+	<entry name="AttackSquigDescription" value="Dadaje dadatkovuju zbroju Vajnabosu. Škoda zaležyć ad ranhu zdolnaści."/>
+	<entry name="AttackSquigFlavor" value="Bajavy skvih — pražerlivy drapiežnik ź vielizarnaj laskajučaj ziapaj."/>
+	<entry name="Autocannon" value="Aŭtaharmata"/>
+	<entry name="AutocannonFlavor" value="<string name='Weapons/AutoFlavor'/>"/>
+	<entry name="Autopistol" value="Aŭtapistalet"/>
+	<entry name="AutopistolFlavor" value="<string name='Weapons/AutoFlavor'/>"/>
+	<entry name="AvengerBoltCannon" value="Bołtarnaja Harmata Pomśnik"/>
+	<entry name="AvengerBoltCannonFlavor" value="Bołtarnaja harmata «Pomśnik» maje šeść stvałoŭ u bloku, jaki krucicca, i moža vypuskać bujnakalibernyja snarady ź nievierahodnaj chutkaściu. Hetyja vysakachutkasnyja streły kosiać varožuju piachotu i lohka prabivajuć tonkuju braniu. Dakładnyja trapleńni praryvajuć navat taŭściejšuju abšyŭku, raźbivajučy najciažejšuju braniavanuju piachotu i bajavyja tanki. Na najbolšym tempie stralby «Pomśnik» prašyvaje varožy front śmiarotnymi ŭzorami, vydajučy hudlivaje šypieńnie: stvały kruciacca chutčej, čym zdolnaje ŭsačyć voka."/>
+	<entry name="AvengerGatlingCannon" value="Hatlinh-Harmata Pomśnika"/>
+	<entry name="AvengerGatlingCannonFlavor" value="Hatlinh-harmata «Pomśnik» maje šeść stvałoŭ u bloku, jaki krucicca, i moža vypuskać bujnakalibernyja snarady ź nievierahodnaj chutkaściu. Hetyja vysakachutkasnyja streły kosiać varožuju piachotu i lohka prabivajuć tonkuju braniu. Dakładnyja trapleńni praryvajuć navat taŭściejšuju abšyŭku, raźbivajučy najciažejšuju braniavanuju piachotu i bajavyja tanki. Na najbolšym tempie stralby «Pomśnik» prašyvaje varožy front śmiarotnymi ŭzorami, vydajučy hudlivaje šypieńnie: stvały kruciacca chutčej, čym zdolnaje ŭsačyć voka."/>
+	<entry name="Baleblast" value="Vyčerpalny Vybuch"/>
+	<entry name="BaleblastFlavor" value="Mandrahory mohuć pieratvarać skradzienuju ŭ zdabyčy enerhiju ŭ vybuchi ledzianoha połymia, achinajučy achviaraŭ pryvidnym ahniom, jaki prapalvaje i płoć, i dušu."/>
+	<entry name="Baleflamer" value="Pakavy Ahniakid"/>
+	<entry name="BaleflamerFlavor" value="<string name='Weapons/FlamerFlavor'/>"/>
+	<entry name="BanebladeCannon" value="Harmata Hibielnaha Klinka"/>
+	<entry name="BanebladeCannonFlavor" value="<string name='Weapons/BlastFlavor'/>"/>
+	<entry name="BarbedStrangler" value="Kołki Dušylnik"/>
+	<entry name="BarbedStranglerFlavor" value="<string name='Weapons/StranglethornCannonFlavor'/>"/>
+	<entry name="BattleCannon" value="Bajavaja Harmata"/>
+	<entry name="BattleCannonFlavor" value="Bajavaja harmata, ustalavanaja ŭ viežy, — najpašyraniejšaje ŭzbrajeńnie bajavych tankaŭ u 41-m tysiačahodździ. Jaje ciažkija vybuchovyja snarady adnolkava lohka spustašajuć pałki piachoty i źniščajuć varožyja tanki."/>
+	<entry name="BigShoota" value="Bujnaštralała"/>
+	<entry name="BigShootaFlavor" value="<string name='Weapons/ShootaFlavor'/>"/>
+	<entry name="Bigbomm" value="Bujnabuum"/>
+	<entry name="BigbommFlavor" value="<string name='Weapons/BlastFlavor'/>"/>
+	<entry name="BioAcidSpray" value="Bijakisłotny Sprej"/>
+	<entry name="BioElectricPulse" value="Bijaelektryčny Impuls"/>
+	<entry name="BioElectricPulseFlavor" value="Ruchajučysia, Tryhon stvaraje mahutnaje bijastatyčnaje pole, jakoje śmiertanosna razradžajecca, kali istota zaŭvažaje zdabyču. Ź ciełaŭ Tryhonaŭ Prajm rastuć vyhnutyja šypy, jakija ŭtrymlivajuć i ŭzmacniajuć hetuju enerhiju."/>
+	<entry name="BioPlasma" value="Bijapłazma"/>
+	<entry name="BioPlasmaFlavor" value="Niekatoryja Karnifeksy mohuć stvarać u svaim ciele ravučy šar bijaplazmy i vyryhvać nazapašanuju enerhiju ŭ vyhladzie raspalenaha zhustku ahniu."/>
+	<entry name="BioPlasmicCannon" value="Bijapłazmavaja Harmata"/>
+	<entry name="BioPlasmicCannonFlavor" value="Hetaja hihanckaja zbroja pravodzić bijaplazmu praz šerah roznych kameraŭ, kab harantavać źniščeńnie zdabyčy: jana vypuskaje vielizarny šar ravučaj enerhii praz centralnuju kameru ci niekalki zasiarodžanych strumieniaŭ śmierci praz navakolnyja stvały."/>
+	<entry name="Blaster" value="Błastar"/>
+	<entry name="BlasterFlavor" value="<string name='Weapons/DarklightFlavor'/>"/>
+	<entry name="BlastPistol" value="Błastarny Pistalet"/>
+	<entry name="BlastPistolFlavor" value="<string name='Weapons/DarklightFlavor'/>"/>
+	<entry name="Blighted" value="Aślapleńnie"/>
+	<entry name="BlightGrenade" value="<string name='Items/BlightGrenade'/>"/>
+	<entry name="BlightGrenadeFlavor" value="<string name='Items/BlightGrenadeFlavor'/>"/>
+	<entry name="BlindingVenom" value="Aślaplalnaja Atruta"/>
+	<entry name="BlindingVenomFlavor" value="Niekatoryja Tyranidy plujuć jedkaj atrutaj u vočy svajoj zdabyčy."/>
+	<entry name="Boneswords" value="Kaścianyja Miačy"/>
+	<entry name="BoneswordsFlavor" value="Kaścianyja miačy — žyvyja monamalekularnyja klinki, zdolnyja vysmoktvać žyćciovuju siłu achviaraŭ."/>
+	<entry name="BoltPistol" value="Bołtarny Pistalet"/>
+	<entry name="BoltPistolFlavor" value="<string name='Weapons/BoltFlavor'/>"/>
+	<entry name="Boltgun" value="Bołt-Puška"/>
+	<entry name="BoltgunFlavor" value="<string name='Weapons/BoltFlavor'/>"/>
+	<entry name="BoltRifle" value="Bołt-Strelba"/>
+	<entry name="BoltRifleFlavor" value="<string name='Weapons/BoltFlavor'/>"/>
+	<entry name="BombastFieldGun" value="Palavaja Puška-Bambasta"/>
+	<entry name="BombastFieldGunFlavor" value="Adna z aporaŭ Astra Militarum, palavaja puška-bambasta — adnosna nievialikaja artyleryjskaja zbroja, jakuju vykarystoŭvajuć vyklučna Palavyja Artyleryjnyja Batarei. Jaje hałoŭnaja pieravaha nad inšym standartnym uzbrajeńniem batarejaŭ — duhapadobnaja trajektoryja, jakaja dazvalaje vieści ahoń z zakrytych pazycyjaŭ."/>
+	<entry name="BoneMace" value="Kaścianaja Bułava"/>
+	<entry name="BoneMaceFlavor" value="<string name='Weapons/TailBiomorphFlavor'/>"/>
+	<entry name="BreathOfChaos" value="Podych Chaosu"/>
+	<entry name="BreathOfChaosFlavor" value="Psajkier robić hłyboki ŭdych, uciahvajučy admoŭnyja enerhii pola boju, a potym vydychaje ich vielizarnym mutahiennym vobłakam, ad jakoha cieły achviaraŭ ciakuć, niby vosk."/>
+	<entry name="BrightLance" value="Zichatlivaja Dzida"/>
+	<entry name="BrightLanceFlavor" value="<string name='Weapons/LaserFlavor'/>"/>
+	<entry name="BurnaBomb" value="Padpałabomba"/>
+	<entry name="BurnaBombFlavor" value="Padpałabomba — vialikaja metaličnaja jomistaść z unutranym uzryvalnikam. Jana davierchu zapoŭnienaja promietyumam i skvihavym alejem, jakija ploskajucca ŭnutry, i vybuchaje pry ŭdary, raspaŭsiudžvajučy vohniennuju śmierć na vialikaj płoščy."/>
+	<entry name="Burna" value="Padpała"/>
+	<entry name="BurnaFlavor" value="Padpały — heta zvaračnyja razaki z doŭhimi sopłami, zdolnyja zasiarodžvać ahoń u vuzkim strumieni, jaki reža metał, ci vypuskać jaho kłubami raspalenaha dabiała połymia."/>
+	<entry name="BurstCannon" value="Chutkastrelnaja Harmata"/>
+	<entry name="BurstCannonFlavor" value="<string name='Weapons/BurstFlavor'/>"/>
+	<entry name="BurstaKannon" value="Hrymata-Vybuchała"/>
+	<entry name="BurstaKannonFlavor" value="<string name='Weapons/DestroyerFlavor'/>"/>
+	<entry name="CastigatorBattleCannonSanctifiedShell" value="Bajavaja Harmata Łupcoŭnika (Aśviačonyja Snarady)"/>
+	<entry name="CastigatorBattleCannonSanctifiedShellFlavor" value="Choć bajavaja harmata Łupcoŭnika maje zvyčajnuju kanstrukcyju, jaje snarady raspracavanyja samim Ministorumam. Navat «zvyčajnyja» snarady staranna dabrasłaŭlajuć: jany vybuchajuć nadziejniej i macniej, pranikajučy hłybiej za snarady zvyčajnaj bajavoj harmaty «Leman Rus»."/>
+	<entry name="CastigatorBattleCannonPyreShell" value="Bajavaja Harmata Łupcoŭnika (Pachavalnyja Snarady)"/>
+	<entry name="CastigatorBattleCannonPyreShellFlavor" value="Choć bajavaja harmata Łupcoŭnika maje zvyčajnuju kanstrukcyju, jaje snarady raspracavanyja samim Ministorumam. Pachavalnyja snarady nie padobnyja ni da čaho z arsenału Astra Militarum: u miescy ŭdaru jany stvarajuć vielizarnuju ahniavuju buru, jakaja ź lohkaściu praryvajecca praz chovanki."/>
+	<entry name="CastigatorGatlingCannon" value="Hatlinh-Harmata Łupcoŭnika"/>
+	<entry name="CastigatorGatlingCannonFlavor" value="U suśviecie dziŭnych i niemahčymych technalohijaŭ Łupcoŭnik raduje svajoj prastatoj. Jahonaja pravieranaja časam harmata z blokam stvałoŭ, jaki krucicca, abrušvaje nieparaŭnalny hrad kulaŭ, vyniščajučy luboha słaba braniavanaha praciŭnika pierad «Rohałam Dornam»."/>
+	<entry name="CerastusShockLanceMelee" value="Šokavaja Dzida Cerastusa (Blizki Boj)"/>
+	<entry name="CerastusShockLanceMeleeFlavor" value="Heta patresklivaje dreŭka z płastali i adamantyju, pa jakim biahuć chvali enerhii, maje daŭžyniu z Rycara ci zvyšciažki tank i žachliva vostry nakaniečnik. Najbolš dziejsnaja dzida tady, kali Rycar-Kapijnik imčycca z poŭnaj chutkaściu, rychtujučysia da sutyknieńnia i vybuchovaha razbureńnia, što rušyć za im."/>
+	<entry name="CerastusShockLanceRanged" value="Šokavaja Dzida Cerastusa (Daloki Boj)"/>
+	<entry name="CerastusShockLanceRangedFlavor" value="<string name='Weapons/CerastusShockLanceMeleeFlavor'/>"/>
+	<entry name="Chainaxe" value="Łancuhovaja Siakiera"/>
+	<entry name="ChainaxeFlavor" value="Łancuhovaja siakiera — žorstki varyjant łancuhovaha miača, jaki pachodzić z časoŭ Jerasi Chorusa. U jaje lazie ź viskam biahuć vostryja, jak brytva, zubcy, jakija prahryzajuć braniu i rvuć biezabaronnuju płoć pad joj."/>
+	<entry name="ChainFlails" value="Łancuhovyja Cepy"/>
+	<entry name="ChainFlailsFlavor" value="Łancuhovyja cepy składajucca z kalučych łancuhoŭ, tuha skručanych pad hravitacyjnym ciskam. Kali Tałos łunaje ŭ boj, łancuhi vyzvalajucca i vylatajuć z karpusoŭ, luta chvastajučy navokał. Kali šypy ŭpivajucca ŭ płoć, hravitacyjnyja labiodki znoŭ uklučajucca i małankava ŭciahvajuć łancuhi, łamajučy kostki i raździrajučy cieły."/>
+	<entry name="Chainsword" value="Łancuhovy Mieč"/>
+	<entry name="ChainswordFlavor" value="Łancuhovy mieč — mahutnaja łancuhovaja piła z rukajaćciu, navieršam i hardaj, jakija robiać jaje zručniejšaj u abychodžańni. Heta raspaŭsiudžanaja pa ŭsim Impieryumie zbroja ź vielmi žachlivaj reputacyjaj dziakujučy ranam, jakija jana nanosić nieabaronienaj płoci."/>
+	<entry name="Choppa" value="Čopa"/>
+	<entry name="ChoppaFlavor" value="Orki karystajucca raznastajnymi lozami i łancuhovymi klinkami. Najbujniejšyja ručnyja čopy mohuć raśsiekčy bolšaść vorahaŭ adnym uzmacham, a tyja, što ŭstalavanyja na Taptałach, zdolnyja razrezać napałam Tytana."/>
+	<entry name="CrucibleOfMalediction" value="<string name='Actions/Drukhari/CrucibleOfMalediction'/>"/>
+	<entry name="CrucibleOfMaledictionFlavor" value="<string name='Actions/Drukhari/CrucibleOfMaledictionFlavor'/>"/>
+	<entry name="CrushingClaws" value="Źniščalnyja Kipciury"/>
+	<entry name="CrushingClawsFlavor" value="Pačvarnaja siła hetych kipciuroŭ dazvalaje raźdušyć luboha voraha."/>
+	<entry name="ClawedLimbs" value="Kipciurastyja Kaniečnaści"/>
+	<entry name="ClawedLimbsFlavor" value="<string name='Weapons/MeleeFlavor'/>"/>
+	<entry name="CleansingFlame" value="Ačyščalnaje Połymia"/>
+	<entry name="CleansingFlameFlavor" value="Psajkier utajmoŭvaje ahoń ułasnaj dušy, stvarajučy ścianu raspalenaha dabiała psichičnaha połymia, jakaja vyryvajecca napierad i ačyščaje pole boju ad vorahaŭ."/>
+	<entry name="CloseCombatWeapon" value="Zbroja Blizkaha Boju"/>
+	<entry name="CloseCombatWeaponFlavor" value="<string name='Weapons/MeleeFlavor'/>"/>
+	<entry name="ClusterMines" value="Kasietnyja Miny"/>
+	<entry name="ClusterMinesFlavor" value="Dziejničajučy ŭ varožym tyle, Matacyklisty-Vyviedniki nosiać kasietnyja miny — vybuchovyja pryłady, poŭnyja maleńkich supraćpiachotnych bombačak, jakija spracoŭvajuć ad raściažak ci datčykaŭ cisku."/>
+	<entry name="ClusterRocketSystem" value="Kasietnaja Rakietnaja Sistema"/>
+	<entry name="ClusterRocketSystemFlavor" value="Hetyja masiŭnyja rakietnyja kapsuły zaprahramavanyja vypuskać dziasiatki bojehałovak z dapamohaj dronaŭ, aptymalna nasyčajučy ahniom abrany ŭčastak. Jany padtrymlivajuć temp i ščylnaść ahniu, dastatkovyja dla źniščeńnia cełych orčych bandaŭ ci rajoŭ uzbrojenych źviaroŭ Tyranidaŭ. Vybuchi pakryvajuć uvieś rajon celi, padkidvajučy cieły ŭ pavietra i dziasiatkami raspylajučy vorahaŭ, jakija lamantujuć."/>
+	<entry name="CognisHeavyStubber" value="Ciažki Kohnis-Stabier"/>
+	<entry name="CognisHeavyStubberFlavor" value="<string name='Weapons/CognisFlavor'/>"/>
+	<entry name="CompendiumFlavor" value="Kab pieramahčy ŭ hetaj biaskoncaj vajnie, kožnaja frakcyja niaspynna ŭdaskanalvaje mastactva zabojstva. Ad najhrubiejšaj orčaj čopy da vytančanych šurykienavych katapultaŭ Aeldary — zbroja 41-ha tysiačahodździa śmiertanosnaja tysiačaj roznych sposabaŭ. Niaredka jana hetak ža niebiaśpiečnaja dla nośbita, jak i dla voraha: naprykład, mahutnyja makrabatarei impierskich fłotaŭ stralajuć snaradami pamieram z žyłyja bloki i kožnym strełam zabivajuć sotni servitaraŭ."/>
+	<entry name="CombiBolter" value="Kombi-Bołtar"/>
+	<entry name="CombiBolterFlavor" value="Kombi-bołtar, faktyčna zdvojenaja bołt-puška, vyjšaŭ ź Jerasi Chorusa jak najbolš taktyčna hnutkaja zbroja, dastupnaja Terminataram Kaśmičnych Marynaŭ. Viernyja Impierataru Kaśmičnyja Maryny raźvili hetuju kanstrukcyju ŭ štarmavy bołtar, ale ŭ vojskach Lehijonaŭ-Zdradnikaŭ pa-raniejšamu mnostva starych kombi-bołtaraŭ."/>
+	<entry name="CombiPlasma" value="Kombi-Płazma"/>
+	<entry name="CombiPlasmaFlavor" value="Mnohija narody vykarystoŭvajuć kambinavanuju zbroju: ad zmacavanych stužkaj tvareńniaŭ orčych Miekaŭ da impierskich relikvijaŭ, admysłova pieraroblenych umiełymi ramieśnikami tysiačahodździ tamu. Bolšaść takich vyrabaŭ spałučaje bołtar ź inšaj zbrojaj, pavialičvajučy ŭniversalnaść i moc koštam zručnaści ŭ abychodžańni."/>
+	<entry name="CondemnorBoltgunSilverStake" value="Bołtarnaja Puška Asudziciel - Srebny Koł"/>
+	<entry name="CondemnorBoltgunSilverStakeFlavor" value="Bołt-puška «Asudziciel» — vuzkaspecyjalizavanaja kambinavanaja zbroja, jakuju amal vyklučna vykarystoŭvajuć aperatyŭniki Orda Jeretykus i Adepta Sarorytas. Hetyja archaičnyja na vyhlad pryłady spałučajuć bołt-pušku z adnazaradnym arbaletam i stralajuć srebnym kałom, na jakim vyrazanyja razburalnyja znaki, što destabilizujuć suviaź psajkiera z Varpam."/>
+	<entry name="CondemnorBoltPistol" value="Bołtarny Pistalet Asudziciel"/>
+	<entry name="CondemnorBoltPistolFlavor" value="Niahledziačy na nazvu, bołtary «Asudziciel» — nasamreč vuzkaspecyjalizavanaja kambinavanaja zbroja, jakuju amal vyklučna vykarystoŭvajuć aperatyŭniki Orda Jeretykus i Adepta Sarorytas. Hetyja archaičnyja na vyhlad pryłady spałučajuć bołtarnuju zbroju z adnazaradnym arbaletam i stralajuć srebnym kałom, na jakim vyrazanyja razburalnyja znaki, što destabilizujuć suviaź psajkiera z Varpam."/>
+	<entry name="ControlStave" value="Posach Kantrolu"/>
+	<entry name="ControlStaveFlavor" value="Posach kantrolu, jaki adnačasova słužyć znakam ułady, pryładaj kiravańnia i zbrojaj, nosiać tolki Skitaryi-Maršały. Niahledziačy na mnostva pryznačeńniaŭ, jon dobra spraŭlajecca z kožnym: heta žorstkaja zbroja blizkaha boju, jakaja taksama dazvalaje maršału pilna kiravać svaimi Skitaryjami praz Edykty Kantrolu i Pieraaznačeńnie Ahresii."/>
+	<entry name="CroziusArcanum" value="Kroziŭs Arkanum"/>
+	<entry name="CroziusArcanumFlavor" value="Kroziŭs Arkanum — adnačasova žazło ŭłady Kapiełana i zbroja jahonaha praviednaha sudu. Kožnaje takoje žazło — staražytnaja relikvija, na dreŭku jakoj vyhraviravanyja padańni pra jaje nośbitaŭ."/>
+	<entry name="CtanNecrodermisExplosion" value="Vybuch Niekradermisa K'tan"/>
+	<entry name="CyclicIonRakerOvercharged" value="Cykličnaja Ijonnaja Rejka (Pierahružanaja)"/>
+	<entry name="CyclicIonRakerOverchargedFlavor" value="<string name='Weapons/IonFlavor'/>"/>
+	<entry name="CyclicIonRakerStandard" value="Cykličnaja Ijonnaja Rejka (Standartnaja)"/>
+	<entry name="CyclicIonRakerStandardFlavor" value="<string name='Weapons/IonFlavor'/>"/>
+	<entry name="DCannon" value="Harmata D"/>
+	<entry name="DCannonFlavor" value="<string name='Weapons/DistortionFlavor'/>"/>
+	<entry name="DaedalusMissileLauncher" value="Rakietnaja Ŭstaloŭka Daedałus"/>
+	<entry name="DaedalusMissileLauncherFlavor" value="<string name='Weapons/IcarusArrayFlavor'/>"/>
+	<entry name="DarkLance" value="Ciomnaja Dzida"/>
+	<entry name="DarkLanceFlavor" value="<string name='Weapons/DarklightFlavor'/>"/>
+	<entry name="Dataspike" value="Šyp Dadzienych"/>
+	<entry name="DataspikeFlavor" value="Šypy dadzienych, ulubionyja ahientami Adeptus Miechanikus, mohuć upivacca ŭ karu varožych mašynaŭ i vykradać ichnyja tajamnicy za paru ŭdaraŭ serca."/>
+	<entry name="DeathRay" value="Pramień Śmierci"/>
+	<entry name="DeathRayFlavor" value="<string name='Weapons/BlastFlavor'/>"/>
+	<entry name="Deathshriek" value="<string name='Traits/Deathshriek'/>"/>
+	<entry name="DeathshriekFlavor" value="<string name='Traits/DeathshriekFlavor'/>"/>
+	<entry name="DeathSpinner" value="Pradzilnik Śmierci"/>
+	<entry name="DeathSpinnerFlavor" value="<string name='Weapons/MonofilamentFlavor'/>"/>
+	<entry name="Deathspitter" value="Plavok Śmierci"/>
+	<entry name="DeathspitterFlavor" value="Hety symbijont ź niekalkich istotaŭ stralaje padobnymi da ličynak arhanizmami ź jedkimi vantrobami. Pavukapadobnyja skivicy vyciahvajuć arhanizm z vyvadkovaj kamery zbroi i zryvajuć ź jaho abałonku. Plavok Śmierci reahuje na jedkuju płoć sutarhaj i vystrelvaje ličynku, jakaja vybuchaje ab cel daždžom raźjedlivaj ślizi."/>
+	<entry name="DeathstrikeMissile" value="Rakieta Śmiarotny Ŭdar"/>
+	<entry name="DeathstrikeMissileFlavor" value="Choć hetyja śmiertanosnyja artefakty niepradkazalnyja i adnosna redkija, mała jakaja zbroja moža paraŭnacca razbureńniami z rakietaj «Śmiarotny Ŭdar». Abstalavanyja nadzvyčaj mahutnaj bojehałoŭkaj i zdolnyja paražać celi na vielizarnych adlehłaściach, jany sychodziać na voraha, niby vohnienny mieč pravasudździa Impieratara."/>
+	<entry name="DefensiveHeavyStubber" value="Abaronny Ciažki Stabier"/>
+	<entry name="DefensiveHeavyStubberFlavor" value="<string name='Weapons/StubFlavor'/>"/>
+	<entry name="DeffstormMegaShoota" value="Miehaštralała Śmiartaštorm"/>
+	<entry name="DeffstormMegaShootaFlavor" value="<string name='Weapons/ShootaFlavor'/>"/>
+	<entry name="DemolisherCannon" value="Harmata-Razburalnik"/>
+	<entry name="DemolisherCannonFlavor" value="Śmiertanosnaja abłožnaja harmata-razburalnik achviaruje dalokaściu dziela mocy. Kožny jaje snarad prynamsi ŭtraja bolšy za zvyčajny snarad bajavoj harmaty; vielizarnaja vaha i mahutny vybuchovy zarad harantujuć źniščeńnie amal usiaho, u što jon trapić."/>
+	<entry name="DestroyerBlades" value="Lozy Razburalnika"/>
+	<entry name="DestroyerBladesDescription" value="Cellu moža być tolki piachota ci žachlivyja stvareńni."/>
+	<entry name="DestroyerBladesFlavor" value="Korpus hetaj mašyny abstalavany žachliva vostrymi šypami, lozami, jakija kruciacca ź viskam, i zubčastymi belkami."/>
+	<entry name="DestroyerMissile" value="Rakieta-Razburalnik"/>
+	<entry name="DestroyerMissileFlavor" value="Kožnaja abciakalnaja rakieta-razburalnik utrymlivaje pracesar naviadzieńnia sa štučnym intelektam, značna bolš daskanały za ŭsio, što vykarystoŭvajecca ŭ samanavodnych rakietach. Atrymlivajučy šyrokija źviestki pra cel u realnym časie, rakieta-razburalnik vyznačaje jaje hałoŭnaje słaboje miesca. Zatym jana karektuje trajektoryju aŭtamatyčna kiravanymi mikrarakietami, kab dakładna trapić tudy i razarvać achviaru ŭ vidoviščnym vybuchu."/>
+	<entry name="Destructor" value="Destruktar"/>
+	<entry name="DestructorFlavor" value="<string name='Actions/Eldar/DestructorRenewerFlavor'/>"/>
+	<entry name="Devourer" value="Pažyralnik"/>
+	<entry name="DevourerFlavor" value="Hetaja zbroja špurlaje čarviakapadobnych parazytaŭ, jakija ŭhryzajucca ŭ płoć achviary i prajadajuć šlach praź nervovuju systemu da mozhu. Pažyralniki bujniejšych Tyranidaŭ kišać hniozdami mazhavych p'javak — bolš ahresiŭnaj i pražerlivaj raznavidnaści čarviakoŭ-pažyralnikaŭ."/>
+	<entry name="DialogusStaff" value="Posach Dyjałohusa"/>
+	<entry name="DialogusStaffFlavor" value="Posach Dyjałohusa — znak pasady ŭ ordenach Dyjałohus, jaki ŭ bai moža słužyć i zbrojaj."/>
+	<entry name="DisintegratorCannon" value="Dezyntehratarnaja Harmata"/>
+	<entry name="DisintegratorCannonFlavor" value="Dezyntehratarnaja harmata stralaje čaścinkami niestabilnaj materyi, zdabytaj sa skradzienaha sonca; kožny streł zdolny raspylić navat najciažejšaha braniavanaha vajara. Značna bolš daskanałaja za zvyčajnuju plazmavuju zbroju, jana padtrymlivaje vysoki temp stralby i zaŭsiody zastajecca chałodnaj navobmacak, niahledziačy na lutyja enerhii ŭnutry."/>
+	<entry name="DoomsdayCannonHighPower" value="Harmata Sudnaha Dnia (Vysokaja Mahutnaść)"/>
+	<entry name="DoomsdayCannonHighPowerFlavor" value="Navat na małoj mahutnaści harmata Sudnaha Dnia — strašnaja zbroja. Kali ž jana stralaje na poŭnuju moc, tolki pustečnyja ščyty Tytana mohuć dać nadzieju na abaronu."/>
+	<entry name="DoomsdayCannonLowPower" value="Harmata Sudnaha Dnia (Nizkaja Mahutnaść)"/>
+	<entry name="DoomsdayCannonLowPowerFlavor" value="<string name='Weapons/DoomsdayCannonHighPowerFlavor'/>"/>
+	<entry name="DesiccatorLarvae" value="Ličynki Desikatara"/>
+	<entry name="DesiccatorLarvaeFlavor" value="<string name='Weapons/ThoraxBiomorphFlavor'/>"/>
+	<entry name="DisruptorMissileLauncher" value="Rakietnaja Ŭstaloŭka Razburalnik"/>
+	<entry name="DisruptorMissileLauncherFlavor" value="Jak i asnoŭnaje ŭzbrajeńnie Skorpiŭsa-Dezyntehratara — fierumitavaja harmata, — jahonyja nasavyja rakiety-razburalniki najbolš efektyŭnyja suprać tryvałych celaŭ ź siaredniaj branioj."/>
+	<entry name="DroolCannon" value="Ślinnaja Harmata"/>
+	<entry name="DroolCannonFlavor" value="Ślinnyja harmaty abstrelvajuć achviaraŭ zhustkami jedkaha stravavalnaha soku."/>
+	<entry name="EMPGrenade" value="EMI Hranata"/>
+	<entry name="EMPGrenadeFlavor" value="EMI-hranaty vypuskajuć elektramahnitnyja impulsy, jakija paškodžvajuć mašyny."/>
+	<entry name="EarthshakerCannon" value="Harmata Ziemlatrus"/>
+	<entry name="EarthshakerCannonFlavor" value="Admietny vieličny stvoł harmaty «Ziemlatrus» zdolny adnym svaim vyhladam navodzić žach na šmatlikich vorahaŭ Impieryumu. Hetyja daŭhastvolnyja artyleryjskija harmaty majuć uražalnuju dalokaść i mohuć padtrymlivać strašenny temp ahniu, zakidvajučy vorahaŭ snaradami adzin za adnym i pieratvarajučy ich u raźbityja reštki."/>
+	<entry name="EldarMissileLauncherPlasmaMissile" value="Aeldarskaja Rakietnaja Ŭstaloŭka (Płazma)"/>
+	<entry name="EldarMissileLauncherPlasmaMissileFlavor" value="Rakietnyja ŭstaloŭki Aeldary vytančanyja i dobra zbalansavanyja. Jany vykarystoŭvajuć składanyja šmatkamernyja kapsuły ź niekalkimi vidami bojeprypasaŭ, amal całkam pazbaŭlajučy nieabchodnaści pierazaradžacca ŭ bai."/>
+	<entry name="EldarMissileLauncherStarhawkMissile" value="Aeldarskaja Rakietnaja Ŭstaloŭka (Zorny Jastrab)"/>
+	<entry name="EldarMissileLauncherStarhawkMissileFlavor" value="<string name='Weapons/EldarMissileLauncherPlasmaMissileFlavor'/>"/>
+	<entry name="EldarMissileLauncherStarshotMissile" value="Aeldarskaja Rakietnaja Ŭstaloŭka (Zorny Streł)"/>
+	<entry name="EldarMissileLauncherStarshotMissileFlavor" value="<string name='Weapons/EldarMissileLauncherPlasmaMissileFlavor'/>"/>
+	<entry name="EldritchStorm" value="Žudasny Štorm"/>
+	<entry name="EldritchStormFlavor" value="Viaščun vyklikaje vichravy vianok enerhii, jaki atakuje voraha razradami małanak i psichičnymi ŭdarnymi chvalami. Cełyja ŭzvody hinuć pad naciskam burlivaj vichury, pakul Viaščun układaje ŭsio bolš mocy ŭ svoj štorm razbureńnia."/>
+	<entry name="ElectroleechStave" value="Posach Elektrap'jaŭka"/>
+	<entry name="ElectroleechStaveFlavor" value="Mahutnyja kandensatary, ubudavanyja ŭzdoŭž kožnaha posacha «Elektrap'jaŭka», dazvalajuć jamu vypivać elektryčnuju siłu da apošniaj kropli z usiaho, pa čym jon udaryć, — niachaj heta budzie žyvy vorah ci bluźnierskaja mašyna."/>
+	<entry name="EnmiticDisintegratorPistol" value="Enmityčny Dezyntehratarny Pistalet"/>
+	<entry name="EnmiticDisintegratorPistolFlavor" value="Enmityčnaja technalohija mianiaje pryciahnieńnie atamaŭ celi na adšturchoŭvańnie, pierapisvajučy infarmacyju pra jaje na samoj bazavaj movie realnaści. Na praktycy atamy z šalonaj siłaj adšturchoŭvajucca adzin ad adnaho, razryvajučy cel na častki. A Razburalnik-Hieksmark nosić šeść takich pistaletaŭ."/>
+	<entry name="EvisceratingClaws" value="Kipciury Patrašylnika"/>
+	<entry name="EvisceratingClawsFlavor" value="<string name='Weapons/MeleeFlavor'/>"/>
+	<entry name="Eviscerator" value="Patrašylnik"/>
+	<entry name="EvisceratorFlavor" value="<string name='Weapons/ChainswordFlavor'/>"/>
+	<entry name="ExcruciatorCannon" value="Harmata Kat"/>
+	<entry name="ExcruciatorCannonFlavor" value="<string name='Weapons/AutoFlavor'/>"/>
+	<entry name="ExorcistMissileLauncher" value="Rakietnaja Ŭstaloŭka Ekzarcyst"/>
+	<entry name="ExorcistMissileLauncherFlavor" value="Rakiety Ekzarcysta, jakija vypuskajuć hetyja šanavanyja mašyny, zdolnyja raskołvać varožyja bajavyja tanki ci źniščać cełyja atrady ciažkaj piachoty adnym razburalnym załpam — kali, viadoma, kapryzny duch mašyny Ekzarcysta nie admović."/>
+	<entry name="FerrumiteCannon" value="Fierumitavaja Harmata"/>
+	<entry name="FerrumiteCannonFlavor" value="Fierumitavaja harmata — prymityŭnaja staražytnaja systema ŭzbrajeńnia. Jaje strałok-servitar niepasredna padłučany da zbroi, kab najbolš efektyŭna paražać bujnyja celi. Pry strele snarady z sucelnym stryžniem laciać duhoj praz pole boju, pry sutyknieńni pieratvarajučysia ŭ raspłaŭlenyja dzidy i imhnienna raspalajučy ŭsio, što pranizvajuć."/>
+	<entry name="Flamer" value="Ahniakid"/>
+	<entry name="FlamerFlavor" value="<string name='Weapons/FlamerFlavor'/>"/>
+	<entry name="FlameBreath" value="Ahniavy Podych"/>
+	<entry name="FlameBreathFlavor" value="Z vačej i rota psajkiera vyryvajecca patok psichičnaha połymia, pahłynajučy cel."/>
+	<entry name="FlamestormGauntlets" value="Rukavicy Ahniavy Štorm"/>
+	<entry name="FlamestormGauntletsFlavor" value="Rukavicy «Ahniavy Štorm» — zbroja blizkaha boju z ustalavanymi ahniakidami małoj dalokaści, jakija vyviarhajuć nadzvyčaj latučyja strumieni promietyumu i inšych chimikataŭ. Ahresary vykarystoŭvajuć ich, prabivajučysia ŭ boj, a zatym raźdušvajuć acalełych vorahaŭ dvuma siłavymi kułakami."/>
+	<entry name="FlayerClaws" value="Kipciury Skurałupa"/>
+	<entry name="FlayerClawsFlavor" value="Raźbiralniki zamianiajuć kisci ruk naboram śmiarotna vostrych lozaŭ, kipciuroŭ i mechaničnych nažnicaŭ, kab lepiej raździrać zdabyču na pałosy skryvaŭlenaj płoci."/>
+	<entry name="FlechetteBlaster" value="Iholčaty Błastar"/>
+	<entry name="FlechetteBlasterFlavor" value="Lohki, ale śmiertanosny iholčaty błastar — ulubionaja pryłada Sikaryjskaha Infiltratara. Jon stralaje sotniami malusieńkich drocikaŭ, kožny ź jakich niasie śpiačuju mazhavuju kletku, što abudžajecca ŭ kamery zbroi. Trapiŭšy ŭ cel, drocik vypuskaje bijaelektryčny impuls, jaki pryciahvaje astatnija; čaradoj udaraŭ jany prabivajuć kostki."/>
+	<entry name="FlechetteDischarger" value="<string name='Traits/Tau/FlechetteDischarger'/>"/>
+	<entry name="FlechetteDischargerFlavor" value="<string name='Traits/Tau/FlechetteDischargerFlavor'/>"/>
+	<entry name="Fleshborer" value="Śviardzieł Płoci"/>
+	<entry name="FleshborerFlavor" value="Śviardzieł Płoci — kampaktnaje hniazdo dla žukoŭ-śvidroŭ z vostrymi ikłami. Pry strele ašaleły žuk kidajecca napierad adnym uzmacham padobnych da błyšynych nožak. Za niekalki sekundaŭ jon vydatkoŭvaje reštu žyćciovaj enerhii, luta praśvidroŭvajučy braniu, płoć i kostki pieršaha, što sustrenie na šlachu."/>
+	<entry name="FleshHooks" value="Kruki z Płoci"/>
+	<entry name="FleshHooksFlavor" value="Kruki z płoci złučanyja z hrudnoj kletkaj Tyranida žyłavatymi ščupalcami i dazvalajuć jamu ŭźbiracca pa stromych pavierchniach ci chapać zdabyču zblizku."/>
+	<entry name="FloatingDeath" value="Łunałaja Śmierć"/>
+	<entry name="FloatingDeathFlavor" value="Tolki złamysnaja evalucyjnaja vynachodlivaść Rozumu Vulla mahła pieratvaryć žyvuju istotu ŭ łunały šar niestabilnaj kisłaty, hazu i krochkich kostak, adzinaje pryznačeńnie jakoha — siejać masavuju śmierć pry ŭłasnaj hibieli."/>
+	<entry name="ForceStave" value="Siłavy Posach"/>
+	<entry name="ForceStaveFlavor" value="<string name='Weapons/ForceFlavor'/>"/>
+	<entry name="FragGrenade" value="Askiepkavaja Hranata"/>
+	<entry name="FragGrenadeFlavor" value="Śmiarotny hrad askiepkaŭ hetych hranataŭ na niekalki kaštoŭnych imhnieńniaŭ prymušaje praciŭnikaŭ hłybiej chavacca ŭ chovanki. Heta daje napadnikam bolš času nablizicca i, mahčyma, pieršymi ŭdaryć pa razhublenym vorahu."/>
+	<entry name="FragMissileLauncher" value="Askiepkavaja Rakietnaja Ŭstaloŭka"/>
+	<entry name="FragMissileLauncherFlavor" value="Rakietnyja ŭstaloŭki mohuć stralać roznymi vidami rakiet, što robić ich nadzvyčaj universalnaj zbrojaj."/>
+	<entry name="FragstormGrenadeLauncher" value="Hranatnaja Ŭstaloŭka · Askiepkavy Štorm"/>
+	<entry name="FragstormGrenadeLauncherFlavor" value="Parnyja hranatakidy, ustalavanyja na Prymarys-Ahresarach ci Drednoŭtach-Zbaŭcach. Ad hranatakidaŭ inšych vojskaŭ Adeptus Astartes i navat Astra Militarum ich adroźnivaje tolki zdolnaść ščylna nakryvać addalenuju cel ahniom."/>
+	<entry name="Frazzle" value="Vymataciel"/>
+	<entry name="FrazzleFlavor" value="Dzivachłopiec vypuskaje duhi patresklivaj psichičnaj enerhii, jakija razradžajucca na vorahach, pieratvarajučy ich u vysachłyja abałonki na vačach u pierapałochanych tavaryšaŭ."/>
+	<entry name="FusionBlaster" value="Fuzijonny Błastar"/>
+	<entry name="FusionBlasterFlavor" value="<string name='Weapons/FusionFlavor'/>"/>
+	<entry name="FusionGun" value="Fuzijonnaja Puška"/>
+	<entry name="FusionGunFlavor" value="<string name='Weapons/FusionFlavor'/>"/>
+	<entry name="FusionPistol" value="Fuzijonny Pistalet"/>
+	<entry name="FusionPistolFlavor" value="<string name='Weapons/FusionFlavor'/>"/>
+	<entry name="GammaPistol" value="Hama-Pistalet"/>
+	<entry name="GammaPistolFlavor" value="Hama-pistalet daviarajuć tolki sapraŭdy dabrasłavionym. Pramień ijanizavalnaha vypramieńvańnia, jaki vyryvajecca ź jahonaha duła, za sekundu moža pieratvaryć čałavieka ŭ sčarnieły cień. Ale heta marnavańnie jahonaj sapraŭdnaj mocy: toj, chto zdoleje ŭtajmavać jahony luty duch mašyny, pry patrebie prareža dzirki navat va ŭmacavańni «Akviła»."/>
+	<entry name="GatlingRocketLauncher" value="Rakietnaja Hatlinh-Ustaloŭka"/>
+	<entry name="GatlingRocketLauncherFlavor" value="<string name='Weapons/IcarusArrayFlavor'/>"/>
+	<entry name="GaussAnnihilator" value="Haŭs-Anihilatar"/>
+	<entry name="GaussAnnihilatorFlavor" value="Piłon Haŭsa čerpaje enerhiju z enerhietyčnaj matrycy Niekronaŭ i vypuskaje jaje praz ubudavanyja systemy ŭzbrajeńnia, u tym liku varyjant arkavaha haŭs-strumieniu, jaki taksama ŭstaloŭvajuć na Manalitach. Jašče strašniejšy haŭs-anihilatar Piłona — vuzkapramianiovy varyjant puhi čaścinak. Razam sa składanymi systemami naviadzieńnia i zachopu celi jon dazvalaje paražać i naziemnyja vojski, i samaloty, jakija nabližajucca."/>
+	<entry name="GaussCannon" value="Haŭs-Harmata"/>
+	<entry name="GaussCannonFlavor" value="<string name='Weapons/GaussFlavor'/>"/>
+	<entry name="GaussFlayer" value="Haŭs-Skurałup"/>
+	<entry name="GaussFlayerFlavor" value="<string name='Weapons/GaussFlavor'/>"/>
+	<entry name="GaussFlayerArray" value="Batareja Haŭs-Skurałupaŭ"/>
+	<entry name="GaussFlayerArrayFlavor" value="<string name='Weapons/GaussFlavor'/>"/>
+	<entry name="GaussFluxArc" value="Arkavy Haŭs-Strumień"/>
+	<entry name="GaussFluxArcFlavor" value="<string name='Weapons/GaussFlavor'/>"/>
+	<entry name="GaussCannon" value="Haŭs-Harmata"/>
+	<entry name="GaussCannonFlavor" value="<string name='Weapons/GaussFlavor'/>"/>
+	<entry name="Ghostaxe" value="Pryvidnaja Siakiera"/>
+	<entry name="GhostaxeFlavor" value="<string name='Weapons/GhostFlavor'/>"/>
+	<entry name="Ghostglaive" value="Pryvidnaja Hlefa"/>
+	<entry name="GhostglaiveFlavor" value="<string name='Weapons/GhostFlavor'/>"/>
+	<entry name="GorestormCannon" value="Harmata Kryvavy Štorm"/>
+	<entry name="GorestormCannonFlavor" value="Harmata «Kryvavy Štorm» — prostaja, ale žachliva dziejsnaja zbroja, jakaja pad vysokim ciskam raspyrskvaje patok kipiačaj kryvi na vialikaj płoščy. Tyja, chto nie rastvarajecca ŭ hetym žudasnym patopie, tonuć ci zvarvajucca žyŭcom va ŭłasnaj brani."/>
+	<entry name="GraspingTongue" value="Čepki Jazyk"/>
+	<entry name="GraspingTongueFlavor" value="Kipciurasty jazyk hetaj istoty chapaje abranuju zdabyču i ryŭkom zaciahvaje jaje całkam u pašču."/>
+	<entry name="GreaterCleaverOfKhorne" value="Vialiki Ciasak Kchorna"/>
+	<entry name="GreaterCleaverOfKhorneFlavor" value="Kožnaje z hetych vielizarnych łatunievych lozaŭ važyć stolki ž, kolki bajavy tank. Łord Čarapoŭ, jaki razmachvaje vialikim ciesakom u var'jackim šale, zdolny adnym udaram adsiekčy nahu Tytanu."/>
+	<entry name="GrenadierGauntlet" value="Hrenadziorskaja Rukavica"/>
+	<entry name="GrenadierGauntletFlavor" value="Hetyja prostyja rukavicy zakidvajuć askiepkavyja bomby ŭ samuju hušču vorahaŭ."/>
+	<entry name="HadesAutocannon" value="Aidava Aŭtaharmata"/>
+	<entry name="HadesAutocannonFlavor" value="Aidava aŭtaharmata — najčaściejšy vid uzbrajeńnia pačvarnych demaničnych mašynaŭ, ź jakimi Kavali Varpu zavajoŭvajuć planety Impieryumu. Jaje šeść stvałoŭ zabiaśpiečvajuć taki vysoki temp stralby, što kožny hrymotny załp moža razryvać ščylnyja šerahi piachoty i navat dobra braniavanyja celi."/>
+	<entry name="HadesGatlingCannon" value="Aidava Hatlinh-Harmata"/>
+	<entry name="HadesGatlingCannonFlavor" value="Kali Aidava aŭtaharmata stvaraje ahniavy doždž, dyk jaje značna pavialičanaja hatlinh-harmata vyklikaje ŭrahan. Vypuskajučy niekalki sotniaŭ snaradaŭ z vyhraviravanymi runami za sekundu, hetaja zbroja pieramołvaje ŭsio ŭ prycele ŭ niepaznavalnuju kašu."/>
+	<entry name="HandFlamer" value="Ručny Ahniamiot"/>
+	<entry name="HandFlamerFlavor" value="<string name='Weapons/FlamerFlavor'/>"/>
+	<entry name="HavocLauncher" value="Puskavaja Ŭstaloŭka Apustašeńnia"/>
+	<entry name="HavocLauncherFlavor" value="Hetyja ŭstaloŭki vypuskajuć hrupy rakiet z mahutnymi vybuchovymi zaradami."/>
+	<entry name="HaywireBlaster" value="Elektramahnitny Błastar"/>
+	<entry name="HaywireBlasterFlavor" value="Elektramahnitnyja błastary — daŭhastvolnaja zbroja, jakaja ŭbiraje elektramahnitnuju enerhiju, što patreskvaje vakoł najvyšejšych hniozdaŭ Kamorahu, kab paźniej vyzvalić jaje žachliva mahutnym razradam. Dakładny streł takoha błastara moža vyvieści sa stroju systemy kiravańnia varožaj mašyny."/>
+	<entry name="HaywireGrenade" value="Elektramahnitnaja Hranata"/>
+	<entry name="HaywireGrenadeFlavor" value="Elektramahnitnyja hranaty vypuskajuć impulsy, jakija paškodžvajuć mašyny."/>
+	<entry name="HeatLance" value="Ciepłavaja Dzida"/>
+	<entry name="HeatLanceFlavor" value="Ciepłavaja dzida spałučaje mieltatechnalohiju i mahutnuju łaziernuju technalohiju ŭ zbroi ź niečakana vialikaj dalokaściu i nadzvyčajnym razburalnym patencyjałam."/>
+	<entry name="HeatRayDispersed" value="Raśsiejany Ciepłavy Pramień"/>
+	<entry name="HeatRayDispersedFlavor" value="Ciepłavy pramień — šmatmetavaja fuzijonnaja zbroja, zasiarodžanyja ŭdary jakoj mohuć razrezać varožy tank napałam pa ŭsioj daŭžyni. Suprać piachoty aperatar moža vypuścić raśsiejany pramień, achinajučy cel vobłakami piakučaj plazmy."/>
+	<entry name="HeatRayFocused" value="Sfakusavany Ciepłavy Pramień"/>
+	<entry name="HeatRayFocusedFlavor" value="<string name='Weapons/HeatRayDispersedFlavor'/>"/>
+	<entry name="HeavyArcRifle" value="Ciažkaja Duhavaja Strelba"/>
+	<entry name="HeavyArcRifleFlavor" value="Ciažkaja duhavaja strelba — zbroja vyklučnaj mocy, stvoranaja z adzinaj metaj: neŭtralizavać braniavanyja mašyny na poli boju. Hetaja archaičnaja zbroja vykarystoŭvaje staražytnuju, nia całkam zrazumiełuju technalohiju, kab nivodzin varožy tank ci bajavaja mašyna nie mahli joj supraćstajać. Jaje elektrapiramahnitny hieneratar vypuskaje vielizarnuju duhu elektryčnaj enerhii, jakaja prachodzić praz braniu varožych mašynaŭ, parušaje pracu konturaŭ i płavić systemy znutry."/>
+	<entry name="HeavyBolter" value="Ciažki Bołtar"/>
+	<entry name="HeavyBolterFlavor" value="<string name='Weapons/BoltFlavor'/>"/>
+	<entry name="HeavyBombClusters" value="Kasiety Ciažkich Bombaŭ"/>
+	<entry name="HeavyDScythe" value="Ciažkaja Kasa D"/>
+	<entry name="HeavyDScytheFlavor" value="<string name='Weapons/DistortionFlavor'/>"/>
+	<entry name="HeavyFlamer" value="Ciažki Ahniakid"/>
+	<entry name="HeavyFlamerFlavor" value="<string name='Weapons/FlamerFlavor'/>"/>
+	<entry name="HeavyGaussCannon" value="Ciažkaja Haŭs-Harmata"/>
+	<entry name="HeavyGaussCannonFlavor" value="<string name='Weapons/GaussFlavor'/>"/>
+	<entry name="HeavyGravCannon" value="Ciažkaja Hraŭ-Harmata"/>
+	<entry name="HeavyGravCannonFlavor" value="Hravitonnyja technalohii Adeptus Miechanikus sapraŭdy žachlivyja. Cel, u jakuju trapić niabačnaje pole ciažkaj hraŭ-harmaty, budzie ahłušanaja i, chutčej za ŭsio, skalečanaja ci navat raźdušanaja ŭłasnaj masaj, jakaja ŭzrastaje ekspanencyjna, pakul nie zastaniecca tolki mokry dysk bijametaličnych adkidaŭ."/>
+	<entry name="HeavyLaserDestroyer" value="Ciažki Łazier · Razburalnik"/>
+	<entry name="HeavyLaserDestroyerFlavor" value="Łazier-razburalnik — staražytnaja i składanaja systema ŭzbrajeńnia, jakuju vyrablajuć tolki niešmatlikija śviety-kuźni. Jon słavicca vielizarnaj dalokaściu i nadziejnaj razburalnaj mocaj, što pieraŭzychodzić navat łazharmatu. Na redkich pradpryjemstvach Adeptus Miechanikus, dzie jaho jašče vyrablajuć, heta doŭhi praces: składniki karpatliva robiać uručnuju. Viadoma, na mienšaje Belizaryus Koŭł nie pahadziŭsia b, i ŭ redkich varyjantach tanka «Repulsarny Kat» makraplazmavy incynieratar zamienieny ciažkim łazieram-razburalnikam."/>
+	<entry name="HeavyOnslaughtGatlingCannon" value="Ciažkaja Napadnaja Hatlinh-Harmata"/>
+	<entry name="HeavyOnslaughtGatlingCannonFlavor" value="<string name='Weapons/OnslaughtGatlingCannonFlavor'/>"/>
+	<entry name="HeavyPhosphorBlaster" value="Ciažki Fosfarny Błastar"/>
+	<entry name="HeavyPhosphorBlasterFlavor" value="<string name='Weapons/PhosphorFlavor'/>"/>
+	<entry name="HeavyStubber" value="Ciažki Stabier"/>
+	<entry name="HeavyStubberFlavor" value="<string name='Weapons/StubFlavor'/>"/>
+	<entry name="HeavyVenomCannon" value="Ciažkaja Atrutnaja Harmata"/>
+	<entry name="HeavyVenomCannonFlavor" value="Hetaja mahutnaja bijazbroja z nadzvyčajnaj chutkaściu vypuskaje załpy jedkich kryštalaŭ, jakija raskołvajucca pry ŭdary i šatkujuć voraha."/>
+	<entry name="Hellglaive" value="Piakielnaja Hlefa"/>
+	<entry name="HellglaiveFlavor" value="Piakielnaja hlefa — lohkaja alebarda z dvuma lozami. Choć avałodać joju niaprosta, jana moža krucicca i adbivać udary, jak posach, rezać, jak kasa, i pratykać, jak dzida z zazubrynami. U rukach Hielijona na niabiesnaj došcy takaja zbroja asabliva śmiertanosnaja: kožnym udaram jana śsiakaje hałovy i adsiakaje kaniečnaści."/>
+	<entry name="HellmawCannon" value="Harmata Piakielnaja Ziapa"/>
+	<entry name="HellmawCannonFlavor" value="Parnyja harmaty «Piakielnaja Ziapa», padviešanyja pad brucham Łatunievaha Skarpijona, vyviarhajuć połymia prosta z samoha Varpu. Kali apantany demanami Łatunievy Skarpijon razłomvaje ŭmacavańnie svaimi kipciurami «Piakielny Drabilnik», jon lubić vyhnać harnizon «Piakielnymi Ziapami», kab potym nietaropka jaho katavać."/>
+	<entry name="HellstrikeMissile" value="Rakieta Piakielny Ŭdar"/>
+	<entry name="HellstrikeMissileFlavor" value="Hetyja rakiety adnolkava lohka razryvajuć braniu jeretykoŭ i płoć ksienasaŭ."/>
+	<entry name="HonourBlade" value="Hanarovaje Lazo"/>
+	<entry name="HonourBladeFlavor" value="Hanarovaje lazo — doŭhaja dzida z šyrokim lazom, jakoj čalcy kasty Eternych raźviazvajuć sprečki ŭ rytualnych biaskroŭnych dvubojach. Suprać niepraśvietlenych narodaŭ halaktyki heta śmiertanosnaja zbroja: u vytančanych šyrokich uzmachach jaje lazo robicca amal niabačnym."/>
+	<entry name="HornetPulseLaser" value="Impulsny Łazier Šeršnia"/>
+	<entry name="HornetPulseLaserFlavor" value="<string name='Weapons/LaserFlavor'/>"/>
+	<entry name="HotShotLasgun" value="Łazpuška Haračy Streł"/>
+	<entry name="HotShotLasgunFlavor" value="<string name='Weapons/LasFlavor'/>"/>
+	<entry name="HunterKillerMissile" value="Rakieta Palaŭničy-Zabojca"/>
+	<entry name="HunterKillerMissileFlavor" value="Rakietami «Palaŭničy-Zabojca» časta abstaloŭvajuć impierskija mašyny. Hetyja adnarazovyja systemy dazvalajuć takim mašynam, jak Nasaroh, zmahacca z varožaj bronietechnikaj, jakaja inačaj značna ich pieraŭzychodziła b."/>
+	<entry name="HuntingLanceFragTip" value="Palaŭničaja Dzida (Askiepkavy Kancavik)"/>
+	<entry name="HuntingLanceFragTipFlavor" value="Amal čatyry metry połaha metału z kumulatyŭnym zaradam na kancy — atyłanskaja palaŭničaja dzida vydatna spałučaje staražytnyja pryjomy kavaleryi i hrubuju impierskuju technalohiju. Zvyčajna jana maje askiepkavy zarad, ale Mužnyja Najeźniki, jakija čakajuć sustrečy z mašynami, biaruć z saboj ciažejšyja mieltakancaviki."/>
+	<entry name="HuntingLanceMeltaTip" value="Palaŭničaja Dzida (Mielta-Kancavik)"/>
+	<entry name="HuntingLanceMeltaTipFlavor" value="<string name='Weapons/HuntingLanceFragTipFlavor'/>"/>
+	<entry name="Huskblade" value="Ašałuplalnaje Lazo"/>
+	<entry name="HuskbladeFlavor" value="Pakidajučy dymnyja ślady ŭ pavietry, ašałuplalnaje lazo imhnienna vyparvaje vilhać z usiaho, čaho kraniecca. Jano pieratvaraje achviaraŭ u zmorščanyja žudasnyja trupy, jakija rassypajucca pyłam na vietry."/>
+	<entry name="HyperphaseThreshers" value="Hipierfazavyja Małacilni"/>
+	<entry name="HyperphaseThreshersFlavor" value="Skarpiechavaja halina Kultu Razburalnikaŭ prahnie niepasrednaj blizkaści śmierci. Jaje abranaja pryłada — hiperfazavaja zbroja, jakoj jaje zabiaśpiečvajuć Krypteki. Hetaja zbroja maje roznyja formy, padobnyja da miačoŭ, hlefaŭ i kosaŭ. Usie jany vałodajuć adnoj zdolnaściu: vibravać pamiž vymiareńniami i tamu ź lohkaściu prachodzić praz varožuju abaronu."/>
+	<entry name="IcarusRocketPod" value="Rakietnaja Kapsuła · Ikarus"/>
+	<entry name="IcarusRocketPodFlavor" value="Rakietnaja kapsuła «Ikarus» pryznačanaja dla supraćpavietranaj abarony. Siem rakiet u joj stvoranyja, kab źbivać na ziamlu lubyja pavietranyja pahrozy. Choć rakiety nievialikija, ichnyja systemy naviadzieńnia robiać ich nadzvyčaj efektyŭnymi suprać latučych celaŭ."/>
+	<entry name="ImpalerCannon" value="Harmata-Praciaciel"/>
+	<entry name="IronhailHeavyStubber" value="Ciažki Stabier · Žalezny Hrad"/>
+	<entry name="IronhailHeavyStubberFlavor" value="<string name='Weapons/StubFlavor'/>"/>
+	<entry name="ImpalerCannonFlavor" value="Harmaty-praciacieli vypuskajuć kaścianyja šypy z takoj chutkaściu, što jany zdolnyja prabivać uzmocnienuju płastal. Kala asnovy kožnaha šypa znachodzicca maleńkaja istota, viadomaja jak askiepkavy źvier: tonkimi pierapončatymi płaŭnikami jana skiroŭvaje šyp da celi."/>
+	<entry name="InfernoBoltgun" value="Infiernalnaja Bołt-Puška"/>
+	<entry name="InfernoBoltgunFlavor" value="Zbroju Tysiačy Synoŭ stvarajuć i ramieśniki, i čaraŭniki. Kali ichnyja puški raŭnuć, jany vypuskajuć nia tolki vybuchovyja bołty, što rvuć płoć, ale i zvyšnaturalnyja enerhii, zdolnyja raspłavić navat kieramit. Tak Doŭhaja Vajna praciahvajecca z novaj siłaj."/>
+	<entry name="IcarusArrayFlavor" value="Kompleksy «Ikarus» Adeptus Miechanikus napaŭniajuć nieba niaŭchilnaj śmierciu. Zdvojenaja aŭtaharmata «Ikarus» ź linzami nazirańnia za niebam, rakietnaja hatlinh-ustaloŭka, jakaja vypuskaje cełyja zenitnyja załpy, i ŭstaloŭka braniabojnych rakiet razam vałodajuć ahniavoj mocaj, zdolnaj pašmatvać cełuju eskadryllu varožych źniščalnikaŭ."/>
+	<entry name="ImplosionMissile" value="Impłazijnaja Rakieta"/>
+	<entry name="ImplosionMissileFlavor" value="Pry vybuchu hetyja rakiety stvarajuć pole malekularnaha dysanansu, ad jakoha ŭsio na ichnym šlachu imhnienna abvalvajecca ŭnutr siabie. Ad achviaraŭ zastajecca tolki vypaleny siluet."/>
+	<entry name="IncendineCombustor" value="Stymulatar Kamiery Zharańnia"/>
+	<entry name="IncendineCombustorFlavor" value="Zvyčajna ŭstalavany naviersie bajavoha robata Kaštelana, stymulatar kamiery zharańnia vyviarhaje vializnyja strumieni pałajučaha, trojčy dabrasłavionaha promietyumu. Kožny śviaty ahniakid, zapraŭleny prymieśsiu maziaŭ, dabrasłavionych Mahasam, i zapaleny ahniom Viečnaj Kuźni, zdolny za ličanyja sekundy pieratvaryć technajeretyka ŭ brydki tłušč."/>
+	<entry name="IronhailHeavyStubber" value="Ciažki Stabier · Žalezny Hrad"/>
+	<entry name="IronhailHeavyStubberFlavor" value="<string name='Weapons/StubFlavor'/>"/>
+	<entry name="IonAcceleratorOvercharged" value="Ijonny Paskaralnik (Pierahružany)"/>
+	<entry name="IonAcceleratorOverchargedFlavor" value="<string name='Weapons/IonFlavor'/>"/>
+	<entry name="IonAcceleratorStandard" value="Ijonny Paskaralnik (Standartny)"/>
+	<entry name="IonAcceleratorStandardFlavor" value="<string name='Weapons/IonFlavor'/>"/>
+	<entry name="IonRifleOvercharged" value="Ijonnaja Strelba (Pierahružanaja)"/>
+	<entry name="IonRifleOverchargedFlavor" value="<string name='Weapons/IonFlavor'/>"/>
+	<entry name="IonRifleStandard" value="Ijonnaja Strelba (Standartnaja)"/>
+	<entry name="IonRifleStandardFlavor" value="<string name='Weapons/IonFlavor'/>"/>
+	<entry name="JokaeroDigitalWeapon" value="<string name='Items/JokaeroDigitalWeapon'/>"/>
+	<entry name="JokaeroDigitalWeaponDescription" value="<string name='Items/JokaeroDigitalWeaponDescription'/>"/>
+	<entry name="JokaeroDigitalWeaponFlavor" value="<string name='Items/JokaeroDigitalWeaponFlavor'/>"/>
+	<entry name="KanKlaw" value="Klušnia Blašanki"/>
+	<entry name="KanKlawFlavor" value="<string name='Weapons/KlawFlavor'/>"/>
+	<entry name="Klaive" value="Klefa"/>
+	<entry name="KlaiveFlavor" value="Klefy — masiŭnyja rytualnyja siłavyja klinki žorstkaha vyhladu. Źziajučy ciomnaj enerhijaj, jany nievierahodna lohkija dla svajho pamieru i z pahardlivaj lohkaściu prasiakajuć najtaŭściejšuju braniu i najtryvalejšuju płoć."/>
+	<entry name="KlawOfGork" value="Klušnia Horka"/>
+	<entry name="KlawOfGorkFlavor" value="<string name='Weapons/KlawFlavor'/>"/>
+	<entry name="KrakGrenade" value="Krak-Hranata "/>
+	<entry name="KrakGrenadeFlavor" value="Krak-hranaty — impłazijnyja zarady, pryznačanyja dla prabićcia brani mašynaŭ."/>
+	<entry name="KrakMissileLauncher" value="Rakietnaja Krak-Ustaloŭka"/>
+	<entry name="KrakMissileLauncherFlavor" value="<string name='Weapons/FragMissileLauncherFlavor'/>"/>
+	<entry name="KrakstormMissileSilo" value="Rakietnaja Šachta Krak-Štorm"/>
+	<entry name="KrakstormMissileSiloFlavor" value="<string name='Weapons/BlastFlavor'/>"/>
+	<entry name="KrootGun" value="Kruckaja Puška"/>
+	<entry name="KrootGunFlavor" value="Kruty karystajucca prymityŭnymi kulavymi puškami, jakija T'aŭ prystasavali dla stralby impulsnymi bojeprypasami."/>
+	<entry name="KrootPistolAndHuntingJavelin" value="Krucki Pistalet i Palaŭničy Drotyk"/>
+	<entry name="KrootPistolAndHuntingJavelinFlavor" value="Choć kruckija najeźniki na maładych Krutaksach majuć ułasnuju zbroju dalokaha boju, jaje rola druharadnaja. Hałoŭnaje — pryvieści Krutaksa tudy, dzie jon zmoža puścić u chod kułaki."/>
+	<entry name="KustomMegaBlasta" value="Ułušanaja Miehavybuchała"/>
+	<entry name="KustomMegaBlastaFlavor" value="<string name='Weapons/KustomMegaSluggaFlavor'/>"/>
+	<entry name="KustomMegaSlugga" value="Ułušanaja Miehašpurlała"/>
+	<entry name="KustomMegaSluggaFlavor" value="Ulubionaja puška Mieka časta stanovicca jahonym zapavietnym prajektam: jon majstruje jaje, pakul jana nie abrastaje bieźličču pracoŭnych prybambasaŭ i iskrystych štukovinaŭ. U dobry dzień navat najmienšaja takaja puška moža prapalić dzirku ŭ Kaśmičnym Marynie za dvaccać krokaŭ. Viadoma, moc ułušanaj miehazbroi maje svaju canu: pry pierahrevie jana moža vybuchnuć. Ale ličycca, što jaje vidoviščnaja razburalnaja siła bolš čym apraŭdvaje ryzyku."/>
+	<entry name="Lascannon" value="Łazharmata"/>
+	<entry name="LascannonFlavor" value="<string name='Weapons/LasFlavor'/>"/>
+	<entry name="LaserLanceMelee" value="Łaziernaja Dzida (Blizki Boj)"/>
+	<entry name="LaserLanceMeleeFlavor" value="Łaziernyja dzidy vajaroŭ aspektu Zichatlivych Dzidaŭ nazapašvajuć impulsy enerhii, jakija vyzvalajucca z vybuchovaj siłaj, kali nośbit kidajecca na cel."/>
+	<entry name="LaserLanceRanged" value="Łaziernaja Dzida (Daloki Boj)"/>
+	<entry name="LaserLanceRangedFlavor" value="<string name='Weapons/LaserLanceMeleeFlavor'/>"/>
+	<entry name="Lasgun" value="Łazpuška"/>
+	<entry name="LasgunFlavor" value="<string name='Weapons/LasFlavor'/>"/>
+	<entry name="LasgunArray" value="Batareja Łazpušak"/>
+	<entry name="LasgunArrayFlavor" value="<string name='Weapons/LasFlavor'/>"/>
+	<entry name="LashWhipAndBonesword" value="Puha i Kaściany Mieč"/>
+	<entry name="LashWhipAndBoneswordFlavor" value="Niekatoryja stvareńni Tyranidaŭ vykarystoŭvajuć hetuju bijazbroju ŭ śmiertanosnym symbijatyčnym spałučeńni."/>
+	<entry name="LashWhips" value="Plecienyja Puhi"/>
+	<entry name="LashWhipsFlavor" value="Plecienyja puhi — ciahlicavyja žhuty, jakija ruchajucca z chutkaściu małanki i siakuć zdabyču."/>
+	<entry name="LashingWarpEnergies" value="Udar Enierhii Varpu"/>
+	<entry name="LashingWarpEnergiesFlavor" value="Kali ahidnaj aŭry Noktylitavaj Karony vam niedastatkova dla pieraściarohi, to čym bližej vy padychodzicie, tym macniej jaje niačystyja enerhii ciahnuć vas da siabie. Jany rvuć najmacniejšuju abaronu, a słabiejšych napadnikaŭ navat całkam zaciahvajuć u Varp."/>
+	<entry name="Laspistol" value="Łazpistalet"/>
+	<entry name="LaspistolFlavor" value="<string name='Weapons/LasFlavor'/>"/>
+	<entry name="LifeLeech" value="Pahłynalnik Žyćcia"/>
+	<entry name="LifeLeechFlavor" value="Adnym pavarotam skryŭlenych ruk uhnievany psajkier vyryvaje žyćciovuju siłu z voraha, źbiraje skradzienuju sutnaść i vykarystoŭvaje jaje, kab adnavić paranienuju płoć chaŭruśnikaŭ."/>
+	<entry name="LightningClaws" value="Kipciury Małanki"/>
+	<entry name="LightningClawsFlavor" value="Kipciury małanki zvyčajna vykarystoŭvajuć uzhodnienymi parami. Jany składajucca ź niekalkich lozaŭ, kožnaje ź jakich — minijaturnaja siłavaja zbroja, zvyčajna zamacavanaja na tylnym baku kisci."/>
+	<entry name="LitanyOfTheElectromancer" value="<string name='Actions/AdeptusMechanicus/LitanyOfTheElectromancer'/>"/>
+	<entry name="LitanyOfTheElectromancerFlavor" value="<string name='Actions/AdeptusMechanicus/LitanyOfTheElectromancerFlavor'/>"/>
+	<entry name="MacroPlasmaIncineratorStandard" value="Makrapłazmavy Incynieratar (Standartny)"/>
+	<entry name="MacroPlasmaIncineratorStandardFlavor" value="<string name='Weapons/PlasmaIncineratorStandardFlavor'/>"/>
+	<entry name="MacroPlasmaIncineratorSupercharged" value="Makrapłazmavy Incynieratar (Supierpierahružany)"/>
+	<entry name="MacroPlasmaIncineratorSuperchargedFlavor" value="<string name='Weapons/PlasmaIncineratorStandardFlavor'/>"/>
+	<entry name="Mandiblasters" value="Mandzibłastary"/>
+	<entry name="MandiblastersFlavor" value="Mandzibłastary vyploŭvajuć iholčatyja askiepki, pa jakich prachodzić śmiarotny łazierny razrad."/>
+	<entry name="MagnarailLance" value="Dzida-Mahnarejka"/>
+	<entry name="ManipulusMechadendrites" value="Miechadendryty Manipułusa"/>
+	<entry name="MeltaBomb" value="Mieltabomba"/>
+	<entry name="MeltaBombDescription" value="Vykarystoŭvajecca suprać mašynaŭ, žachlivych stvareńniaŭ abo fartyfikacyjaŭ. "/>
+	<entry name="MeltaBombFlavor" value="Mieltabomby — fuzijonnyja zarady, pryznačanyja prapalvać braniavany korpus za ličanyja sekundy."/>
+	<entry name="MeltaCannon" value="Mieltaharmata"/>
+	<entry name="MeltaCannonFlavor" value="Hetaja zbroja chutka pieratvaraje braniavanyja celi ŭ raspłaŭlenuju dzyndru."/>
+	<entry name="Meltagun" value="Mieltapuška"/>
+	<entry name="MeltagunFlavor" value="<string name='Weapons/MeltaFlavor'/>"/>
+	<entry name="MeteoricDescent" value="Mietearytapad"/>
+	<entry name="MeteoricDescentDescription" value="Pavialičanaja ataka suprać avijacyi."/>
+	<entry name="MeteoricDescentFlavor" value="Hetyja kryłatyja žachi vyryvajucca z achoplenaha buraj nieba i adnym razburalnym pikiravańniem raździrajuć ničoha nie padazravałuju zdabyču."/>
+	<entry name="MissilePod" value="Rakietnaja Kapsuła"/>
+	<entry name="MissilePodFlavor" value="Prostyja, ale efektyŭnyja systemy zapusku niekalkich rakiet, hetyja kapsuły vykarystoŭvajucca na lohkich mašynach i ciažkaj piachotaj na siaredniaj dalokaści. Imi abstalavanyja mnohija bajavyja harnitury i drony."/>
+	<entry name="MoltenBeam" value="Spalvajučy Pramień"/>
+	<entry name="MoltenBeamFlavor" value="Piramant plaskaje ŭ dałoni i pavaročvaje ich da voraha. Ź ich vyryvajecca raspaleny dabiała pramień pałajučaj enerhii. Jon płavić braniu ŭ dzyndru i vyparvaje płoć, pakidajučy pa sabie tolki žachlivyja cieni."/>
+	<entry name="MonstrousRendingClaws" value="Manstrujoznyja Raździralnyja Kipci"/>
+	<entry name="MonstrousRendingClawsFlavor" value="<string name='Weapons/RendingClawsFlavor'/>"/>
+	<entry name="MonstrousScythingTalons" value="Manstrujoznyja Kasilnyja Kipci"/>
+	<entry name="MonstrousScythingTalonsFlavor" value="<string name='Weapons/ScythingTalonsFlavor'/>"/>
+	<entry name="MultiLaser" value="Multyłazier"/>
+	<entry name="MultiLaserFlavor" value="<string name='Weapons/LasFlavor'/>"/>
+	<entry name="MultiMelta" value="Mulcimielta"/>
+	<entry name="MultiMeltaFlavor" value="<string name='Weapons/MeltaFlavor'/>"/>
+	<entry name="MultiMeltaPlaytest" value="Mulcimielta"/>
+	<entry name="MultiMeltaPlaytestFlavor" value="<string name='Weapons/MeltaFlavor'/>"/>
+	<entry name="NeutronBlaster" value="Niejtronny Błastar"/>
+	<entry name="NeutronBlasterFlavor" value="Zbroja Džałakryłaŭ spałučaje technalohii Veśpidaŭ i T'aŭ. Kryštal, ustalavany ŭ kožnym błastary, vypuskaje mahutny neŭtronny razrad, zdolny abminuć lubuju braniu, aproč najdziejśniejšaj."/>
+	<entry name="None" value="Nijakaje"/>
+	<entry name="NoseDrill" value="Nasavy Dryl"/> <!-- Megatrakk Scrapjet -->
+	<entry name="NoseDrillFlavor" value="Lotčyk, biezumoŭna, byŭ raźjušany, kali jahony darahi Dakka-Źniščała apynuŭsia prykavanym da pavierchni Hładyusu Prajm. Ale Mieki mohuć nazvać adnu pieravahu: u pusty nasavy abciakalnik možna ŭstavić hihancki dryl, kab Šmiećcielot prarezvaŭ vorahaŭ hetak ža, jak kaliści prarazaŭ pavietra."/>
+	<entry name="NovaElectromagneticShockwave" value="<string name='Actions/Tau/NovaElectromagneticShockwave'/>"/>
+	<entry name="NovaElectromagneticShockwaveFlavor" value="<string name='Actions/Tau/NovaElectromagneticShockwaveFlavor'/>"/>
+	<entry name="NullMace" value="Nul Bułava"/>
+	<entry name="NullMaceFlavor" value="Hetyja ciažkija bułavy i paznačajuć nośbitku jak Insydyjantku, i dapamahajuć joj u baraćbie z psajkierami. Suprać tych, kaho kranuŭ Varp, jany žachliva efektyŭnyja, ale i zvyčajnaj celi nanosiać razburalnyja rany, raźbivajučy braniu."/>
+	<entry name="OmnissianStaff" value="Posach Amnisii"/>
+	<entry name="OnslaughtGatlingCannon" value="Napadnaja Hatlinh-Harmata"/>
+	<entry name="OnslaughtGatlingCannonFlavor" value="Jak i mnohija kulamioty z blokam stvałoŭ, jaki krucicca, u doŭhaj historyi Tery, napadnaja hatlinh-harmata kampiensuje niedachop bronieprabivalnaści sapraŭdnym hradam bujnakalibernych kulaŭ. Dziakujučy adnosnaj nadziejnaści stralby Adeptus Miechanikus ustalavali jaje na šmatlikija mašyny Prymarys: ad lohkaha Zachopnika da ciažejšych versijaŭ na Drednoŭtach-Zbaŭcach i Repulsarnych Katach."/>
+	<entry name="OppressorCannon" value="Harmata Pryhniatalnik"/>
+	<entry name="OppressorCannonFlavor" value="Admietnaja zbroja tanka «Rohał Dorn» całkam zdolnaja adnym załpam źniščyć dalokaha varožaha Rycara, nanosiačy ŭdar mocaj z ceły eskadron Ačyščalnikaŭ."/>
+	<entry name="OrbitalBombardment" value="Arbitalnaje Bambavańnie"/>
+	<entry name="ParagonGrenadeLauncher" value="Daskanały Hranatakid"/>
+	<entry name="ParagonGrenadeLauncherFlavor" value="Parnyja hranatakidy, ubudavanyja ŭ hetuju madel Daskanałych Vajskovych Ryštunkaŭ, pryznačanyja dla stralby na chadu i raskidvajuć bujnyja askiepkavyja snarady pa vialikaj płoščy."/>
+	<entry name="ParagonWarBlade" value="Daskanałaje Vajskovaje Lazo"/>
+	<entry name="ParagonWarBladeFlavor" value="Zvyčajna abstalavanyja adnym ź vidaŭ śviatoj trojcy ciažkaj zbroi Adepta Sarorytas — ciažkim bołtaram, ciažkim ahniakidam Ministorumu ci mulcimieltaj, — Daskanałyja Vajskovyja Ryštunki taksama majuć vielizarnuju zbroju blizkaha boju. Jaje patresklivyja siłavyja pali dazvalajuć rvać varožuju braniu, niby tonkuju papieru."/>
+	<entry name="ParticleWhip" value="Puha Čaścinak"/>
+	<entry name="ParticleWhipFlavor" value="<string name='Weapons/ParticleFlavor'/>"/>
+	<entry name="PenitentBuzzBlade" value="Hudziučaje Lazo Raskajańnie"/>
+	<entry name="PenitentBuzzBladeFlavor" value="Ustalavanyja na rukach hetych mašynaŭ ahniakidy prakładvajuć šlach vohniennaha razbureńnia, pakul mašyny z hrukatam imčacca da vorahaŭ. Ichnyja hihanckija vostryja dyskavyja piły kožnym šalonym uzmacham prarezvajuć braniu, płoć i kostki."/>
+	<entry name="PhosphorBlaster" value="Fosfarny Błastar"/>
+	<entry name="PhosphorBlasterFlavor" value="<string name='Weapons/PhosphorFlavor'/>"/>
+	<entry name="PhosphorPistol" value="Fosfarny Pistalet"/>
+	<entry name="PhosphorPistolFlavor" value="<string name='Weapons/PhosphorFlavor'/>"/>
+	<entry name="PhosphorSerpenta" value="Fosfarnaja Serpienta"/>
+	<entry name="PhosphorSerpentaFlavor" value="<string name='Weapons/PhosphorFlavor'/>"/>
+	<entry name="PhosphorTorch" value="Fosfarnaja Pachodnia"/>
+	<entry name="PhosphorTorchFlavor" value="<string name='Weapons/FlamerFlavor'/>"/>
+	<entry name="PhotonGrenade" value="Fatonnaja Hranata"/>
+	<entry name="PhotonGrenadeFlavor" value="Abarončyja hranaty, takija jak fatonnyja hranaty T'aŭ, što vypuskajuć šmatspektralnaje śviatło i hukavy impuls, majuć padvojnaje pryznačeńnie. Ich kidajuć, kab dezaryjentavać voraha, jaki idzie ŭ ataku, a pad abstrełam — kab uźniać vobłaki hazu ci dymu i schavacca za imi."/>
+	<entry name="PlagueSpewer" value="Čumnoje Sapło"/>
+	<entry name="PlagueSpewerFlavor" value="Padčas Jerasi Chorusa Hvardyja Śmierci słaviłasia ŭžyvańniem alchemu — žachliva jedkaha spałučeńnia ahniakidnaj i chimičnaj technalohijaŭ. Paśla dziesiaci tysiač hadoŭ apahańvańnia sučasnyja Čumnyja Maryny nosiać naščadkaŭ hetaj zbroi, u jakich ciapier hniaździacca šmatlikija zaraznyja pošaści Ajca Nurhła. Jany vyviarhajuć vysokakancentravanuju taksyčnuju śliź i atrutny brud. Cieły vorahaŭ kurčacca i vyhinajucca pad naciskam nieźličonych chvarobaŭ, razburajucca i puchnuć, pakul nie pieratvarajucca ŭ masu zaraznaj hnili."/>
+	<entry name="PlasmaCannon" value="Płazmaharmata"/>
+	<entry name="PlasmaCannonFlavor" value="<string name='Weapons/PlasmaFlavor'/>"/>
+	<entry name="PlasmaCutter" value="Płazmavy Razak"/>
+	<entry name="PlasmaCutterFlavor" value="<string name='Weapons/PlasmaFlavor'/>"/>
+	<entry name="PlasmaExterminatorStandard" value="Płazmavy Eksterminatar (Standartny)"/>
+	<entry name="PlasmaExterminatorStandardFlavor" value="<string name='Weapons/PlasmaIncineratorStandardFlavor'/>"/>
+	<entry name="PlasmaExterminatorSupercharged" value="Płazmavy Eksterminatar (Supierpierahružany)"/>
+	<entry name="PlasmaExterminatorSuperchargedFlavor" value="<string name='Weapons/PlasmaIncineratorStandardFlavor'/>"/>
+	<entry name="PlasmaIncineratorStandard" value="Płazmavy Incynieratar (Standartny)"/>
+	<entry name="PlasmaIncineratorStandardFlavor" value="Dziesiać tysiačahodździaŭ vynachodnictva Koŭła prynieśli šmat niečakanych vynikaŭ. Navat niestabilnaja plazmavaja zbroja, pašyranaja siarod mnohich narodaŭ, nie abminuła ŭvahi jahonaha kahitatara. Jahonyja plazmavyja incynieratary ŭzoru «Belizaryus» madeli III značna pieraŭzychodziać raniejšyja impierskija madeli: jany ŭtajmoŭvajuć pieršarodnuju moc zornaha syntezu, kab płavić varožuju braniu. Hetuju technalohiju, dastupnuju tolki Prymarys, užyvajuć va ŭsich maštabach: ad Eksterminataraŭ pamieram ź pistalet da makraplazmavych incynierataraŭ pamieram z Drednoŭt."/>
+	<entry name="PlasmaIncineratorSupercharged" value="Płazmavy Incynieratar (Supierpierahružany)"/>
+	<entry name="PlasmaIncineratorSuperchargedFlavor" value="<string name='Weapons/PlasmaIncineratorStandardFlavor'/>"/>
+	<entry name="PlasmaGrenade" value="Płazmavaja Hranata"/>
+	<entry name="PlasmaGrenadeFlavor" value="Plazmavyja hranaty — nadzvyčaj daskanały vid šturmavych hranataŭ, jaki šyroka vykarystoŭvajuć Aeldary."/>
+	<entry name="PlasmaGun" value="Płazmavaja Puška"/>
+	<entry name="PlasmaGunFlavor" value="<string name='Weapons/PlasmaFlavor'/>"/>
+	<entry name="PlasmaPistol" value="Płazmavy Pistalet"/>
+	<entry name="PlasmaPistolFlavor" value="<string name='Weapons/PlasmaFlavor'/>"/>
+	<entry name="PlasmaRifle" value="Płazmavaja Strelba"/>
+	<entry name="PlasmaRifleFlavor" value="Mnohija narody vykarystoŭvajuć plazmavyja technalohii, niahledziačy na ichnuju nadzvyčajnuju niestabilnaść. T'aŭ addajuć pieravahu varyjantu, jaki achviaruje častkaj spynialnaj mocy dziela bolšaj biaśpieki strałka."/>
+	<entry name="PowerAxe" value="Siłavaja Siakiera"/>
+	<entry name="PowerAxeFlavor" value="<string name='Weapons/PowerFlavor'/>"/>
+	<entry name="PowerFist" value="Siłavy Kułak"/>
+	<entry name="PowerFistFlavor" value="<string name='Weapons/PowerFlavor'/>"/>
+	<entry name="PowerKlaw" value="Siłavaja Klušnia"/>
+	<entry name="PowerKlawFlavor" value="<string name='Weapons/KlawFlavor'/>"/>
+	<entry name="PowerMaul" value="Siłavaja Kuvałda"/>
+	<entry name="PowerMaulFlavor" value="<string name='Weapons/PowerFlavor'/>"/>
+	<entry name="PowerScourge" value="Siłavaja Puha"/>
+	<entry name="PowerScourgeFlavor" value="<string name='Weapons/PowerFlavor'/>"/>
+	<entry name="PowerSword" value="Siłavy Mieč"/>
+	<entry name="PowerSwordFlavor" value="<string name='Weapons/PowerFlavor'/>"/>
+	<entry name="PulseBomb" value="Impulsnaja Bomba"/>
+	<entry name="PulseBombFlavor" value="<string name='Weapons/PulseFlavor'/>"/>
+	<entry name="PulseBlaster" value="Impulsny Błastar"/>
+	<entry name="PulseBlasterFlavor" value="<string name='Weapons/PulseFlavor'/>"/>
+	<entry name="PulseDisintegrator" value="Impulsny Dezyntehratar"/>
+	<entry name="PulseDisintegratorFlavor" value="Unikalnaje ciažkaje ŭzbrajeńnie Tantałusa vykarystoŭvaje niestabilnuju formu ciomnaj materyi — ciomnaśviatło, zdabytaje ź Iłmai, čornych soncaŭ, skradzienych z realnaj prastory. Adzin streł dezyntehratara zdolny raspylić najciažejšaha braniavanaha praciŭnika, a impulsny dezyntehratar vypuskaje ceły śmiertanosny załp takich strełaŭ, zastajučysia pryjemna chałodnym navobmacak."/>
+	<entry name="PulseDriverCannon" value="Impulsnaja Drajvier-Harmata"/>
+	<entry name="PulseDriverCannonFlavor" value="<string name='Weapons/PulseFlavor'/>"/>
+	<entry name="PulseLaser" value="Impulsny Łazier"/>
+	<entry name="PulseLaserFlavor" value="<string name='Weapons/LaserFlavor'/>"/>
+	<entry name="PulseRifle" value="Impulsnaja Strelba"/>
+	<entry name="PulseRifleFlavor" value="<string name='Weapons/PulseFlavor'/>"/>
+	<entry name="PulseSubmunitionsCannon" value="Impulsnaja Subpatronnaja Harmata"/>
+	<entry name="PulseSubmunitionsCannonFlavor" value="<string name='Weapons/PulseFlavor'/>"/>
+	<entry name="PrehensilePincer" value="Učepistaja Klušnia"/>
+	<entry name="PrehensilePincerFlavor" value="<string name='Weapons/TailBiomorphFlavor'/>"/>
+	<entry name="PrismCannonDispersed" value="Pryzmavaja Harmata (Raśsiejanaja)"/>
+	<entry name="PrismCannonDispersedFlavor" value="Pryzmavyja harmaty, jakija zvyčajna ŭstaloŭvajuć na Ahniavych Pryzmach, šmatkroć uzmacniajuć moc intensiŭnaha łaziera praź biascenny psychakryštal, stvarajučy razburalny ŭdar. Jaho možna pa žadańni zasiarodzić u vuzkim pramiani ci pašyryć, kab źniščyć bolšuju płošču."/>
+	<entry name="PrismCannonFocused" value="Pryzmavaja Harmata (Sfakusavanaja)"/>
+	<entry name="PrismCannonFocusedFlavor" value="<string name='Weapons/PrismCannonDispersedFlavor'/>"/>
+	<entry name="PrismCannonLance" value="Pryzmavaja Harmata (Dzida)"/>
+	<entry name="PrismCannonLanceFlavor" value="<string name='Weapons/PrismCannonDispersedFlavor'/>"/>
+	<entry name="PsychicMaelstrom" value="Psichičny Vir"/>
+	<entry name="PsychicMaelstromFlavor" value="Telekinetyk zasiarodžvaje ŭsiu svaju razumovuju moc na stvareńni vielizarnaha viru razburalnaj siły i vypuskaje buru psichičnych enerhijaŭ, jakija całkam pahłynajuć vorahaŭ."/>
+	<entry name="PsychicOverload" value="Psichičnaja Pierahruzka"/>
+	<entry name="PsychicOverloadFlavor" value="<string name='Actions/Tyranids/PsychicOverloadFlavor'/>"/>
+	<entry name="PsychicScream" value="Psichičny Kryk"/>
+	<entry name="PsychicScreamFlavor" value="Praz svajho vasała Rozum Vulla vypuskaje praniźlivy kryk čystaj psichičnaj enerhii, jaki raździraje rozumy ŭsich, chto apynuŭsia na jahonym šlachu."/>
+	<entry name="PsychicTendrilNeuroblast" value="Psichičnyja Ščupalcy (Niejravybuch)"/>
+	<entry name="PsychicTendrilNeuroblastFlavor" value="Norn-Emisar — istota ź nievierahodnaj psichičnaj mocaj. Jana moža prystasoŭvać svaje razumovyja zdolnaści dla ŭdaraŭ pa asobnych praciŭnikach, bujnych złučeńniach i navat mašynach, pierš čym nablizicca i puścić u chod pačvarnyja kipciury…"/>
+	<entry name="PsychicTendrilNeurolance" value="Psichičnyja Ščupalcy (Niejradzida)"/>
+	<entry name="PsychicTendrilNeurolanceFlavor" value="<string name='Weapons/PsychicTendrilNeuroblastFlavor'/>"/>
+	<entry name="PteraxiiTalons" value="Kipciury Pteraksija"/>
+	<entry name="PteraxiiTalonsFlavor" value="<string name='Weapons/MeleeFlavor'/>"/>
+	<entry name="QuadIonTurretOvercharged" value="Čaćviarnaja Ijonnaja Turel (Pierahružanaja)"/>
+	<entry name="QuadIonTurretOverchargedFlavor" value="<string name='Weapons/IonFlavor'/>"/>
+	<entry name="QuadIonTurretStandard" value="Čaćviarnaja Ijonnaja Turel (Standartnaja)"/>
+	<entry name="QuadIonTurretStandardFlavor" value="<string name='Weapons/IonFlavor'/>"/>
+	<entry name="QuestorCognisHeavyStubber" value="Ciažki Stabier · Kvestar Kohnis"/>
+	<entry name="QuestorCognisHeavyStubberFlavor" value="Ciažki stabier «Kvestar» dadaje Armihieru Chelvierynu jašče bolš ciažkaj ahniavoj mocy, ale varta pamiatać, što heta zbroja kohnis. Jahonyja duchi mašyny abudžanyja nastolki, što zbroja moža dziejničać niezaležna ad pilota Rycara."/>
+	<entry name="RadSaturation" value="<string name='Actions/AdeptusMechanicus/RadSaturation'/>"/>
+	<entry name="RadSaturationFlavor" value="<string name='Actions/AdeptusMechanicus/RadSaturationFlavor'/>"/>
+	<entry name="RadiumCarbine" value="Radyjevy Karabin"/>
+	<entry name="RadiumCarbineFlavor" value="<string name='Weapons/RadiumFlavor'/>"/>
+	<entry name="RadiumSerpenta" value="Radyjevaja Serpienta"/>
+	<entry name="RadiumSerpentaFlavor" value="<string name='Weapons/RadiumFlavor'/>"/>
+	<entry name="RailgunWithSolidShot" value="Rejkavaja Puška z Sucelnym Snaradam"/>
+	<entry name="RailgunWithSolidShotFlavor" value="<string name='Weapons/RailFlavor'/>"/>
+	<entry name="RangerLongRifle" value="Doŭhaja Strelba Rejndžara"/>
+	<entry name="RangerLongRifleFlavor" value="Doŭhija strelby Rejndžaraŭ — dakładnyja pryłady, zdolnyja paražać słabyja miescy ŭ brani celi navat na nadzvyčaj vialikich adlehłaściach."/>
+	<entry name="RapidFireBattleCannon" value="Bajavaja Harmata Chutkaha Ahniu"/>
+	<entry name="RapidFireBattleCannonFlavor" value="Hetaja dalnabojnaja harmata — adpaviednik bujnakalibernaj artyleryjskaj harmaty, zamacavanaj na ruce Impierskaha Rycara. Chutkaja aŭtamatyčnaja pierazaradka dazvalaje vieści dakładny ahoń ź vielizarnym tempam, a vybuchi snaradaŭ nanosiać žachlivyja straty. Jaje časta vykarystoŭvajuć suprać połčyščaŭ piachoty, siarednich tankaŭ i eskadronaŭ lohkich mašynaŭ."/>
+	<entry name="Razorflail" value="Brytvapuha"/>
+	<entry name="RazorflailFlavor" value="Brytvapuhi vykarystoŭvajuć parami: na pieršy pohlad jany nahadvajuć doŭhija, chistkija i niazručnyja miačy. Ale adnym rucham zapiaścia kožnaja ź ich moža padzialicca na častki i chvasnuć, jak puha. Ichnyja śvistlivyja lozy amal niemahčyma zablakavać ci paryravać."/>
+	<entry name="ReaperAutocannon" value="Aŭtaharmata Žniaca"/>
+	<entry name="ReaperAutocannonFlavor" value="Isnuje admysłovy vid dvuchstvolnaj aŭtaharmaty, viadomy jak «Žniec», jakim vojski Impieratara ŭžo nie karystajucca. Jaho pieravažna vykarystoŭvajuć Terminatary Chaosu: spustašalny hrad strełaŭ značna pavialičvaje šaniec trapić u niaščasnych, što apynulisia ŭ ichnym prycele."/>
+	<entry name="ReaperLauncherStarshotMissile" value="Rakietnaja Ŭstaloŭka Žniejara (Rakieta Zornystreł)"/>
+	<entry name="ReaperLauncherStarshotMissileFlavor" value="Rakietnyja ŭstaloŭki Žniejaraŭ, jakija śmiertanosna vykarystoŭvajuć vajary aspektu Ciomnych Žniejaraŭ, vypuskajuć hrad braniabojnych rakiet «Zornyroj». Niekatoryja Ciomnyja Žniejary taksama karystajucca bolš mahutnymi rakietami «Zornystreł»: jany stralajuć radziej, ale dazvalajuć biespakarana paražać varožyja tanki i ŭmacavańni."/>
+	<entry name="ReaperLauncherStarswarmMissile" value="Rakietnaja Ŭstaloŭka Žniejara (Rakieta Zornyroj)"/>
+	<entry name="ReaperLauncherStarswarmMissileFlavor" value="<string name='Weapons/ReaperLauncherStarshotMissileFlavor'/>"/>
+	<entry name="RendingClaws" value="Raździralnyja Kipciury"/>
+	<entry name="RendingClawsFlavor" value="Ćviordyja, jak dyjament, končyki hetych kipciuroŭ zdolnyja raździrać braniu."/>
+	<entry name="RodOfCovenantMelee" value="Žazło Zapavietu (Blizki Boj)"/>
+	<entry name="RodOfCovenantMeleeFlavor" value="Žazło Zapavietu — pryłada chutkaj kary dla tych, kaho Pretaryjancy Tryjarchaŭ pryznali niavartymi. U navieršy kožnaha žazła mahutnaje siłavoje pole ŭtrymlivaje burlivy askiepak pamirajučaj zorki, zdolny prapalić varožuju braniu, niby suchi perhament. Nośbit taksama moža skiravać hetuju enerhiju piakučym razradam: choć jahonaja dalokaść małaja, jon pieratvaraje navat Niekrona ŭ tlejučuju łužynu spłaŭlenaha metału. Arhaničnyja istoty prosta vybuchajuć vobłakami pałajučaha popiełu."/>
+	<entry name="RodOfCovenantRanged" value="Žazło Zapavietu (Daloki Boj)"/>
+	<entry name="RodOfCovenantRangedFlavor" value="<string name='Weapons/RodOfCovenantMeleeFlavor'/>"/>
+	<entry name="RokkitKannon" value="Rakietnaja Hrymata"/> <!-- Megatrakk Scrapjet -->
+	<entry name="RokkitKannonFlavor" value="Lotčyk, moža, i ŭpaŭ ź nieba, ale jahony Dakka-Źniščała nie straciŭ nivodnaj zbroi. Bolš za toje, rakiety sa stužačnaj padačaj vydatna prystasavanyja da naziemnaha žyćcia: jany pieratvarajuć varožuju piachotu ŭ drobny tuman. Kamu tut treba celicca?"/>
+	<entry name="RokkitLauncha" value="Rakietakid"/>
+	<entry name="RokkitLaunchaFlavor" value="Hruby, ale prosty ŭ vyrabie rakietakid — karotkaja toŭstaja pałka z prostym spuskavym mechanizmam. Jon dazvalaje Orku na «biaśpiečnym» kancy vypuścić sumnieŭnuju na vyhlad rakietu pryblizna ŭ bok voraha."/>
+	<entry name="RollOverThem" value="“Raściśnicie Ich!”"/>
+	<entry name="RuptureCannon" value="Razryŭnaja Harmata"/>
+	<entry name="RuptureCannonFlavor" value="Hetaja zbroja chutka vypuskaje adzin za adnym dva roznyja snarady. Pieršy — razduty klešč, jaki łopajecca pry ŭdary, ablivajučy cel hustym maślanistym rečyvam. Druhi — nasiennaja karobačka, jakaja ŭstupaje ŭ reakcyju ź viazkimi reštkami klašča. Uźnikaje impłazija, zdolnaja navat vyviernuć braniavanuju mašynu navyvarat."/>
+	<entry name="SaddlegitWeapon" value="Zbroja Siedłavoha Hita"/>
+	<entry name="SaddlegitWeaponFlavor" value="Choć siedłavy hit macniejšy za inšych Hretčynaŭ, jahonaja zbroja blizkaha boju ŭjaŭlaje małuju pahrozu ŭ paraŭnańni z hruvastkim Chłopcam — Źvieram Snahaj, jaki siadzić pobač, ci jahonym pačvarnym Skvihaviaprukom."/>
+	<entry name="Scissorhand" value="Ruka-Nažnicy"/>
+	<entry name="ScissorhandFlavor" value="Ruka-nažnicy krychu nahadvaje chirurhičnyja nažnicy i ŭtrymlivaje darahija taksyny, kab jaje nośbit moh lepiej abiasškodžvać tych, kamu adrazaje kaniečnaści."/>
+	<entry name="ScorpionCannon" value="Harmata Skarpijona"/>
+	<entry name="ScorpionCannonFlavor" value="Hetuju šmatstvolnuju supraćpiachotnuju zbroju ŭstaloŭvajuć tolki ŭ adnym miescy — na vialikim vyhnutym chvaście demaničnaj mašyny Łatunievaha Skarpijona. Z vyšyni jana ź lohkaściu kosić ščylnyja šerahi varožych vojskaŭ na słavu Kchorna."/>
+	<entry name="ScythingTalons" value="Kipciury-Kosy"/>
+	<entry name="ScythingTalonsFlavor" value="Kipciury-kosy — doŭhija kipciury z zubčastaha chitynu z vostrymi, jak brytva, krajami."/>
+	<entry name="SeekerMissile" value="Samanavodnaja Rakieta"/>
+	<entry name="SeekerMissileFlavor" value="Samanavodnyja rakiety — adnarazovaja zbroja, jakuju zvyčajna navodziać na celi celeŭkazalnikami, choć mahčymy i samastojny zapusk."/>
+	<entry name="SeismicAssaultCoalescent" value="Siejśmičnaja Ataka (Kaalescentnaja)"/>
+	<entry name="SeismicAssaultCoalescentFlavor" value="Kamień treskajecca, a rudy imhnienna zharajuć u sierabrystuju paru, kali Askiepak K'tan vyciahvaje z hłybiniaŭ chvali mahmy."/>
+	<entry name="SeismicAssaultTranscendent" value="Siejśmičnaja Ataka (Transcendentalnaja)"/>
+	<entry name="SeismicAssaultTranscendentFlavor" value="<string name='Weapons/SeismicAssaultCoalescentFlavor'/>"/>
+	<entry name="SensoryOverload" value="Sensarnaja Pierahruzka"/>
+	<entry name="SensoryOverloadDescription" value="Nanosić škodu i asłablaje varožuju cel."/>
+	<entry name="SensoryOverloadFlavor" value="Psajkier siahaje da nervovych centraŭ vorahaŭ i pierahružaje ich, rychtujučy achviaraŭ da svajho śmiarotnaha dotyku."/>
+	<entry name="SerpentShield" value="Źmiainy Ščyt"/>
+	<entry name="SerpentShieldFlavor" value="Chvalevyja Źmiei Aeldary nastupajuć pad prykryćciom mahutnych ščytoŭ. Ich možna razradzić, vypuściŭšy pierad saboj chvalu čystaj siły, jakaja źbivaje vorahaŭ z noh."/>
+	<entry name="ServoArm" value="Servaruka"/>
+	<entry name="ServoArmFlavor" value="Technažracy-Mašynabačcy i ichnyja słuhi-servitary časta majuć mahutnyja servaruki. Hetyja mechanizavanyja kaniečnaści adnolkava lohka vykonvajuć składany ramont na poli boju i vyciskajuć žyćcio z voraha. Choć jany nanosiać udary pavolna, kali dabrasłavionaja hidraŭlika klušni servaruki zmykajecca i pačynaje ściskać, voraha čakaje žachlivaja i niaŭchilnaja śmierć."/>
+	<entry name="ShadowWeaver" value="Tkač Cieniaŭ"/>
+	<entry name="ShadowWeaverFlavor" value="<string name='Weapons/MonofilamentFlavor'/>"/>
+	<entry name="Shadowlimbs" value="Cienievyja Kancaviny"/>
+	<entry name="ShadowlimbsFlavor" value="Sustrecca z Umbraj u bai — značyć vytrymać niaspynny nacisk skažonych žachaŭ, nazapašanych za miljony hadoŭ isnavańnia hetaj cieniavoj istoty paśla taho, što zdaryłasia ź joju ŭ hłybokaj staražytnaści. Hetyja kašmary ŭtvoranyja z samoj sutnaści Umbry i zusim nia prosta mroi: jany adčuvalnyja i śmiertanosnyja."/>
+	<entry name="SingingSpearMelee" value="Piavučaja Dzida (Blizki Boj)"/>
+	<entry name="SingingSpearMeleeFlavor" value="Kinutaja psajkieram Aeldary, piavučaja dzida moža pranizać i braniu, i płoć i zaŭsiody viartajecca da svajho nośbita."/>
+	<entry name="SingingSpearRanged" value="Piavučaja Dzida (Daloki Boj)"/>
+	<entry name="SingingSpearRangedFlavor" value="<string name='Weapons/SingingSpearMeleeFlavor'/>"/>
+	<entry name="ShatterfieldMissile" value="Rakieta · Askiepkavaje Pole"/>
+	<entry name="ShatterfieldMissileFlavor" value="Rakieta «Askiepkavaje Pole» nasamreč utrymlivaje dva asobnyja padryŭnyja jadry. Pry ŭdary pieršaje vysmoktvaje ŭsio ciapło, pieratvarajučy ŭsich u radyjusie vybuchu ŭ krochkija statui. Praz imhnieńnie druhoje jadro vypuskaje ŭdarnuju chvalu, jakaja raźbivaje zamarožanych achviaraŭ na tysiačy kavałkaŭ."/>
+	<entry name="Shockwave" value="Udarnaja Chvala"/>
+	<entry name="ShockwaveFlavor" value="Psajkier ź siłaj plaskaje ŭ dałoni, i huk uzmacniajecca ŭ sto razoŭ, sparadžajučy ŭdarnuju chvalu, jakaja łamaje kostki i źbivaje vorahaŭ z noh."/>
+	<entry name="Shoota" value="Štralała"/>
+	<entry name="ShurikenCannon" value="Šurykienavaja Harmata"/>
+	<entry name="ShurikenCannonFlavor" value="<string name='Weapons/ShurikenFlavor'/>"/>
+	<entry name="ShurikenCatapult" value="Šurykienavaja Katapulta"/>
+	<entry name="ShurikenCatapultFlavor" value="<string name='Weapons/ShurikenFlavor'/>"/>
+	<entry name="ShurikenPistol" value="Šurykienavy Pistalet"/>
+	<entry name="ShurikenPistolFlavor" value="<string name='Weapons/ShurikenFlavor'/>"/>
+	<entry name="Skorcha" value="Vypalvała"/>
+	<entry name="SkorchaFlavor" value="Ulubionaja zbroja orčych padpalnikaŭ, vypalvała — vielizarny ahniakid, jaki zalivaje abrany ŭčastak mahutnym strumieniem pałajučaha paliva. Najčaściej vypalvały ŭstaloŭvajuć na orčyja mašyny, choć niekatoryja Mieki ŭbudoŭvajuć ich i ŭ kambinavanyja štralały."/>
+	<entry name="SkorchaMissile" value="Rakieta-Vypalvała"/>
+	<entry name="SkorchaMissileFlavor" value="Rakiety-vypalvały — zbroja pavodle pryncypu «štralnuŭ i zabyŭ», jakuju piloty Paliłaŭ-Bambiłaŭ vykarystoŭvajuć, kab vykurvać varožuju piachotu z chovanak. Ichnyja bojehałoŭki vybuchajuć pyrskami chimičnaha połymia, što haryć dabiała i robić paśmiešyščam najmacniejšyja ŭmacavańni."/>
+	<entry name="SkyOfFallingStarsCoalescent" value="Nieba Padajučych Źničak (Kaalescentnaje)"/>
+	<entry name="SkyOfFallingStarsCoalescentFlavor" value="Dzika pryhožyja šary zichatlivaha śviatła padajuć z chałodnych hłybiniaŭ kosmasu i, nabližajučysia, razrastajucca ŭ ravučyja zhubnyja zorki."/>
+	<entry name="SkyOfFallingStarsTranscendent" value="Nieba Padajučych Źničak (Transcendentalnaje)"/>
+	<entry name="SkyOfFallingStarsTranscendentFlavor" value="<string name='Weapons/SkyOfFallingStarsCoalescentFlavor'/>"/>
+	<entry name="SkyhammerMissileLauncher" value="Rakietnaja Ŭstaloŭka - Niabiesny Mołat"/>
+	<entry name="SkyhammerMissileLauncherFlavor" value="Hetaja zbroja vypuskaje załpy rakiet, jakija ŭrazajucca ŭ celi z razburalnaj siłaj, — vydatny srodak pieratvareńnia braniavanych mašynaŭ u metalałom."/>
+	<entry name="SkyspearMissileLauncher" value="Rakietnaja Ŭstaloŭka - Niabiesnaja Dzida"/>
+	<entry name="SkyspearMissileLauncherFlavor" value="Rakietnaja ŭstaloŭka «Niabiesnaja Dzida» vypuskaje zahadzia dabrasłavionyja bojehałoŭki-mudracy. Kožnaja ź ich — samastojnaja relikvija, u jakoj pachavanyja pareštki zasłužanaha słuhi ordenu. Mumifikavany mozah hetaha servitara dapaŭniaje aŭtamatyčnuju systemu naviadzieńnia rakiety, dazvalajučy pradbačyć dziejańni varožych pilotaŭ ci navodzicca na jeretyčnaje vypramieńvańnie ichnych apahanienych duchaŭ mašynaŭ. Ad upartaha pieraśledu takoj bojehałoŭki i jaje žudasnaha pilota amal niemahčyma ŭciačy, a servazaradžalniki tanka padtrymlivajuć roŭny temp ahniu."/>
+	<entry name="SkystrikeMissile" value="Rakieta - Niabiesny Ŭdar"/>
+	<entry name="SkystrikeMissileFlavor" value="<string name='Weapons/BlastFlavor'/>"/>
+	<entry name="Slugga" value="Špurlała"/>
+	<entry name="SluggaFlavor" value="Hety pačvarny i hruby pistalet vydatna pasuje svajmu pačvarnamu i hrubamu ŭładalniku: jon dazvalaje zabivać vorahaŭ, stralajučy im va ŭpor u tvar ci prosta zabivajučy ich samoj zbrojaj."/>
+	<entry name="SmashaGun" value="Biejštreł"/>
+	<entry name="SmashaGunFlavor" value="Zasnavany na orčaj traktarnaj technalohii, Biejštreł chapaje cel, padymaje ŭ pavietra i, jak padkazvaje nazva, b'je ab ziamlu. Šmat razoŭ. Mieku-aperataru heta prynosić vialikuju asałodu."/>
+	<entry name="Snazzgun" value="Šykoŭnaštreł"/>
+	<entry name="SnazzgunFlavor" value="Šykoŭnaštreły — cudy orčaj techničnaj kiemlivaści. Ichnyja ŭładalniki marnujuć nieźličonyja zuby, kab da ŭlubionych pušak prymacavali dadatkovyja stvały, barabannyja kramy i ŭsialakija prybambasy dy štukoviny. Vyniki mohuć stralać vobłakami pałajučych kulaŭ, plazmavymi razradami ci załpami reaktyŭnych hranataŭ."/>
+	<entry name="SniperRifle" value="Snajpierskaja Strelba"/>
+	<entry name="SniperRifleFlavor" value="Snajpierskija strelby majuć mahutnyja aptyčnyja pryceły, jakija dazvalajuć strałku biespamyłkova paražać słabyja miescy i dalokich vorahaŭ. Niekatoryja kamandziry ličać takuju zbroju biasčesnaj, ale jany ŭ mienšaści. Bolšaść razumieje: praktyčny padychod i miortvyja vorahi vyjhrajuć bolš bitvaŭ, čym honar kali-niebudź zmoža."/>
+	<entry name="SonicBlaster" value="Hukavy Błastar"/>
+	<entry name="SonicBlasterFlavor" value="Kali Šumavy Maryn hraje ryfy na svaim hukavym błastary, z instrumentu vylataje chvala za chvalaj razburalnych harmonikaŭ. Nievierahodny huk razryvaje cel na častki i pasyłaje jaje dušu prosta da Prynca Ŭciech."/>
+	<entry name="SoulBlaze" value="Padpalnik Duš"/>
+	<entry name="SoulBlazeFlavor" value="Niekatoraja zbroja, nasyčanaja psichičnaj siłaj, padpalvaje samu dušu i pahłynaje niaščasnuju achviaru ŭ vobłakach pryvidnaha ahniu."/>
+	<entry name="SoulburnerCannon" value="Harmata - Padpalnik Duš"/>
+	<entry name="SoulburnerCannonFlavor" value="Piakielnaja harmata, jakaja čerpaje bojeprypasy prosta z Varpu — z kipiačaj kryvi, što źbirajecca pad łatunievym tronam Kchorna ŭ hłybini Carstvaŭ Chaosu. Hetaja kroŭ tak źniaviečanaja pakutami, što prahnie dušaŭ žyvych."/>
+	<entry name="SoulflayerTendrils" value="Ščupalcy Pahłynalnika Duš"/>
+	<entry name="SoulflayerTendrilsFlavor" value="<string name='Weapons/MeleeFlavor'/>"/>
+	<entry name="SoulShelling" value="<string name='Actions/Drukhari/SoulShelling'/>"/>
+	<entry name="SoulShellingFlavor" value="<string name='Actions/Drukhari/SoulShellingFlavor'/>"/>
+	<entry name="SpaceMarineShotgun" value="Drabavik Kaśmičnaha Maryna"/>
+	<entry name="SpaceMarineShotgunFlavor" value="<string name='Weapons/StubFlavor'/>"/>
+	<entry name="KustomShoota" value="Ułušanaja Štralała"/>
+	<entry name="KustomShootaFlavor" value="Choć Kamandosy i chitryja jak dla Orkaŭ, jany ŭsio adno zastajucca Orkami. Heta vidać pa ichnym uzbrajeńni: zamiest dakładnaha ahniu bolš prafesijnych vyviednikaŭ jany vybirajuć šmatstvolnyja ŭłušanyja štralały, jakija vyviarhajuć škvał dakki."/>
+	<entry name="SpineBanks" value="Miachi Śpinnych Šypoŭ"/>
+	<entry name="SpineBanksFlavor" value="Miachi vybuchovych śpinnych šypoŭ, ubudavanyja ŭ pancyry niekatorych Karnifeksaŭ, taksama mohuć abstrelvać voraha padčas kidka Tyranida ŭ ataku."/>
+	<entry name="SpiritSyphon" value="Sifon Duš"/>
+	<entry name="SpiritSyphonFlavor" value="Parazytyčnaja mašyna Kronas moža vypuskać pole zhubnaj enerhii, jakoje dazvalaje joj siłkavacca tymi, chto pobač."/>
+	<entry name="SplinterCannon" value="Askiepkavaja Harmata"/>
+	<entry name="SplinterCannonFlavor" value="<string name='Weapons/SplinterFlavor'/>"/>
+	<entry name="SplinterPods" value="Askiepkavyja Kapsuły"/>
+	<entry name="SplinterPodsFlavor" value="<string name='Weapons/SplinterFlavor'/>"/>
+	<entry name="SplinterRifle" value="Askiepkavaja Strelba"/>
+	<entry name="SplinterRifleFlavor" value="<string name='Weapons/SplinterFlavor'/>"/>
+	<entry name="SporeMineCysts" value="Sporavyja Minnyja Cysty"/>
+	<entry name="SporeMineCystsFlavor" value="Hetyja łunałyja žachi vałodajuć zarodkavym rozumam, ale niebiaśpieka kryjecca nie ŭ im. Ichnyja krochkija cieły poŭnyja atrutaŭ, taksynaŭ, virusaŭ i jedkich chimikataŭ. Kali piaščotnyja ščupalcy adčuvajuć voraha, usia hrupa minaŭ vybuchaje, raskidvajučy śmiertanosnaje načyńnie pa vialikaj płoščy."/>
+	<entry name="SporeMineLauncher" value="Puskavaja Ŭstaloŭka Sporavych Min"/>
+	<entry name="SporeMineLauncherFlavor" value="<string name='Weapons/SporeMineCystsFlavor'/>"/>
+	<entry name="SquighogJaws" value="Skivica Skvihaviapruka"/>
+	<entry name="SquighogJawsFlavor" value="Niby mahutnyja skivicy Skvihaviapruka niedastatkova mocnyja, mnohija Chłopcy — Źviary Snahi prosiać miascovaha Doka ci Mieka ŭzmacnić ich u svajoj jezdavoj istoty. U vyniku jaje ŭkus robicca nia słabiejšy za Ohryna. A sam Skvihaviapruk — udvaja zlejšy."/>
+	<entry name="StaffOfLight" value="Posach Śviatła"/>
+	<entry name="StaffOfLightFlavor" value="Posach śviatła — i zbroja, i symbal ułady. Jahonaje dreŭka nasamreč chavaje stryžań enerhahieneratara, a navierša — tonka naładžanuju fakusavalnuju pryładu, jakaja dazvalaje nośbitu vypuskać u vorahaŭ patresklivyja razrady enerhii."/>
+	<entry name="Starcannon" value="Zornaja Harmata"/>
+	<entry name="StarcannonFlavor" value="Toje, što Čałaviek stvaraje plazmavuju zbroju, jakaja časta kalečyć ci zabivaje nośbita, śviedčyć pra jahonuju duraść. Zornyja i soniečnyja harmaty nia majuć takoha niedachopu: ichnyja plazmavyja jadry vypracoŭvajuć zorny žar, a sami harmaty zastajucca chałodnymi navobmacak."/>
+	<entry name="StingerPistol" value="Džałavy Pistalet"/>
+	<entry name="StingerPistolFlavor" value="Džałavy pistalet — lohkaja asabistaja zbroja z doŭhim, padobnym da špryca stvałom i atrutnaj kramaj, jakaja ŭtrymlivaje nadzvyčaj dziejsnyja taksyny. Jon vypuskaje doŭhuju połuju šklanuju ihołku, zdolnuju prabić skuru voraha i ŭvieści taksyny prosta ŭ kroŭ — ź niaźmienna žachlivymi vynikami."/>
+	<entry name="StingerPod" value="Stynhier-Kapsuły"/>
+	<entry name="StingerPodFlavor" value="Mašyny bolu Tałosy časta ŭzbrojenyja złaviesnymi pryładami, jakija vypuskajuć mahutnyja impulsy čystaj pakuty. Achviary hetaj zbroi niaredka łamajuć ułasnyja kostki ci razryvajuć orhany siłaj balučych sutarhaŭ. Acalełyja zastyvajuć u katatonii ad bolu i nia zdolnyja abaraniacca ad kryvavych praceduraŭ Tałosa."/>
+	<entry name="StingerSalvo" value="Džałastreł"/>
+	<entry name="StingerSalvoFlavor" value="Džałastreły — prostaja, ale efektyŭnaja zbroja, jakaja vypuskaje šerahi metrovych šypoŭ, vostrych, jak brytva."/>
+	<entry name="StikkaMelee" value="Paałka (Blizki Boj)"/>
+	<entry name="StikkaMeleeFlavor" value="Vialiki hruby harpun, jakim karystajucca Chłopcy-Skvihaviapruki z orčaj subkultury Źviaroŭ Snahaŭ. Pakolki hetaja kultura zasiarodžanaja na palavańni, harpuny časta abstaloŭvajuć łancuhami, kab valić bujniejšuju zdabyču, ci rakietnymi paskaralnikami, kab pavialičyć dalokaść i prabivalnuju zdolnaść."/>
+	<entry name="StikkaRanged" value="Paałka (Daloki Boj)"/>
+	<entry name="StikkaRangedFlavor" value="<string name='Weapons/StikkaMeleeFlavor'/>"/>
+	<entry name="Stikkbomb" value="Lipkaja Vybuchała"/>
+	<entry name="StikkbombFlavor" value="<string name='Weapons/FragGrenadeFlavor'/>"/>
+	<entry name="Stomp" value="Tupat"/>
+	<entry name="StormBolter" value="Štarmavy Bołtar"/>
+	<entry name="StormBolterFlavor" value="<string name='Weapons/BoltFlavor'/>"/>
+	<entry name="StormfuryMissiles" value="Rakiety · Štarmavaja Lutaść"/>
+	<entry name="StormfuryMissilesFlavor" value="Hetyja ciažkija supraćbraniavyja rakiety zamacavanyja na rulavych pavierchniach Hramavoha Ŭdaru. Jany dapaŭniajuć jahony mahutny supraćbraniavy arsenał, nie nahružajučy i biez taho pierahružanyja enerhietyčnyja systemy Štarmavoha Chutkara."/>
+	<entry name="StormstrikeMissile" value="Rakieta - Štarmavy Ŭdar"/>
+	<entry name="StormstrikeMissileFlavor" value="Rakiety «Štarmavy Ŭdar» vybuchajuć z ahłušalnym hrukatam, ad jakoha ŭsie ŭ radyjusie vybuchu chistajucca i hublajuć aryjentacyju."/>
+	<entry name="StranglethornCannon" value="Harmata - Zadušlivy Šyp"/>
+	<entry name="StranglethornCannonFlavor" value="Hetaja zbroja vypuskaje nasiennyja karobački, jakija vyrastajuć za ličanyja sekundy, raspuskajučy va ŭsie baki kručkavatyja ščupalcy."/>
+	<entry name="SulphurBreath" value="Sierny Podych"/>
+	<entry name="SulphurBreathFlavor" value="<string name='Weapons/FlamerFlavor'/>"/>
+	<entry name="Suncannon" value="Soniečnaja Harmata"/>
+	<entry name="SuncannonFlavor" value="<string name='Weapons/StarcannonFlavor'/>"/>
+	<entry name="SupaLobba" value="Supir Kidała"/>
+	<entry name="SupaLobbaFlavor" value="Bolšaść kidałaŭ — vialikija šumnyja minamioty, jakija zvyčajna ŭstaloŭvajuć na Vajavyja Fury."/>
+	<entry name="SupremacyRailgun" value="Rejkavaja Puška Pieravaha"/>
+	<entry name="SupremacyRailgunFlavor" value="<string name='Weapons/RailFlavor'/>"/>
+	<entry name="SuperHeavyExplosion" value="Zvyšciažki Vybuch"/>
+	<entry name="SynapticDisintegrator" value="Sinaptyčny Dezyntehratar"/>
+	<entry name="SynapticDisintegratorFlavor" value="Hetaja strelba vypuskaje ścisnuty leptonny pramień, jaki źniščaje sinaptyčnuju tkanku. Pačynajučy z mozhu celi i za mikrasekundy achoplivajučy ŭsio cieła, malekuły hublajuć suviazi adna z adnoj. Niaščasnaja achviara biaśsilna padaje na ziamlu, niby lalka z abrezanymi nitkami."/>
+	<entry name="SynapticObliterator" value="Sinaptyčny Abliteratar"/>
+	<entry name="SynapticObliteratorFlavor" value="Asabliva žachlivaje tvareńnie Niekronaŭ, sinaptyčny abliteratar zasiarodžanym impulsam subatamnych čaścinak razryvaje malekularnyja suviazi luboj celi i raździraje jaje ŭ radyjeaktyŭnym vybuchu."/>
+	<entry name="TacticalSupportTurret" value="Taktyčnaja Turel Padtrymki DS8"/>
+	<entry name="TacticalSupportTurretFlavor" value="Taktyčnyja tureli padtrymki pieravoziać na padvieskach uzdoŭž bartoŭ desantnych karabloŭ «Kasatka». Heta aŭtamatyzavanyja abarončyja batarei, jakija padtrymlivajuć udarnyja atrady Vajaroŭ Ahniu. Braniavanyja tureli padajuć prosta ŭ boj i razhortvajucca ŭ stacyjanarnyja pazycyi, dadajučy svaju ahniavuju moc. Kožnaja turel zaprahramavanaja na samaźniščeńnie, kali datčyki vyjaviać mahčymaść zachopu ci starońniaha ŭmiašańnia. Dziakujučy hetamu vorahi nikoli nia zmohuć paviarnuć pieradavuju zbroju T'aŭ suprać ich samich."/>
+	<entry name="TankbustaBomb" value="Vybuchała-Tankaboj"/>
+	<entry name="TankbustaBombDescription" value="<string name='Weapons/MeltaBombDescription'/>"/>
+	<entry name="TankbustaBombFlavor" value="Vybuchały-tankaboi — fuzijonnyja zarady, pryznačanyja prapalvać braniavany korpus za ličanyja sekundy."/>
+	<entry name="TaserGoad" value="Elektrašokier Stymuł"/>
+	<entry name="TaserGoadFlavor" value="<string name='Weapons/TaserFlavor'/>"/>
+	<entry name="TaserLance" value="Elektrašokier Dzida"/>
+	<entry name="TaserLanceFlavor" value="<string name='Weapons/TaserFlavor'/>"/>
+	<entry name="Tentaclids" value="Tentaklidy"/>
+	<entry name="TentaclidsFlavor" value="Hetyja žyvyja rakiety šukajuć pavietranuju zdabyču, upivajucca ŭ celi zazubranymi ikłami, a zatym vypuskajuć mahutny bijaelektryčny impuls."/>
+	<entry name="TeslaCarbine" value="Tesła-Karabin"/>
+	<entry name="TeslaCarbineFlavor" value="<string name='Weapons/TeslaFlavor'/>"/>
+	<entry name="TeslaSphere" value="Tesła-Śfiera"/>
+	<entry name="TeslaSphereFlavor" value="<string name='Weapons/TeslaFlavor'/>"/>
+	<entry name="TheArdentBladeMelee" value="Lazo Złosnaści (Blizki Boj)"/>
+	<entry name="TheArdentBladeMeleeFlavor" value="Kažuć, hety achutany połymiem klinok — uvasobleny hnieŭ Impieratara. Padčas Palatynskaha Kryžovaha Pachodu Śviataja Seleścina zdabyła jaho razam sa svajoj załatoj siłavoj branioj u daŭno stračanaj śviatyni Śviatoj Kaciaryny na śviecie-śviatyni Sanktus Lis."/>
+	<entry name="TheArdentBladeRanged" value="Lazo Złosnaści (Daloki Boj)"/>
+	<entry name="TheArdentBladeRangedFlavor" value="<string name='Weapons/TheArdentBladeMeleeFlavor'/>"/>
+	<entry name="TheEmperorsVengeance" value="<string name='Actions/SistersOfBattle/TheEmperorsVengeance'/>"/>
+	<entry name="TheEmperorsVengeanceFlavor" value="<string name='Actions/SistersOfBattle/TheEmperorsVengeanceFlavor'/>"/>
+	<entry name="ThresherScythe" value="Kasa Małaćbita"/>
+	<entry name="ThresherScytheFlavor" value="<string name='Weapons/TailBiomorphFlavor'/>"/>
+	<entry name="ThunderHammer" value="Hramavy Mołat"/>
+	<entry name="ThunderHammerFlavor" value="Pry ŭdary hramavy mołat vyzvalaje vielizarny vybuch enerhii, jaki špurlaje voraha na ziamlu i ahłušaje jaho — kali toj uvohule vyžyvie. Razam z raźdušvalnaj vahoj samoha mołata heta robić jaho nievierahodna śmiertanosnaj zbrojaj."/>
+	<entry name="ThunderhawkCannon" value="Harmata · Hramavy Karšak"/>
+	<entry name="ThunderhawkCannonFlavor" value="Hramavy Karšak pieravažna spadziajecca na pravieranyja technalohii, kab dastavić svoj desant Adeptus Astartes da miesca vysadki. Jahonaje ŭzbrajeńnie hetak ža nadziejnaje: ciažkija bołtary, łazharmaty… i vielmi vialikaja ciažkaja harmata. Jany zabiaśpiečvajuć ahniavoje prykryćcio, zdolnaje dać rady luboj pahrozie."/>
+	<entry name="ThunderfireCannon" value="Harmata Hrymotnaha Ahniu"/>
+	<entry name="ThunderfireCannonFlavor" value="Harmata Hrymotnaha Ahniu — kalasalnaja šmatstvolnaja artyleryjskaja zbroja. Jana zavialikaja dla adnaho čałavieka, tamu ŭ boj jaje dastaŭlajuć na husienicach u supravadžeńni strałka-Technamaryna."/>
+	<entry name="ThunderstrikeLasTalon" value="Łazkipciur · Hramavy Ŭdar"/>
+	<entry name="ThunderstrikeLasTalonFlavor" value="Łazkipciur — admysłovaja supraćbraniavaja zbroja, jakuju pieravažna vykarystoŭvajuć Kaśmičnyja Maryny Prymarys. Jon značna lahčejšy za adpaviednuju łazharmatu. Heta źnižaje jahony niepasredny ŭdarny impuls i dalokaść, ale nie bronieprabivalnaść i paškodžańni, tamu jon vydatna pasuje lohkim mašynam, takim jak Štarmavy Chutkar."/>
+	<entry name="TormentGrenadeLaunchers" value="Katavalnyja Hranatakidy"/>
+	<entry name="TormentGrenadeLaunchersFlavor" value="Niekatoryja łunałyja mašyny Drukchary majuć ubudavanyja ŭ korpus hranatakidy, jakija pasyłajuć u varožyja šerahi kalučyja hranaty, što kruciacca ŭ palocie. Kožnaja hranata vyviarhaje vochrystaje vobłaka hazu fantazmaŭ, jaki vyklikaje nievynosny žach u rozumach usich pobač."/>
+	<entry name="ToxicMiasma" value="Taksičnyja Mijazmy"/>
+	<entry name="ToxicMiasmaFlavor" value="Niekatoryja istoty vyłučajuć taksyny, kab atručvać atmasferu śvietu-zdabyčy."/>
+	<entry name="Toxinspike" value="Taksičny Šyp"/>
+	<entry name="ToxinspikeFlavor" value="<string name='Weapons/TailBiomorphFlavor'/>"/>
+	<entry name="TraktorKannon" value="Traktarnaja Hrymata"/>
+	<entry name="TraktorKannonFlavor" value="Traktarnaja hrymata vypuskaje hudlivy siłavy pramień vysoka ŭ pavietra. Raźlik hrotaŭ šalona vodzić im navokał, pakul nia zdoleje začapić hudlivym słupom pavietranuju cel. Tady niaščasnuju achviaru vyryvaje ź nieba i raźbivaje na kavałki ab ziamlu."/>
+	<entry name="TransdimensionalProjector" value="Transprastoravy Prajektar"/>
+	<entry name="TransdimensionalProjectorFlavor" value="Jakija b niemahčymyja enerhii ni chavalisia ŭ hetaj staražytnaj pryładzie, jany daloka za miežami razumieńnia impierskaj navuki. Dastatkova skazać, što zamiest zvyčajnaj ataki prajektar pieranosić usiu materyju celi ŭ kišennaje vymiareńnie, vyrakajučy jaje na poŭnuju pahibiel."/>
+	<entry name="TransdimensionalThunderboltCoalescent" value="Transprastoravy Ŭdar Małanki (Kaalescentny)"/>
+	<entry name="TransdimensionalThunderboltCoalescentFlavor" value="Askiepak K'tan vypuskaje z praciahnutaj dałoni patresklivy razrad enerhii, jaki ściraje voraha ŭ niabyt."/>
+	<entry name="TransdimensionalThunderboltTranscendent" value="Transprastoravy Ŭdar Małanki (Transcendentalny)"/>
+	<entry name="TransdimensionalThunderboltTranscendentFlavor" value="<string name='Weapons/TransdimensionalThunderboltCoalescentFlavor'/>"/>
+	<entry name="TransonicBlade" value="Transhukavy Klinok"/>
+	<entry name="TransonicBladeFlavor" value="Transhukavyja klinki vydajuć nizkaje nastojlivaje hudzieńnie, ad jakoha krucić žyvot i dryžać vočy ŭ vačnicach. Sutyknuŭšysia z branioj, hetaja zbroja padładžvaje svajo varožaje hukavoje pole pad jaje rezanansnuju častatu i prarazaje jaje, niby taje zusim niama."/>
+	<entry name="TransuranicArquebus" value="Transuranavaja Arkiebuza"/>
+	<entry name="TransuranicArquebusFlavor" value="Dakładnaść i niečałaviečaja efektyŭnaść lehijonaŭ Skitaryjaŭ znachodziać najlepšaje ŭvasableńnie ŭ hetaj daŭhastvolnaj ciažkaj zbroi. Stralajučy snaradam sa źbiednienaha transuraniumu, arkiebuza moža prabić tank naskroź, a ŭźnikłaja chvala cisku pieratvaraje ŭ kašu ŭsich bijalahičnych istotaŭ, jakija chavajucca ŭnutry."/>
+	<entry name="TwinBoltRifle" value="Zdvojenaja Bołt-Strelba"/>
+	<entry name="TwinBoltRifleFlavor" value="<string name='Weapons/BoltFlavor'/>"/>
+	<entry name="TwinIcarusRocketPod" value="Zdvojenaja Rakietnaja Kapsuła · Ikarus"/>
+	<entry name="TwinIcarusRocketPodFlavor" value="<string name='Weapons/IcarusRocketPodFlavor'/>"/>
+	<entry name="TwinIcarusIronhailHeavyStubber" value="Zdvojeny Ciažki Stabier · Ikarus · Žalezny Hrad"/>
+	<entry name="TwinIcarusIronhailHeavyStubberFlavor" value="<string name='Weapons/StubFlavor'/>"/>
+	<entry name="TwinLinkedAirburstingFragmentationProjector" value="Supraćpavietrany Zdvojeny Frahmientacyjny Praektar"/>
+	<entry name="TwinLinkedAirburstingFragmentationProjectorFlavor" value="Hetaja eksperymentalnaja zbroja raskidvaje askiepkavyja bombački pa vialikaj płoščy. Prosty štučny intelekt u kožnaj bojehałoŭcy raźličvaje vyšyniu padryvu tak, kab nanieści najbolšyja paškodžańni."/>
+	<entry name="TwinLinkedAutocannon" value="Zdvojenaja Aŭtaharmata"/>
+	<entry name="TwinLinkedAutocannonFlavor" value="<string name='Weapons/AutoFlavor'/>"/>
+	<entry name="TwinLinkedAssaultCannon" value="Zdvojenaja Šturmavaja Harmata"/>
+	<entry name="TwinLinkedAssaultCannonFlavor" value="<string name='Weapons/AutoFlavor'/>"/>
+	<entry name="TwinLinkedBigShoota" value="Zdvojenaja Bujnaštralała"/>
+	<entry name="TwinLinkedBigShootaFlavor" value="<string name='Weapons/ShootaFlavor'/>"/>
+	<entry name="TwinLinkedBoltgun" value="Zdvojenaja Bołt-Puška"/>
+	<entry name="TwinLinkedBoltgunFlavor" value="<string name='Weapons/BoltFlavor'/>"/>
+	<entry name="TwinLinkedBurstCannon" value="Zdvojenaja Chutkastrelnaja Harmata"/>
+	<entry name="TwinLinkedBurstCannonFlavor" value="<string name='Weapons/BurstFlavor'/>"/>
+	<entry name="TwinLinkedCognisAutocannon" value="Zdvojenaja Kohnis Aŭtaharmata"/>
+	<entry name="TwinLinkedCognisAutocannonFlavor" value="<string name='Weapons/CognisFlavor'/>"/>
+	<entry name="TwinLinkedCognisHeavyStubber" value="Zdvojeny Ciažki Kohnis Stabier"/>
+	<entry name="TwinLinkedCognisHeavyStubberFlavor" value="<string name='Weapons/CognisFlavor'/>"/>
+	<entry name="TwinLinkedCognisLascannon" value="Zdvojenaja Kohnis Łazharmata"/>
+	<entry name="TwinLinkedCognisLascannonFlavor" value="<string name='Weapons/CognisFlavor'/>"/>
+	<entry name="TwinLinkedDakkagun" value="Zdvojenaja Dakka Puška"/>
+	<entry name="TwinLinkedDakkagunFlavor" value="Dakka-puški — vialikija kulamioty z bunkiernaj padačaj, jakija vyviarhajuć hrubyja kuli šyrokimi siakučymi duhami."/>
+	<entry name="TwinLinkedFusionBlaster" value="Zdvojeny Fuzijonny Błastar"/>
+	<entry name="TwinLinkedFusionBlasterFlavor" value="<string name='Weapons/FusionFlavor'/>"/>
+	<entry name="TwinLinkedGaussBlaster" value="Zdvojeny Haŭs-Błastar"/>
+	<entry name="TwinLinkedGaussBlasterFlavor" value="<string name='Weapons/GaussFlavor'/>"/>
+	<entry name="TwinLinkedHeavyBolter" value="Zdvojeny Ciažki Bołtar"/>
+	<entry name="TwinLinkedHeavyBolterFlavor" value="<string name='Weapons/BoltFlavor'/>"/>
+	<entry name="TwinLinkedHeavyFlamer" value="Zdvojeny Ciažki Ahniakid"/>
+	<entry name="TwinLinkedHeavyFlamerFlavor" value="<string name='Weapons/FlamerFlavor'/>"/>
+	<entry name="TwinLinkedHeavyPhosphorBlaster" value="Zdvojeny Ciažki Fosfarny Błastar"/>
+	<entry name="TwinLinkedHeavyPhosphorBlasterFlavor" value="<string name='Weapons/PhosphorFlavor'/>"/>
+	<entry name="TwinLinkedHeavyRailRifle" value="Zdvojenaja Ciažkaja Rejkavaja Strelba"/>
+	<entry name="TwinLinkedHeavyRailRifleFlavor" value="<string name='Weapons/RailFlavor'/>"/>
+	<entry name="TwinLinkedHeavyVenomCannon" value="Ciažkaja Atrutnaja Harmata"/>
+	<entry name="TwinLinkedHeavyVenomCannonFlavor" value="<string name='Weapons/HeavyVenomCannonFlavor'/>"/>
+	<entry name="TwinLinkedHydraAutocannon" value="Zdvojenaja Aŭtaharmata Hidra"/>
+	<entry name="TwinLinkedHydraAutocannonFlavor" value="Aŭtaharmata «Hidra» — faktyčna pavialičanaja daŭhastvolnaja aŭtaharmata na zenitnym stanku. Jaje pradkazalny lahičny duch kiruje ahniom, napaŭniajučy nieba siakučymi linijami śmiertanosnych strełaŭ."/>
+	<entry name="TwinLinkedIcarusAutocannon" value="Zdvojenaja Aŭtaharmata Ikarus"/>
+	<entry name="TwinLinkedIcarusAutocannonFlavor" value="<string name='Weapons/IcarusArrayFlavor'/>"/>
+	<entry name="TwinLinkedIonCannonOvercharged" value="Zdvojenaja Ijonnaja Harmata (Pierahružanaja)"/>
+	<entry name="TwinLinkedIonCannonOverchargedFlavor" value="<string name='Weapons/IonFlavor'/>"/>
+	<entry name="TwinLinkedIonCannonStandard" value="Zdvojenaja Ijonnaja Harmata (Standartnaja)"/>
+	<entry name="TwinLinkedIonCannonStandardFlavor" value="<string name='Weapons/IonFlavor'/>"/>
+	<entry name="TwinLinkedIonRifleOvercharged" value="Zdvojenaja Ijonnaja Strelba (Pierahružanaja)"/>
+	<entry name="TwinLinkedIonRifleOverchargedFlavor" value="<string name='Weapons/IonFlavor'/>"/>
+	<entry name="TwinLinkedIonRifleStandard" value="Zdvojenaja Ijonnaja Strelba (Standartnaja)"/>
+	<entry name="TwinLinkedIonRifleStandardFlavor" value="<string name='Weapons/IonFlavor'/>"/>
+	<entry name="TwinLinkedLascannon" value="Zdvojenaja Łazharmata"/>
+	<entry name="TwinLinkedLascannonFlavor" value="<string name='Weapons/LasFlavor'/>"/>
+	<entry name="TwinLinkedMissilePod" value="Zdvojenaja Puskavaja Rakietnaja Ŭstaloŭka"/>
+	<entry name="TwinLinkedMissilePodFlavor" value="<string name='Weapons/MissilePodFlavor'/>"/>
+	<entry name="TwinLinkedMultiMelta" value="Zdvojenaja Mulcimielta"/>
+	<entry name="TwinLinkedMultiMeltaFlavor" value="<string name='Weapons/MeltaFlavor'/>"/>
+	<entry name="TwinLinkedParticleBeamer" value="Zdvojeny Vypramieńnik Čaścinak"/>
+	<entry name="TwinLinkedParticleBeamerFlavor" value="<string name='Weapons/ParticleFlavor'/>"/>
+	<entry name="TwinLinkedPlasmaRifle" value="Zdvojenaja Płazmavaja Strelba"/>
+	<entry name="TwinLinkedPlasmaRifleFlavor" value="<string name='Weapons/PlasmaRifleFlavor'/>"/>
+	<entry name="TwinLinkedPulsar" value="Zdvojeny Pulsar"/>
+	<entry name="TwinLinkedPulsarFlavor" value="<string name='Weapons/LaserFlavor'/>"/>
+	<entry name="TwinLinkedPulseCarbine" value="Zdvojeny Impulsny Karabin"/>
+	<entry name="TwinLinkedPulseCarbineFlavor" value="<string name='Weapons/PulseFlavor'/>"/>
+	<entry name="TwinLinkedShoota" value="Zdvojenaja Štralała"/>
+	<entry name="TwinLinkedShootaFlavor" value="<string name='Weapons/ShootaFlavor'/>"/>
+	<entry name="TwinLinkedShurikenCannon" value="Zdvojenaja Šurykienavaja Harmata"/>
+	<entry name="TwinLinkedShurikenCannonFlavor" value="<string name='Weapons/ShurikenFlavor'/>"/>
+	<entry name="TwinLinkedShurikenCatapult" value="Zdvojenaja Šurykienavaja Katapulta"/>
+	<entry name="TwinLinkedShurikenCatapultFlavor" value="<string name='Weapons/ShurikenFlavor'/>"/>
+	<entry name="TwinLinkedSmartMissileSystem" value="Zdvojenaja Razumnaja Rakietnaja Sistema"/>
+	<entry name="TwinLinkedSmartMissileSystemFlavor" value="Razumnaja rakietnaja systema vypuskaje samanavodnyja rakiety z intelektam dronaŭ, jakija znachodziać navat celi, schavanyja za reljefam miascovaści."/>
+	<entry name="TwinLinkedSplinterRifle" value="Zdvojenaja Askiepkavaja Strelba"/>
+	<entry name="TwinLinkedSplinterRifleFlavor" value="<string name='Weapons/SplinterFlavor'/>"/>
+	<entry name="TwinLinkedStormBolter" value="Zdvojeny Štarmavy Bołtar"/>
+	<entry name="TwinLinkedStormBolterFlavor" value="<string name='Weapons/BoltFlavor'/>"/>
+	<entry name="TwinLinkedSupaShoota" value="Zdvojenaja Šupier Štralała"/>
+	<entry name="TwinLinkedSupaShootaFlavor" value="<string name='Weapons/ShootaFlavor'/>"/>
+	<entry name="TwinLinkedTeslaDestructor" value="Zdvojeny Tesła-Destruktar"/>
+	<entry name="TwinLinkedTeslaDestructorFlavor" value="<string name='Weapons/TeslaFlavor'/>"/>
+	<entry name="TwinLinkedWazbomMegaKannon" value="Zdvojenaja Vazbum Mieha Hrymata"/>
+	<entry name="TwinLinkedWazbomMegaKannonFlavor" value="Tolki najlepšaje dla var'jata Mieka, jaki pilatuje Reaktyŭnuju Vazbum Vybuchału. Pakinuć najlepšyja miehahrymaty Bosu ci Taptale? Nie-a. Pryčapić dźvie da «kryłaŭ» ułasnaha samalota i ŭźlacieć, pakul nichto nie paśpieŭ zapiarečyć…"/>
+	<entry name="TwinPowerFists" value="Zdvojenyja Siłavyja Kułaki"/>
+	<entry name="TwinPowerFistsFlavor" value="<string name='Weapons/PowerFlavor'/>"/>
+	<entry name="TyranidCity" value="<string name='Traits/Tyranids/CityDamage'/>"/>
+	<entry name="TyranidCityFlavor" value="<string name='Traits/Tyranids/CityDamageFlavor'/>"/>
+	<entry name="UrtySyringe" value="Bola-Špryc"/>
+	<entry name="UrtySyringeFlavor" value="Zahuściełaja žyža, jakuju Bolachłopcy ŭpyrskvajuć dla zhortvańnia kryvi, śmiarotnaja dla nieorčych arhanizmaŭ. Arteryi zabivajucca hrybnymi narastami, lohkija robiacca razadźmutymi ad sporaŭ daždžavikami, i achviara chutka padaje, puskajučy hustuju pienu z kožnaj adtuliny."/>
+	<entry name="Voidblade" value="Pustečny Klinok"/>
+	<entry name="VoidbladeFlavor" value="Bliskučy čorny kraj pustečnaha klinka to ŭźnikaje, to źnikaje z realnaści, imhnienna razburajučy malekularnyja suviazi luboha materyjału, jakoha kranajecca."/>
+	<entry name="VoidLance" value="Pustečnaja Dzida"/>
+	<entry name="VoidLanceFlavor" value="Pustečnaja dzida vypuskaje impulsy nadzvyčaj razburalnaj zvyšnaturalnaj enerhii, zdabytaj za raźbitymi aporami Šlachu Pavucińnia."/>
+	<entry name="VoidMine" value="Pustečnaja Mina"/>
+	<entry name="VoidMineFlavor" value="Hetaja dziŭnaja bomba padryvaje dźvie bojehałoŭki ź intervałam u dolu sekundy. Pieršaja tolki stvaraje siłavuju sferu, jakaja baronić usio zvonku i vyrakaje ŭsio ŭnutry. Druhaja ŭtrymlivaje čaścinku najčyściejšaha ciomnaśviatła, jakuju pieršy vybuch vyzvalaje sa strymalnaha pola. Uviadzieńnie navat mizernaj kolkaści ciomnaśviatła ŭ realnuju prastoru maje katastrafičnyja vyniki. Usio, što apynułasia ŭnutry patresklivaj sfery, źniščajecca daščentu — i ŭ poŭnaj cišyni."/>
+	<entry name="VolkiteBlaster" value="Vałkitavy Błastar"/>
+	<entry name="VolkiteBlasterFlavor" value="Vałkitavaja zbroja, papularnaja padčas Vialikaha Kryžovaha Pachodu, pakul bołt-puška Tery nie vycieśniła jaje, pieradaje celi stolki termadynamičnaj enerhii, što pad jaje mihatlivymi pramianiami achviary prosta zaharajucca. Niaščasnyja zharajuć da popiełu ŭ vybuchach strumienistaha połymia i časta zabirajuć u mahiłu tavaryšaŭ, jakija stajać pobač."/>
+	<entry name="WailingDoomMelee" value="Zhuba Płaču (Blizki Boj)"/>
+	<entry name="WailingDoomMeleeFlavor" value="Zhuba Płaču, viadomaja Aeldary jak Suin Daełaje, — visklivy klinok daŭžynioj u šmat futaŭ. Jon vypuskaje zabojčyja razrady siły, kali Avatar kročyć na vajnu, i źbiraje kryvavaje žnivo ŭ blizkim boi."/>
+	<entry name="WailingDoomRanged" value="Zhuba Płaču (Daloki Boj)"/>
+	<entry name="WailingDoomRangedFlavor" value="<string name='Weapons/WailingDoomMeleeFlavor'/>"/>
+	<entry name="WarpBlastBurst" value="Vybuchovaja Chvala Varpu"/>
+	<entry name="WarpBlastLance" value="Vybuchovaja Dzida Varpu"/>
+	<entry name="Warscythe" value="Bajavaja Kasa"/>
+	<entry name="WarscytheFlavor" value="Bajavyja kosy — bajavyja posachi z enerhietyčnymi lozami, ulubionaja zbroja łordaŭ Niekronaŭ i ichnych ciełaachoŭnikaŭ užo šmat tysiačahodździaŭ. Ciažkaja i niazhrabnaja, u rukach słabiejšaj istoty takaja kasa nie ŭjaŭlała b vialikaj pahrozy. Ale niastomnaja mechaničnaja muskulatura Niekrona robić jaje nadzvyčaj hroznaj zbrojaj."/>
+	<entry name="WeirdboyStaff" value="Štuka Dzivachłopca"/>
+	<entry name="WeirdboyStaffFlavor" value="Bliskučyja abiarehi i brazhotkija zvanočki, jakimi azdoblenaja štuka Dzivachłopca, chavajuć jaje žachlivuju razburalnuju moc. Miednaje dreŭka ŭ asnovie dazvalaje nośbitu advodzić u ziamlu nieŭtajmoŭnuju enerhiju Vaaahch!, jakaja pranizvaje jaho. Z kožnym udaram Dzivachłopca hetaja zbroja vypuskaje patresklivyja zialonyja razrady."/>
+	<entry name="WhipCoils" value="Puha sa Špulaj"/>
+	<entry name="WhipCoilsFlavor" value="Niekatoryja Kanaptekavyja Pryvidy abstalavanyja źvilistymi mechaničnymi ščupalcami, jakija chvastajuć navokał na vialikaj chutkaści, raździrajučy płoć i ździrajučy skuru sa zdabyčy ŭ imhnieńnie voka."/>
+	<entry name="WhirlingDeath" value="<string name='Actions/Drukhari/WhirlingDeath'/>"/>
+	<entry name="WhirlingDeathFlavor" value="<string name='Actions/Drukhari/WhirlingDeathFlavor'/>"/>
+	<entry name="WhirlwindMultipleMissileLauncherIncendiaryCastellan" value="Množnaja Rakietnaja Ŭstaloŭka Vichury (Rakieta Zapalny Kastelan)"/>
+	<entry name="WhirlwindMultipleMissileLauncherIncendiaryCastellanFlavor" value="Z dvuch isnych vidaŭ rakiet Vichury, uchvalenych i technažracami, i Kodeksam Astartes, zapalnyja bojehałoŭki «Kastelan» najlepiej pasujuć dla źniščeńnia niebraniavanych vajskovych złučeńniaŭ."/>
+	<entry name="WhirlwindMultipleMissileLauncherVengeance" value="Množnaja Rakietnaja Ŭstaloŭka Vichury (Rakieta Pomsta)"/>
+	<entry name="WhirlwindMultipleMissileLauncherVengeanceFlavor" value="Rakiety «Pomsta» — asnoŭny bojeprypas Vichury. Jany spałučajuć dalokaść i mahutnaść zaradu, kab asłablać tryvalejšyja vojski pierad šturmam Adeptus Astartes. Ale kali treba prabivać braniu, lepiej abstalavać Vichuru rakietami «Palaŭničy-Zabojca»."/>
+	<entry name="WingMissiles" value="Kryłakiety"/> <!-- Megatrakk Scrapjet -->
+	<entry name="WingMissilesFlavor" value="Vyjaŭlajecca, što vydaleńnie kryłaŭ Dakka-Źniščały značna pavialičvaje šaniec zachavać jahony fiuzelaž cełym. Choć abrubki ŭžo nieprydatnyja dla palotu, jany vydatna pasujuć dla jašče bolšaj kolkaści dakki — u hetym vypadku naboru supraćbraniavych rakiet."/>
+	<entry name="WireWeed" value="<string name='Features/WireWeed'/>"/>
+	<entry name="WireWeedFlavor" value="<string name='Features/WireWeedFlavor'/>"/>
+	<entry name="WitchStaff" value="Posach Viedźmy"/>
+	<entry name="WitchStaffFlavor" value="Tyja, kaho ŭdaryć nasyčany psichičnaj enerhijaj posach viedźmy, ryzykujuć zhareć samoj dušoj, navat kali ichnyja cieły nie paškodžanyja."/>
+	<entry name="Witchblade" value="Klinok Viedźmy"/>
+	<entry name="WitchbladeFlavor" value="Klinki viedźmy — tajamničaja zbroja Aeldary, jakaja ŭzmacniaje fizyčnuju moc nośbita siłaj jahonaha rozumu. Ich adnolkava lubiać i Viaščuny, i Viedźmaki."/>
+	<entry name="WrackTools" value="Pryłady Razvalin"/>
+	<entry name="WrackToolsFlavor" value="Razvaliny iduć u boj z ahidna raznastajnymi siarpami, piłami, nažami i kuvałdami, pakrytymi piakučaj atrutaj."/>
+	<entry name="ZzapGun" value="Zzap Puška"/>
+	<entry name="ZzapGunFlavor" value="Zzap-puški stralajuć niestabilnymi razradami małanki. Jany mohuć prabić korpus navat najciažejšaj varožaj mašyny siarod patresklivaj zalevy iskraŭ, ale schilnyja pierahružacca i paražać tokam ułasnaha strałka."/>
+</language>
