@@ -25,7 +25,7 @@
 
 [NexusMods](https://www.nexusmods.com/warhammerdawnofwarddefinitiveedtion/mods/56)
 
-*Перакладзеная наступная версія гульні: 2.10.3*
+*Перакладзеныя наступныя версіі гульні: 2.10.3, 2.11.1.1*
 
 ## Англійска-беларускі слоўнік Warhammer 40,000
 
