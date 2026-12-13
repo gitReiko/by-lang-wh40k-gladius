@@ -1,36 +1,53 @@
 <?xml version="1.0" encoding="utf-8"?>
 <language>
 	<!-- %1% = subject, %2% = object -->
+	<entry name="CityGrown" value="City Grown"/>
 	<entry name="CityGrownSummary" value="%1% grown to %2% population."/>
 	<entry name="FactionDefeated" value="Faction Defeated"/>
 	<entry name="FactionDiscovered" value="Faction Discovered"/>
 	<entry name="FactionDiscoveredSummary" value="%1% discovered."/>
+	<entry name="FeatureExplored" value="Feature Explored"/>
 	<entry name="FeatureExploredSummary" value="%1% provided %2%."/>
+	<entry name="FeatureTypeDiscovered" value="Feature Discovered"/>
 	<entry name="FeatureTypeDiscoveredSummary" value="%1% discovered."/>
+	<entry name="LordOfSkullsAppeared" value="Lord of Skulls Appeared"/>
 	<entry name="LordOfSkullsAppearedSummary" value="%1% appeared."/>
+	<entry name="LordOfSkullsDisappeared" value="Lord of Skulls Disappeared"/>
 	<entry name="LordOfSkullsDisappearedSummary" value="%1% disappeared."/>
 	<entry name="PlayerLost" value="Defeat!"/>
 	<entry name="PlayerLostSummary" value="%1% · %2% %3% defeated!"/>
 	<entry name="PlayerWon" value="Victory!"/>
-	<entry name="PlayerWonSummary" value="%1% · %2% %3% victorious!"/>
 	<entry name="PlayerWonElimination" value="<string name='Notifications/PlayerWon'/>"/>
 	<entry name="PlayerWonEliminationSummary" value="<string name='Notifications/PlayerWonSummary'/>"/>
 	<entry name="PlayerWonQuest" value="<string name='Notifications/PlayerWon'/>"/>
 	<entry name="PlayerWonQuestSummary" value="<string name='Notifications/PlayerWonSummary'/>"/>
+	<entry name="PlayerWonSummary" value="%1% · %2% %3% victorious!"/>
+	<entry name="ProductionCompleted" value="Production Completed"/>
 	<entry name="ProductionCompletedSummary" value="%1% produced %2%."/>
 	<entry name="QuestAdded" value="Quest Added"/>
 	<entry name="QuestCompleted" value="Quest Completed"/>
 	<entry name="QuestUpdated" value="Quest Updated"/>
+	<entry name="RegionDiscovered" value="Region Discovered"/>
 	<entry name="RegionDiscoveredSummary" value="%1% discovered."/>
 	<entry name="ResearchCompleted" value="Research Completed"/>
+	<entry name="TileAcquired" value="Tile Acquired"/>
 	<entry name="TileAcquiredSummary" value="%1% acquired tile."/>
+	<entry name="TileCaptured" value="Tile Captured"/>
 	<entry name="TileCapturedSummary" value="%1% captured %2%."/>
+	<entry name="TileCleared" value="Tile Cleared"/>
 	<entry name="TileClearedSummary" value="%1% cleared %2%."/>
+	<entry name="UnitAttacked" value="Unit Attacked"/>
 	<entry name="UnitAttackedSummary" value="%1% attacked<br/>%2%."/>
+	<entry name="UnitCaptured" value="Unit Captured"/>
 	<entry name="UnitCapturedSummary" value="%1% captured<br/>%2%."/>
-	<entry name="UnitKilledSummary" value="%1% killed<br/>%2%."/>
+	<entry name="UnitGainedTrait" value="Unit Gained Trait"/>
 	<entry name="UnitGainedTraitSummary" value="%1% gained %2%."/>
+	<entry name="UnitKilled" value="Unit Killed"/>
+	<entry name="UnitKilledSummary" value="%1% killed<br/>%2%."/>
+	<entry name="UnitTransformed" value="Unit Transformed"/>
 	<entry name="UnitTransformedSummary" value="%1% transformed into %2%."/>
+	<entry name="UnitTypeDiscovered" value="Unit Discovered"/>
 	<entry name="UnitTypeDiscoveredSummary" value="%1% discovered."/>
+	<entry name="UnitUsedActionOn" value="Unit Action Used"/>
 	<entry name="UnitUsedActionOnSummary" value="%1% used %2% on %3%."/>
 </language>

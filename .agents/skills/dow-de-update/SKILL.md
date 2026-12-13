@@ -16,6 +16,7 @@ Read the root `AGENTS.md` and `dow 1 de/AGENTS.md`. All paths here are relative 
 
 ## Compare and migrate
 
+- Read the shared root `пераважныя словаформы.txt` and prefer the right-hand form in each `variant = preferred form` entry when translating, revising or reviewing text, inflecting it as the sentence requires. For listed words, these project preferences take precedence over general orthography notes.
 - When translating or revising migrated text, do not add quotation marks around abilities, upgrades, units, buttons or other names when the corresponding English text has none. Preserve quotations present in the original; Belarusian quotation glyphs may replace English ones.
 - Match files by component and corresponding filename, and records by numeric ID. Detect duplicates before making lookups. With both English versions, distinguish new IDs, removed IDs, unchanged text and text changed under existing IDs.
 - Without the old English baseline, report coverage and key-set differences but do not infer which meanings changed under retained IDs. Flag uncertain carried-forward translations for review.

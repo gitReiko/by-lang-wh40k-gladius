@@ -202,6 +202,8 @@
 	<entry name="Pace3" value="Slow"/>
 	<entry name="Pace4" value="Very Slow"/>
 	<entry name="Quests" value="Quests"/>
+	<entry name="Random" value="Random"/>
+	<entry name="RandomHint" value="A random option will be selected when the game starts."/>
 	<entry name="RegionDensity" value="Region Density"/>
 	<entry name="RegionDensity0" value="Very Low"/>
 	<entry name="RegionDensity1" value="Low"/>
@@ -309,6 +311,11 @@
 	<entry name="Supplement16" value="Onslaught Pack DLC"/>
 	<entry name="Supplement17" value="Rampage Pack DLC"/>
 	<entry name="Supplement18" value="Eradication Pack DLC"/>
+	<entry name="Supplement19" value="Decimation Pack DLC"/>
+	<entry name="SymmetricMap" value="Symmetric Map"/>
+	<entry name="SymmetricMapHint" value="Generates symmetric terrain and paired starting positions for fairer competitive games."/>
+	<entry name="TeamStarts" value="Team Starts"/>
+	<entry name="TeamStartsHint" value="Places players on the same team near each other, approximately 8 tiles apart."/>
 	<entry name="TropicalRegionDensity" value="Tropical Region Density"/>
 	<entry name="TropicalRegionDensity0" value="None"/>
 	<entry name="TropicalRegionDensity1" value="Very Low"/>

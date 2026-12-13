@@ -5,6 +5,8 @@ description: Translate and edit Warhammer 40000 Gladius game text from English i
 
 # Translate Gladius
 
+Current repository release: `1.19.01`. For this update, use `gladius/зыходнікі new/English/` as the new English baseline and `gladius/зыходнікі/English/` as the old baseline; keep both unchanged. The old baseline version is unconfirmed. Edit `gladius/пераклад/1.19.01/Belarusian/Data/Core/Languages/BelarusianCyrillic/`. Recheck the latest numeric release before future work.
+
 Read the project root `AGENTS.md` for shared language and terminology rules and `gladius/AGENTS.md` for Gladius version selection, paths and game-format constraints. All paths below are relative to the repository root, even when the working directory is `gladius/`. This skill applies only to Gladius; other games use their own files and format rules. These instructions are in English; game translations and responses to the user remain in Belarusian unless requested otherwise.
 
 ## Select the text
@@ -15,6 +17,7 @@ Read the project root `AGENTS.md` for shared language and terminology rules and 
 
 ## Translate
 
+- Read the shared root `пераважныя словаформы.txt` and prefer the right-hand form in each `variant = preferred form` entry when translating, revising or reviewing text, inflecting it as the sentence requires. For listed words, these project preferences take precedence over general orthography notes.
 - Do not add quotation marks around abilities, upgrades, units, buttons or other names when the corresponding English text has none. Preserve quotations present in the original; Belarusian quotation glyphs may replace English ones. This applies to human-readable text, not XML attribute delimiters or embedded tags.
 - Use `gladius/слоўнік gladius.txt` for game and interface terminology and the shared root `слоўнік warhammer 40k.txt` for Warhammer universe terminology. Search both for the complete English phrase before its components; use meaning, faction and object-type annotations to resolve overlapping entries. A lore name in an interface still uses its lore equivalent. Compare usage in the latest version and inflect terms to fit the sentence without replacing established terminology with arbitrary synonyms.
 - Add clear new equivalents to the appropriate glossary under the rules in `AGENTS.md`, checking both files first to avoid duplicates. Report additions with their destination file and keep uncertain renderings marked as proposals.

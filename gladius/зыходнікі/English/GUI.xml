@@ -9,6 +9,7 @@
 	<entry name="AddPlayerHint" value="Add a player."/>
 	<entry name="AdditionalContentAvailable" value="Additional content available"/>
 	<entry name="Advanced" value="Advanced"/>
+	<entry name="AdvancedParametersHint" value="Advanced Parameters [<control name='Controls/LobbyAdvancedParameters'/>]"/>
 	<entry name="AdeptusMechanicusPlayerPowers" value="Glory of the Machine God"/>
 	<entry name="Agree" value="Agree"/>
 	<entry name="AgreeTermsAndConditionsHint" value="I have read and agree to the terms and conditions."/>
@@ -19,16 +20,19 @@
 	<entry name="AvailableNow" value="Available Now"/>
 	<entry name="Back" value="Back"/>
 	<entry name="Basic" value="Basic"/>
+	<entry name="BasicParametersHint" value="Basic Parameters [<control name='Controls/LobbyBasicParameters'/>]"/>
 	<entry name="Battle" value="Battle"/>
 	<entry name="BindingHint" value="[Mouse Left] to change binding.<br/><style color='GUI/Yellow'/>[Mouse Middle] to add new binding.<br/><style color='GUI/Red'/>[Mouse Right] to unbind."/>
 	<entry name="Buildings" value="Buildings"/>
 	<entry name="BuildingsConstructed" value="Buildings Constructed"/>
+	<entry name="BuildingSlotHint" value="[<control name='Controls/ToggleBuilding'/>] to toggle power.<br/>[<control name='Controls/DismantleBuilding'/>] to dismantle."/>
 	<entry name="CannotDisembarkThisTurn" value="Cannot disembark this turn."/>
 	<entry name="Cancel" value="Cancel"/>
 	<entry name="Cargo" value="Cargo"/>
 	<entry name="Charges" value="Charges"/>
 	<entry name="Charging" value="Charging"/>
 	<entry name="Chat" value="Chat"/>
+	<entry name="ChatHint" value="Chat [<control name='Controls/LobbyChat'/>]"/>
 	<entry name="ChooseResearch" value="Choose Research"/>
 	<entry name="ChooseResearchHint" value="Choose your research focus [<control name='Controls/NextTask'/>]."/>
 	<entry name="CityResources" value="City Resources"/>
@@ -38,6 +42,7 @@
 	<entry name="Community" value="Community"/>
 	<entry name="Compendium" value="Compendium"/>
 	<entry name="CompendiumFlavor" value="The Compendium stores a collection of useful game information. Here you can read up on factions, buildings, units, re-read tips and more."/>
+	<entry name="CompendiumHint" value="<style name='Heading'/><string name='GUI/Compendium'/> [<control name='Controls/OpenCompendiumScreen'/>]<br/><style name='Default'/>Browse information about factions, units, buildings and more."/>
 	<entry name="Connect" value="Connect"/>
 	<entry name="ConnectEpicAccount" value="Connect Epic Account"/>
 	<entry name="ConsumesAction" value="<icon height='20' texture='Icons/Attributes/Actions'/> <style color='GUI/Yellow'/>Consumes action<style color='Default'/>"/>
@@ -51,7 +56,8 @@
 	<entry name="Create" value="Create"/>
 	<entry name="Credits" value="Credits"/>
 	<entry name="DLC" value="DLC"/>
-	<entry name="DLCNotEnabled" value="<style color='GUI/Red'/>%1% not enabled for this game. Enable it in game lobby advanced settings before starting a new game."/>
+	<entry name="DLCHint" value="DLC [<control name='Controls/LobbyDLC'/>]"/>
+	<entry name="DLCNotEnabled" value="<style color='GUI/Red'/>%1% not enabled for this game. Enable it in the game lobby DLC tab before starting a new game."/>
 	<entry name="DLCNotInstalled" value="<style color='GUI/Red'/>%1% not installed."/>
 	<entry name="DamageDealt" value="Damage Dealt"/>
 	<entry name="DamageTaken" value="Damage Taken"/>
@@ -59,14 +65,17 @@
 	<entry name="Default" value="Default"/>
 	<entry name="Defeated" value="Defeated"/>
 	<entry name="Delete" value="Delete"/>
+	<entry name="Density" value="Density"/>
+	<entry name="DensityParametersHint" value="Density Parameters [<control name='Controls/LobbyDensityParameters'/>]"/>
 	<entry name="Details" value="Details"/>
 	<entry name="DirectConnect" value="Direct Connect"/>
-	<entry name="DisableBuildingHint" value="Disable a building of this type, freeing its allocated population for other buildings."/>
+	<entry name="DisableBuildingHint" value="Disable the lowest output building of this type, freeing its allocated population for other buildings.<br/><br/>To disable a specific building, interact with building slots on the map."/>
 	<entry name="DisableSimultaneousTurns" value="Disable Simultaneous Turns"/>
 	<entry name="DisableTips" value="Disable Tips"/>
 	<entry name="DisableTipsHint" value="Stop showing pop-up tips. You may re-enable them in the settings panel."/>
 	<entry name="DisconnectEpicAccount" value="Disconnect Epic Account"/>
 	<entry name="Disconnected" value="Disconnected"/>
+	<entry name="DismantleBuildingHint" value="Dismantle the lowest potential output building of this type.<br/><br/>To dismantle a specific building, interact with building slots on the map."/>
 	<entry name="DismissReports" value="Dismiss All (%1%)"/>
 	<entry name="DragToChangeLoadOrder" value="Drag to change load priority."/>
 	<entry name="DrukhariPlayerPowers" value="Dark Disciplines"/>
@@ -75,7 +84,7 @@
 	<entry name="EldarCityPowers" value="The Asuryani Path"/>
 	<entry name="EldarPlayerPowers" value="Webway Control"/>
 	<entry name="Elite" value="Elite"/>
-	<entry name="EnableBuildingHint" value="Enable a building of this type, allocating population to it."/>
+	<entry name="EnableBuildingHint" value="Enable the highest output building of this type, allocating population to it.<br/><br/>To enable a specific building, interact with building slots on the map."/>
 	<entry name="EnableMod" value="Enable mod."/>
 	<entry name="EnableSimultaneousTurns" value="Enable Simultaneous Turns"/>
 	<entry name="EndTurn" value="End Turn"/>
@@ -149,6 +158,19 @@
 	<entry name="NoChargesRemaining" value="No charges remaining."/>
 	<entry name="NoFreeItemSlots" value="No free item slots."/>
 	<entry name="NoResearchSelected" value="No Research Selected"/>
+	<entry name="Notifications" value="Notifications"/>
+	<entry name="NotificationsAll" value="All"/>
+	<entry name="NotificationsCategory" value="Category"/>
+	<entry name="NotificationsCities" value="Cities"/>
+	<entry name="NotificationsCombat" value="Combat"/>
+	<entry name="NotificationsDiplomacy" value="Diplomacy"/>
+	<entry name="NotificationsEmpty" value="No matching notifications."/>
+	<entry name="NotificationsExploration" value="Exploration"/>
+	<entry name="NotificationsGoTo" value="Go to location."/>
+	<entry name="NotificationsHint" value="<style name='Heading'/><string name='GUI/Notifications'/> [<control name='Controls/OpenNotificationsScreen'/>]<br/><style name='Default'/>Browse past notifications."/>
+	<entry name="NotificationsResearch" value="Research"/>
+	<entry name="NotificationsStory" value="Quests"/>
+	<entry name="NotificationsTurn" value="Turn %1%"/>
 	<entry name="NoValidTargets" value="No valid targets."/>
 	<entry name="NotEnoughResources" value="Not enough resources."/>
 	<entry name="NotReady" value="Not Ready"/>
@@ -156,6 +178,7 @@
 	<entry name="OK" value="OK"/>
 	<entry name="Objectives" value="Objectives"/>
 	<entry name="ObjectivesCompleted" value="Objectives Completed"/>
+	<entry name="Off" value="Off"/>
 	<entry name="OnCooldown" value="On cooldown."/>
 	<entry name="OpenStore" value="Click to open store."/>
 	<entry name="Operations" value="Operations and Tactics"/>
@@ -182,6 +205,7 @@
 	<entry name="PleaseWait" value="Please Wait …"/>
 	<entry name="PleaseWaitHint" value="Please wait for other players."/>
 	<entry name="Quests" value="Quests"/>
+	<entry name="QuestsHint" value="<style name='Heading'/><string name='GUI/Quests'/> [<control name='Controls/OpenQuestsScreen'/>]<br/><style name='Default'/>Review active and completed quests."/>
 	<entry name="QuickSelectFactionHint" value="Quick-select faction."/>
 	<entry name="Quit" value="Quit"/>
 	<entry name="RadiusTile" value="<icon height='20' texture='Icons/Attributes/Radius'/> Radius: %1% tile"/>
@@ -201,6 +225,7 @@
 	<entry name="RequiresAction" value="<icon height='20' texture='Icons/Attributes/Actions'/> <style color='GUI/Yellow'/>Requires action<style color='Default'/>"/>
 	<entry name="RequiresMovement" value="<icon height='20' texture='Icons/Attributes/Movement'/> <style color='GUI/Yellow'/>Requires movement<style color='Default'/>"/>
 	<entry name="Research" value="Research"/>
+	<entry name="ResearchHint" value="<style name='Heading'/><string name='GUI/Research'/> [<control name='Controls/OpenResearchScreen'/>]<br/><style name='Default'/>Browse technologies and choose what to research."/>
 	<entry name="Resource" value="<icon texture='GUI/Bullet'/>%1%"/>
 	<entry name="ResourceAccumulated" value="<icon texture='GUI/Bullet'/>%1% accumulated"/>
 	<entry name="ResourceFromAdjacentBuildings" value="    <icon texture='GUI/Bullet'/>%1% from adjacent buildings"/>
@@ -231,6 +256,7 @@
 	<entry name="SaveGame" value="Save Game"/>
 	<entry name="Scenarios" value="Scenarios"/>
 	<entry name="Scores" value="Scores"/>
+	<entry name="Search" value="Search"/>
 	<entry name="SelectCityHint" value="Select city."/>
 	<entry name="SelectColorHint" value="Select color."/>
 	<entry name="SelectDifficultyHint" value="Select difficulty."/>

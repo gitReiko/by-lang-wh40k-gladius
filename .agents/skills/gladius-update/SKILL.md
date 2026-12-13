@@ -5,6 +5,8 @@ description: Prepare this project's Gladius translation for a new game version, 
 
 # Update the Gladius translation
 
+Current repository release: `1.19.01`. For this update, use `gladius/зыходнікі new/English/` as the new English baseline and `gladius/зыходнікі/English/` as the old baseline; keep both unchanged. The old baseline version is unconfirmed. Edit `gladius/пераклад/1.19.01/Belarusian/Data/Core/Languages/BelarusianCyrillic/`. Recheck the latest numeric release before future work.
+
 Read the project root `AGENTS.md` for shared rules and `gladius/AGENTS.md` for Gladius paths and format constraints. All paths below are relative to the repository root, even when the working directory is `gladius/`. Use this skill for Gladius version migrations or analysis of its source changes; other games use their own update workflows. Ordinary translation work belongs in the latest existing release without creating a new version directory. Report in Belarusian unless requested otherwise.
 
 ## Establish the baseline
@@ -15,6 +17,7 @@ Read the project root `AGENTS.md` for shared rules and `gladius/AGENTS.md` for G
 
 ## Compare and migrate
 
+- Read the shared root `пераважныя словаформы.txt` and prefer the right-hand form in each `variant = preferred form` entry when translating, revising or reviewing text, inflecting it as the sentence requires. For listed words, these project preferences take precedence over general orthography notes.
 - When translating or revising migrated text, do not add quotation marks around abilities, upgrades, units, buttons or other names when the corresponding English text has none. Preserve quotations present in the original; Belarusian quotation glyphs may replace English ones. This applies to human-readable text, not XML attribute delimiters or embedded tags.
 - Match XML by filename and `entry name`. When both old and new English originals are available, distinguish added keys, removed keys, unchanged entries and entries whose English text changed under an existing key.
 - Without the old English baseline, key-set differences can be identified, but not all meaning changes under existing keys. Flag those entries for manual review.

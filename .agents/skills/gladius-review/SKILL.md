@@ -5,6 +5,8 @@ description: Review this project's Belarusian Gladius translation for terminolog
 
 # Review the Gladius translation
 
+Current repository release: `1.19.01`. For this update, use `gladius/зыходнікі new/English/` as the new English baseline and `gladius/зыходнікі/English/` as the old baseline; keep both unchanged. The old baseline version is unconfirmed. Edit `gladius/пераклад/1.19.01/Belarusian/Data/Core/Languages/BelarusianCyrillic/`. Recheck the latest numeric release before future work.
+
 Read the project root `AGENTS.md` for shared rules and `gladius/AGENTS.md` for Gladius paths and format constraints. All paths below are relative to the repository root, even when the working directory is `gladius/`. This skill applies only to Gladius. Select the latest existing version in `gladius/пераклад/` by numeric comparison and use the scope requested by the user. English originals are in `gladius/зыходнікі/English/` and `gladius/зыходнікі/srt/`. For a review request, report findings; when asked to fix errors, make targeted corrections within that scope. Report in Belarusian unless requested otherwise.
 
 ## Technical checks
@@ -19,6 +21,7 @@ Read the project root `AGENTS.md` for shared rules and `gladius/AGENTS.md` for G
 
 ## Language checks
 
+- Read the shared root `пераважныя словаформы.txt` and prefer the right-hand form in each `variant = preferred form` entry when translating, revising or reviewing text, inflecting it as the sentence requires. For listed words, these project preferences take precedence over general orthography notes.
 - Flag quotation marks added around abilities, upgrades, units, buttons or other names when the corresponding English text has none. Preserve quotations present in the original; Belarusian quotation glyphs may replace English ones. Distinguish human-readable quotation marks from XML attribute delimiters and embedded tags.
 - Check game and interface terminology against `gladius/слоўнік gladius.txt` and Warhammer universe terminology against the shared root `слоўнік warhammer 40k.txt`. Search complete phrases in both files before their components; assess overlapping entries by meaning, faction and object type rather than file priority. Report unresolved conflicts, and distinguish contextually inflected forms from terminology errors.
 - Check faction voices against the root `асаблівасці.txt` and spelling against the root `тарашкевіца.txt`. For explicitly requested review of existing Latin-script text, consult `gladius/лацінка.txt` and existing counterparts as reference material. Do not independently romanize text or derive a conversion system from examples.

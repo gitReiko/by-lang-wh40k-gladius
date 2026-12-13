@@ -24,6 +24,7 @@ Read the root `AGENTS.md` and `dow 1 de/AGENTS.md`. All paths here are relative 
 
 ## Language and completeness
 
+- Read the shared root `пераважныя словаформы.txt` and prefer the right-hand form in each `variant = preferred form` entry when translating, revising or reviewing text, inflecting it as the sentence requires. For listed words, these project preferences take precedence over general orthography notes.
 - Flag quotation marks added around abilities, upgrades, units, buttons or other names when the corresponding English text has none. Preserve quotations present in the original; Belarusian quotation glyphs may replace English ones.
 - Check meaning against English, including quantities, conditions, negation, upgrades, bonuses and penalties. Use other languages only to investigate possible renderings, then resolve them against English.
 - Search complete phrases in both `dow 1 de/слоўнік dow.txt` and the root `слоўнік warhammer 40k.txt`. Check game terminology in the former and lore terms in the latter; distinguish correct inflection from conflicting terminology. Use the root `тарашкевіца.txt` and `асаблівасці.txt` for orthography and faction voice.

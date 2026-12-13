@@ -159,6 +159,9 @@
 	<entry name="AstraMilitarumGrowthEdict" value="Breeding Licenses"/>
 	<entry name="AstraMilitarumGrowthEdictDescription" value="Edict that increases the growth rate of the city."/>
 	<entry name="AstraMilitarumGrowthEdictFlavor" value="Edict, Departmento Munitorum: to all registered insula keepers. For the period of this Edict, connubial encounters are encouraged. Also, to all Imperial storehouse overseers. For the period of this Edict, anaphrodisiac dosages are to be eliminated from both the food and water supply."/>
+	<entry name="AstraMilitarum/HotShotVolleyGun" value="<string name='Weapons/HotShotVolleyGun'/>"/>
+	<entry name="AstraMilitarum/HotShotVolleyGunDescription" value="Performs a powerful ranged attack."/>
+	<entry name="AstraMilitarum/HotShotVolleyGunFlavor" value="Borne primarily by Tempestus troops to deal with armoured enemy infantry, these high-powered lasweapons can fire nearly 300 shots without recharging."/>
 	<entry name="AstraMilitarumInfantryProductionEdict" value="Inspired Training"/>
 	<entry name="AstraMilitarumInfantryProductionEdictDescription" value="Edict that increases the production output of Imperial Barracks in the city."/>
 	<entry name="AstraMilitarumInfantryProductionEdictFlavor" value="Edict, Astra Militarum: to all Commissars and recruitment officers. Volunteering sweeps are to be doubled, the Emperor's Mercy is to be applied to all recusants."/>
@@ -509,6 +512,9 @@
 	<entry name="Eldar/EmboldenHorrify" value="Embolden / Horrify"/>
 	<entry name="Eldar/EmboldenHorrifyDescription" value="Restores the morale of target allied unit or decreases the morale of target enemy unit."/>
 	<entry name="Eldar/EmboldenHorrifyFlavor" value="The Spiritseer calls down the splendour of battle, instilling his allies with valour or sapping courage from his foes."/>
+	<entry name="Eldar/GrenadePackFlyover" value="Grenade Pack Flyover"/>
+	<entry name="Eldar/GrenadePackFlyoverDescription" value="After moving, performs a powerful ranged attack against an enemy ground unit. Afterwards, the unit cannot throw grenades this turn."/>
+	<entry name="Eldar/GrenadePackFlyoverFlavor" value="Swooping Hawks also carry back-mounted grenade packs loaded with anti-personnel and anti-armour grenades. They discharge these highly sophisticated explosive devices upon their foes from above with great precision. The resultant plasma detonations sow destruction, confusion and death."/>
 	<entry name="Eldar/KhaineAwakened" value="Khaine Awakened"/>
 	<entry name="Eldar/KhaineAwakenedDescription" value="Increases the melee attacks and melee damage, decreases the morale loss and grants immunity to fear and pinning to adjacent friendly Aeldari units."/>
 	<entry name="Eldar/KhaineAwakenedFlavor" value="As the Wailing Doom cries out for blood and the Avatar rouses itself for war, so too are nearby Aeldari driven to greater deeds in his name. Fearing nothing, they throw themselves into the melee battle-crazed."/>
@@ -674,6 +680,9 @@
 	<entry name="Necrons/PhaseShiftGenerator" value="Phase Shift Generator"/>
 	<entry name="Necrons/PhaseShiftGeneratorDescription" value="Increases the invulnerable damage reduction of the Gauss Pylon and adjacent allied Necron units."/>
 	<entry name="Necrons/PhaseShiftGeneratorFlavor" value="When a Gauss Pylon is raised from the ground, it creates a temporal bubble altering the local flow of space time. Nearby Necrons can take advantage of this, shifting out of phase with reality to avoid destruction."/>
+	<entry name="Necrons/Plasmacyte" value="Plasmacyte"/>
+	<entry name="Necrons/PlasmacyteDescription" value="Increases the damage and armour penetration."/>
+	<entry name="Necrons/PlasmacyteFlavor" value="While a tomb world slumbers, a Plasmacyte’s role is to siphon away corrupted engrams from sleeping Necrons. In battle, the tiny constructs instead improve the processing capabilities of other Necrons - or, in the case of the Destroyer Cult, turn their mindless drive into a greater frenzy."/>
 	<entry name="Necrons/QuantumShielding" value="Quantum Shielding"/>
 	<entry name="Necrons/QuantumShieldingDescription" value="Increases the invulnerable damage reduction. Goes on cooldown at the start of the next turn if damage is taken."/>
 	<entry name="Necrons/QuantumShieldingFlavor" value="Necron quantum shielding is a marvel of science, existing only at the precise moment of deflection—at all other times there is no indication of its presence. They are, however, temperamental devices, prone to malfunction if overloaded."/>
@@ -703,6 +712,9 @@
 	<entry name="Necrons/TheBoundCoalescent" value="The Bound Coalescent"/>
 	<entry name="Necrons/TheBoundCoalescentDescription" value="Merges with an Obelisk to create a Tesseract Vault."/>
 	<entry name="Necrons/TheBoundCoalescentFlavor" value="The C'tan were immeasurably-powerful and wholly evil; these shards, fragmented by the Necrons' desperate conspiracy, are all that remains of them. In desperate times, two shards might be allowed to re-coalesce, to form a greater weapon—but the Necrons never forget the insane power of the originals."/>
+	<entry name="Necrons/TunnelingHorrors" value="Tunnelling Horrors"/>
+	<entry name="Necrons/TunnelingHorrorsDescription" value="Teleports to target explored tile. Cannot be used while adjacent to enemy units."/>
+	<entry name="Necrons/TunnelingHorrorsFlavor" value="Tunnelling through solid ferrocrete with frenzied violence or the veil of reality with flickers of dimensional displacement, Ophydian Destroyers burst into view to ambush, hack and rend their prey apart."/>
 	<entry name="Necrons/VoidStrike" value="Void Strike"/>
 	<entry name="Necrons/VoidStrikeDescription" value="Performs a Voidblade attack with increased attacks."/>
 	<entry name="Necrons/VoidStrikeFlavor" value="“The best weapon is the one that you never have to use.”<br/>  — Kanaa the Tranquil, Necron Cryptek, creator of the Void Strike"/>
@@ -743,6 +755,9 @@
 	<entry name="Orks/DoksTools" value="Dok's Tools"/>
 	<entry name="Orks/DoksToolsDescription" value="Restores the hitpoints of the target allied infantry unit or monstrous creature unit."/>
 	<entry name="Orks/DoksToolsFlavor" value="From chain-scalpels and cranial trowels to a nicely weighted mallet, Ork surgical implements are crude yet surprisingly effective."/>
+	<entry name="Orks/Effigy" value="Effigy"/>
+	<entry name="Orks/EffigyDescription" value="Grants Fearless to all adjacent allied Ork units."/>
+	<entry name="Orks/EffigyFlavor" value="Walking alongside the fat-bellied, heavily-armed effigy of their Gods is sure to make an Ork boy feel invincible - or, at least, convinced that enemies are going to shoot at the big Git first."/>
 	<entry name="Orks/ExperimentalProcedure" value="Experimental Procedure"/>
 	<entry name="Orks/ExperimentalProcedureDescription" value="Increases the damage and damage reduction of the target allied infantry or monstrous creature unit."/>
 	<entry name="Orks/ExperimentalProcedureFlavor" value="“Exhibit 12: Ork biomechanical modification. 'Cyborks' are modified with equipment like this by the species' innate specialists, the 'Oddboyz', to repair major injuries and/or augment their capabilities. This one resembles an Imperial power weapon, save for the large claws and maker's mark which reads 'Grillmek woz 'ere!'“<br/>  — Lecture transcripts, Grigomen “Orklover” Delr, Rogue Trader and amateur Xenologist"/>
@@ -1108,6 +1123,9 @@
 	<entry name="Tyranids/GraspingTail" value="Grasping Tail"/>
 	<entry name="Tyranids/GraspingTailDescription" value="Reduces the attacks of the target enemy unit."/>
 	<entry name="Tyranids/GraspingTailFlavor" value="If a Malanthrope must engage in battle, it makes for a difficult foe. Its sinuous body is hard to strike, its grasping tail can immobilise foes or their weapons, and its feeder tendrils are highly poisonous, causing excruciating pain. If a foe becomes paralysed by its tendrils, the Malanthrope will begin to absorb it alive, to acquire the choicest, freshest genetic data."/>
+	<entry name="Tyranids/HarpySporeMine" value="<string name='Actions/Tyranids/SporeMine'/>"/>
+	<entry name="Tyranids/HarpySporeMineDescription" value="Create Spore Mines. Shares cooldown with Spore Mine Cysts."/>
+	<entry name="Tyranids/HarpySporeMineFlavor" value="<string name='Actions/Tyranids/SporeMineFlavor'/>"/>
 	<entry name="Tyranids/HiveCommander" value="Hive Commander"/>
 	<entry name="Tyranids/HiveCommanderDescription" value="The Hive Tyrant increases the damage and damage reduction of allied Tyranid units in the area."/>
 	<entry name="Tyranids/HiveCommanderFlavor" value="“A new Tyrant joined the fray and, in an eyeblink, the whole character of the swarm changed. The ravening berserker-spirit that had driven the Tyranids onto the ridge was gone as if it had never existed. Left in its place was something cannier and infinitely more worrisome. It was then that I knew the battle to be lost.”<br/>  — Sergeant Torias Telion, Ultramarines 10th Company"/>
@@ -1137,6 +1155,9 @@
 	<entry name="Tyranids/PsychicOverloadFlavor" value="The psyker plunges tendrils of psychic energy into the target’s brain, causing it to explode!"/>
 	<entry name="Tyranids/PsychicScream" value="<string name='Weapons/PsychicScream'/>"/>
 	<entry name="Tyranids/PsychicScreamFlavor" value="<string name='Weapons/PsychicScreamFlavor'/>"/>
+	<entry name="Tyranids/PsychologicalSabotage" value="Psychological Sabotage"/>
+	<entry name="Tyranids/PsychologicalSabotageDescription" value="Adjacent broken enemy units have reduced accuracy. Adjacent enemy units take more damage from Tyranid units."/>
+	<entry name="Tyranids/PsychologicalSabotageFlavor" value="The neural disruption field projected by a Neurolictor provokes atavistic terror responses in even the most hardened creatures. Those who give into their fear become easy prey for the Hive Mind’s organisms."/>
 	<entry name="Tyranids/RapaciousHunger" value="Rapacious Hunger"/>
 	<entry name="Tyranids/RapaciousHungerDescription" value="The Haruspex increases its attacks."/>
 	<entry name="Tyranids/RapaciousHungerFlavor" value="To see a Haruspex in a full feeding frenzy is to recognise your life is already lost—not in the creature's jetbike-sized maw necessarily, but to what the Haruspex symbolises. These creatures are normally only deployed at the end of a planetary invasion—so to see them is to accept that your planet is almost certainly doomed."/>

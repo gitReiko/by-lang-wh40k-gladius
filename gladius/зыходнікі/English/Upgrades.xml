@@ -282,6 +282,9 @@
 	<entry name="AdeptusMechanicus/KnightCrusader" value="<string name='Units/AdeptusMechanicus/KnightCrusader'/>"/>
 	<entry name="AdeptusMechanicus/KnightCrusaderDescription" value="<string name='Units/AdeptusMechanicus/KnightCrusaderDescription'/>"/>
 	<entry name="AdeptusMechanicus/KnightCrusaderFlavor" value="<string name='Units/AdeptusMechanicus/KnightCrusaderFlavor'/>"/>
+	<entry name="AdeptusMechanicus/KnightDestrier" value="<string name='Units/AdeptusMechanicus/KnightDestrier'/>"/>
+	<entry name="AdeptusMechanicus/KnightDestrierDescription" value="<string name='Units/AdeptusMechanicus/KnightDestrierDescription'/>"/>
+	<entry name="AdeptusMechanicus/KnightDestrierFlavor" value="<string name='Units/AdeptusMechanicus/KnightDestrierFlavor'/>"/>
 	<entry name="AdeptusMechanicus/OnagerDunecrawler" value="<string name='Units/AdeptusMechanicus/OnagerDunecrawler'/>"/>
 	<entry name="AdeptusMechanicus/OnagerDunecrawlerDescription" value="<string name='Units/AdeptusMechanicus/OnagerDunecrawlerDescription'/>"/>
 	<entry name="AdeptusMechanicus/OnagerDunecrawlerFlavor" value="<string name='Units/AdeptusMechanicus/OnagerDunecrawlerFlavor'/>"/>
@@ -378,6 +381,9 @@
 	<entry name="AstraMilitarum/TechpriestEnginseer" value="<string name='Units/AstraMilitarum/TechpriestEnginseer'/>"/>
 	<entry name="AstraMilitarum/TechpriestEnginseerDescription" value="<string name='Units/AstraMilitarum/TechpriestEnginseerDescription'/>"/>
 	<entry name="AstraMilitarum/TechpriestEnginseerFlavor" value="<string name='Units/AstraMilitarum/TechpriestEnginseerFlavor'/>"/>
+	<entry name="AstraMilitarum/TempestusAquilon" value="<string name='Units/AstraMilitarum/TempestusAquilon'/>"/>
+	<entry name="AstraMilitarum/TempestusAquilonDescription" value="<string name='Units/AstraMilitarum/TempestusAquilonDescription'/>"/>
+	<entry name="AstraMilitarum/TempestusAquilonFlavor" value="<string name='Units/AstraMilitarum/TempestusAquilonFlavor'/>"/>
 	<entry name="AstraMilitarum/TempestusScion" value="<string name='Units/AstraMilitarum/TempestusScion'/>"/>
 	<entry name="AstraMilitarum/TempestusScionDescription" value="<string name='Units/AstraMilitarum/TempestusScionDescription'/>"/>
 	<entry name="AstraMilitarum/TempestusScionFlavor" value="<string name='Units/AstraMilitarum/TempestusScionFlavor'/>"/>
@@ -390,6 +396,9 @@
 	<entry name="AstraMilitarum/WyrdvanePsyker" value="<string name='Units/AstraMilitarum/WyrdvanePsyker'/>"/>
 	<entry name="AstraMilitarum/WyrdvanePsykerDescription" value="<string name='Units/AstraMilitarum/WyrdvanePsykerDescription'/>"/>
 	<entry name="AstraMilitarum/WyrdvanePsykerFlavor" value="<string name='Units/AstraMilitarum/WyrdvanePsykerFlavor'/>"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker" value="<string name='Units/ChaosSpaceMarines/ChaosBiker'/>"/>
+	<entry name="ChaosSpaceMarines/ChaosBikerDescription" value="<string name='Units/ChaosSpaceMarines/ChaosBikerDescription'/>"/>
+	<entry name="ChaosSpaceMarines/ChaosBikerFlavor" value="<string name='Units/ChaosSpaceMarines/ChaosBikerFlavor'/>"/>
 	<entry name="ChaosSpaceMarines/ChaosLandRaider" value="<string name='Units/ChaosSpaceMarines/ChaosLandRaider'/>"/>
 	<entry name="ChaosSpaceMarines/ChaosLandRaiderDescription" value="<string name='Units/ChaosSpaceMarines/ChaosLandRaiderDescription'/>"/>
 	<entry name="ChaosSpaceMarines/ChaosLandRaiderFlavor" value="<string name='Units/ChaosSpaceMarines/ChaosLandRaiderFlavor'/>"/>
@@ -534,6 +543,9 @@
 	<entry name="Eldar/Spiritseer" value="<string name='Units/Eldar/Spiritseer'/>"/>
 	<entry name="Eldar/SpiritseerDescription" value="<string name='Units/Eldar/SpiritseerDescription'/>"/>
 	<entry name="Eldar/SpiritseerFlavor" value="<string name='Units/Eldar/SpiritseerFlavor'/>"/>
+	<entry name="Eldar/SwoopingHawk" value="<string name='Units/Eldar/SwoopingHawk'/>"/>
+	<entry name="Eldar/SwoopingHawkDescription" value="<string name='Units/Eldar/SwoopingHawkDescription'/>"/>
+	<entry name="Eldar/SwoopingHawkFlavor" value="<string name='Units/Eldar/SwoopingHawkFlavor'/>"/>
 	<entry name="Eldar/VaulsWrathSupportBattery" value="<string name='Units/Eldar/VaulsWrathSupportBattery'/>"/>
 	<entry name="Eldar/VaulsWrathSupportBatteryDescription" value="<string name='Units/Eldar/VaulsWrathSupportBatteryDescription'/>"/>
 	<entry name="Eldar/VaulsWrathSupportBatteryFlavor" value="<string name='Units/Eldar/VaulsWrathSupportBatteryFlavor'/>"/>
@@ -615,6 +627,9 @@
 	<entry name="Necrons/Obelisk" value="<string name='Units/Necrons/Obelisk'/>"/>
 	<entry name="Necrons/ObeliskDescription" value="<string name='Units/Necrons/ObeliskDescription'/>"/>
 	<entry name="Necrons/ObeliskFlavor" value="<string name='Units/Necrons/ObeliskFlavor'/>"/>
+	<entry name="Necrons/OphydianDestroyer" value="<string name='Units/Necrons/OphydianDestroyer'/>"/>
+	<entry name="Necrons/OphydianDestroyerDescription" value="<string name='Units/Necrons/OphydianDestroyerDescription'/>"/>
+	<entry name="Necrons/OphydianDestroyerFlavor" value="<string name='Units/Necrons/OphydianDestroyerFlavor'/>"/>
 	<entry name="Necrons/SeraptekHeavyConstruct" value="<string name='Units/Necrons/SeraptekHeavyConstruct'/>"/>
 	<entry name="Necrons/SeraptekHeavyConstructDescription" value="<string name='Units/Necrons/SeraptekHeavyConstructDescription'/>"/>
 	<entry name="Necrons/SeraptekHeavyConstructFlavor" value="<string name='Units/Necrons/SeraptekHeavyConstructFlavor'/>"/>
@@ -690,6 +705,9 @@
 	<entry name="Orks/SquighogBoy" value="<string name='Units/Orks/SquighogBoy'/>"/>
 	<entry name="Orks/SquighogBoyDescription" value="<string name='Units/Orks/SquighogBoyDescription'/>"/>
 	<entry name="Orks/SquighogBoyFlavor" value="<string name='Units/Orks/SquighogBoyFlavor'/>"/>
+	<entry name="Orks/Stompa" value="<string name='Units/Orks/Stompa'/>"/>
+	<entry name="Orks/StompaDescription" value="<string name='Units/Orks/StompaDescription'/>"/>
+	<entry name="Orks/StompaFlavor" value="<string name='Units/Orks/StompaFlavor'/>"/>
 	<entry name="Orks/Tankbusta" value="<string name='Units/Orks/Tankbusta'/>"/>
 	<entry name="Orks/TankbustaDescription" value="<string name='Units/Orks/TankbustaDescription'/>"/>
 	<entry name="Orks/TankbustaFlavor" value="<string name='Units/Orks/TankbustaFlavor'/>"/>
@@ -726,6 +744,9 @@
 	<entry name="SistersOfBattle/CerastusKnightLancer" value="<string name='Units/SistersOfBattle/CerastusKnightLancer'/>"/>
 	<entry name="SistersOfBattle/CerastusKnightLancerDescription" value="<string name='Units/SistersOfBattle/CerastusKnightLancerDescription'/>"/>
 	<entry name="SistersOfBattle/CerastusKnightLancerFlavor" value="<string name='Units/SistersOfBattle/CerastusKnightLancerFlavor'/>"/>
+	<entry name="SistersOfBattle/DeathCultAssassin" value="<string name='Units/SistersOfBattle/DeathCultAssassin'/>"/>
+	<entry name="SistersOfBattle/DeathCultAssassinDescription" value="<string name='Units/SistersOfBattle/DeathCultAssassinDescription'/>"/>
+	<entry name="SistersOfBattle/DeathCultAssassinFlavor" value="<string name='Units/SistersOfBattle/DeathCultAssassinFlavor'/>"/>
 	<entry name="SistersOfBattle/Dialogus" value="<string name='Units/SistersOfBattle/Dialogus'/>"/>
 	<entry name="SistersOfBattle/DialogusDescription" value="<string name='Units/SistersOfBattle/DialogusDescription'/>"/>
 	<entry name="SistersOfBattle/DialogusFlavor" value="<string name='Units/SistersOfBattle/DialogusFlavor'/>"/>
@@ -895,7 +916,7 @@
 	<entry name="Tau/KrootoxRiderDescription" value="<string name='Units/Tau/KrootoxRiderDescription'/>"/>
 	<entry name="Tau/KrootoxRiderFlavor" value="<string name='Units/Tau/KrootoxRiderFlavor'/>"/>
 	<entry name="Tau/MarkerDrone" value="<string name='Units/Tau/MarkerDrone'/>"/>
-	<entry name="Tau/MarkerDroneDescription" value="Grants Fire Warriors, Fire Warriors Warriors, XV8 Crisis Battlesuits, XV25 Stealth Battlesuits, XV88 Broadside Battlesuits, Cadre Fireblade, Ethereal and Commander the ability to deploy temporary drones that mark enemies for increased damage."/>
+	<entry name="Tau/MarkerDroneDescription" value="Grants Fire Warriors, Fire Warriors Breachers, XV8 Crisis Battlesuits, XV25 Stealth Battlesuits, XV88 Broadside Battlesuits, Cadre Fireblade, Ethereal and Commander the ability to deploy temporary drones that mark enemies for increased damage."/>
 	<entry name="Tau/MarkerDroneFlavor" value="<string name='Units/Tau/MarkerDroneFlavor'/>"/>
 	<entry name="Tau/Pathfinder" value="<string name='Units/Tau/Pathfinder'/>"/>
 	<entry name="Tau/PathfinderDescription" value="<string name='Units/Tau/PathfinderDescription'/>"/>
@@ -963,6 +984,9 @@
 	<entry name="Tyranids/Maleceptor" value="<string name='Units/Tyranids/Maleceptor'/>"/>
 	<entry name="Tyranids/MaleceptorDescription" value="<string name='Units/Tyranids/MaleceptorDescription'/>"/>
 	<entry name="Tyranids/MaleceptorFlavor" value="<string name='Units/Tyranids/MaleceptorFlavor'/>"/>
+	<entry name="Tyranids/Neurolictor" value="<string name='Units/Tyranids/Neurolictor'/>"/>
+	<entry name="Tyranids/NeurolictorDescription" value="<string name='Units/Tyranids/NeurolictorDescription'/>"/>
+	<entry name="Tyranids/NeurolictorFlavor" value="<string name='Units/Tyranids/NeurolictorFlavor'/>"/>
 	<entry name="Tyranids/NornEmissary" value="<string name='Units/Tyranids/NornEmissary'/>"/>
 	<entry name="Tyranids/NornEmissaryDescription" value="<string name='Units/Tyranids/NornEmissaryDescription'/>"/>
 	<entry name="Tyranids/NornEmissaryFlavor" value="<string name='Units/Tyranids/NornEmissaryFlavor'/>"/>
@@ -1011,7 +1035,7 @@
 	<entry name="AdeptusMechanicus/BlessedConduitsDescription" value="Reduces the cooldown of Power Surge."/>
 	<entry name="AdeptusMechanicus/BlessedConduitsFlavor" value="“And when at last he came upon the vehicle, he perceived the distress of the engine therein and forthwith struck the rune and it was good. Thereupon the engine ignited and was filled with strength…“<br/>  — Lord of the Engines, 16th Tome, Verse 2001"/>
 	<entry name="AdeptusMechanicus/BroadSpectrumDataTether" value="<string name='Traits/AdeptusMechanicus/BroadSpectrumDataTether'/>"/>
-	<entry name="AdeptusMechanicus/BroadSpectrumDataTetherDescription" value="Ability for Ironstride Ballistarii, Sydonian Dragoons, Skorpius Dunerider, Onager Dunecrawler and Skorpius Disintegrator that reduces the morale loss of adjacent Adeptus Mechanicus units."/>
+	<entry name="AdeptusMechanicus/BroadSpectrumDataTetherDescription" value="Ability for Ironstrider Ballistarii, Sydonian Dragoons, Skorpius Dunerider, Onager Dunecrawler and Skorpius Disintegrator that reduces the morale loss of adjacent Adeptus Mechanicus units."/>
 	<entry name="AdeptusMechanicus/BroadSpectrumDataTetherFlavor" value="<string name='Traits/AdeptusMechanicus/BroadSpectrumDataTetherFlavor'/>"/>
 	<entry name="AdeptusMechanicus/BulwarkImperative" value="<string name='Actions/AdeptusMechanicus/BulwarkImperative'/>"/>
 	<entry name="AdeptusMechanicus/BulwarkImperativeDescription" value="<string name='Actions/AdeptusMechanicus/BulwarkImperativeDescription'/>"/>
@@ -1047,7 +1071,7 @@
 	<entry name="AdeptusMechanicus/FidorumVossPrimeDescription" value="Increases the building influence output for each building in an adjacent tile."/>
 	<entry name="AdeptusMechanicus/FidorumVossPrimeFlavor" value="<string name='Traits/AdeptusMechanicus/FidorumVossPrimeFlavor'/>"/>
 	<entry name="AdeptusMechanicus/HammerOfWrath" value="<string name='Actions/HammerOfWrath'/>"/>
-	<entry name="AdeptusMechanicus/HammerOfWrathDescription" value="Grants Armiger Helverin, Ironstrider Ballistarius, Sydonian Dragoons, Fulgurite Electro-Priests, Onager Dunecrawler, Pteraxii Sterylizors and Knight Crusader the ability to perform more devastating attacks."/>
+	<entry name="AdeptusMechanicus/HammerOfWrathDescription" value="Grants Armiger Helverin, Ironstrider Ballistarius, Sydonian Dragoons, Fulgurite Electro-Priests, Onager Dunecrawler, Pteraxii Sterylizors, Knight Crusader and Knight Destrier the ability to perform more devastating attacks."/>
 	<entry name="AdeptusMechanicus/HammerOfWrathFlavor" value="<string name='Actions/HammerOfWrathFlavor'/>"/>
 	<entry name="AdeptusMechanicus/HeavyWeaponBonus" value="<string name='Traits/AdeptusMechanicus/HeavyWeaponBonus'/>"/>
 	<entry name="AdeptusMechanicus/HeavyWeaponBonusDescription" value="Increases the armour penetration of heavy weapons."/>
@@ -1152,10 +1176,10 @@
 	<entry name="AstraMilitarum/ExtraVehicleArmourDescription" value="Increases the armour of vehicles."/>
 	<entry name="AstraMilitarum/ExtraVehicleArmourFlavor" value="Adding extra armour plates to tanks might be the height of heresy for Tech-Priests, but for the soldiers of the Astra Militarum it's the norm. Ablative plating or custom armour for dealing with particular weapons isn't unheard of."/>
 	<entry name="AstraMilitarum/FragGrenade" value="<string name='Weapons/FragGrenade'/>"/>
-	<entry name="AstraMilitarum/FragGrenadeDescription" value="Grants Attilan Rough Riders, Bullgryns, Field Ordnance Batteries, Guardsmen, Heavy Weapons Squads, Lord Commissars, Primaris Psykers, Techpriest Enginseers and Tempestus Scions the ability to throw anti-infantry grenades."/>
+	<entry name="AstraMilitarum/FragGrenadeDescription" value="Grants Attilan Rough Riders, Bullgryns, Field Ordnance Batteries, Guardsmen, Heavy Weapons Squads, Lord Commissars, Primaris Psykers, Techpriest Enginseers, Tempestus Aquilons and Tempestus Scions the ability to throw anti-infantry grenades."/>
 	<entry name="AstraMilitarum/FragGrenadeFlavor" value="<string name='Weapons/FragGrenadeFlavor'/>"/>
 	<entry name="AstraMilitarum/HammerOfWrath" value="<string name='Actions/HammerOfWrath'/>"/>
-	<entry name="AstraMilitarum/HammerOfWrathDescription" value="Grants Scout Sentinels, Armoured Sentinels, Attilan Rough Riders and Bullgryns the ability to perform more devastating attacks."/>
+	<entry name="AstraMilitarum/HammerOfWrathDescription" value="Grants Scout Sentinels, Armoured Sentinels, Attilan Rough Riders, Bullgryns and Tempestus Aquilons the ability to perform more devastating attacks."/>
 	<entry name="AstraMilitarum/HammerOfWrathFlavor" value="<string name='Actions/HammerOfWrathFlavor'/>"/>
 	<entry name="AstraMilitarum/HunterKillerMissile" value="<string name='Weapons/HunterKillerMissile'/>"/>
 	<entry name="AstraMilitarum/HunterKillerMissileDescription" value="Grants ground vehicles the ability to fire hunter-killer missiles."/>
@@ -1167,13 +1191,13 @@
 	<entry name="AstraMilitarum/ImperialStrongpointDescription" value="Grants Techpriest Enginseers the ability to construct fortifications with Heavy Bolters."/>
 	<entry name="AstraMilitarum/ImperialStrongpointFlavor" value="<string name='Units/AstraMilitarum/ImperialStrongpointFlavor'/>"/>
 	<entry name="AstraMilitarum/KrakGrenade" value="<string name='Weapons/KrakGrenade'/>"/>
-	<entry name="AstraMilitarum/KrakGrenadeDescription" value="Grants Field Ordnance Batteries, Guardsmen, Heavy Weapons Squads, Lord Commissars, Techpriest Enginseers and Tempestus Scions the ability to throw anti-armour grenades."/>
+	<entry name="AstraMilitarum/KrakGrenadeDescription" value="Grants Field Ordnance Batteries, Guardsmen, Heavy Weapons Squads, Lord Commissars, Techpriest Enginseers, Tempestus Aquilons and Tempestus Scions the ability to throw anti-armour grenades."/>
 	<entry name="AstraMilitarum/KrakGrenadeFlavor" value="<string name='Weapons/KrakGrenadeFlavor'/>"/>
 	<entry name="AstraMilitarum/LasDamage" value="<string name='Traits/AstraMilitarum/LasDamage'/>"/>
 	<entry name="AstraMilitarum/LasDamageDescription" value="Increases the armour penetration of las weapons."/>
 	<entry name="AstraMilitarum/LasDamageFlavor" value="<string name='Traits/AstraMilitarum/LasDamageFlavor'/>"/>
 	<entry name="AstraMilitarum/MediPack" value="<string name='Actions/MediPack'/>"/>
-	<entry name="AstraMilitarum/MediPackDescription" value="Grants Guardsmen and Tempestus Scions the ability to heal themselves during combat."/>
+	<entry name="AstraMilitarum/MediPackDescription" value="Grants Guardsmen, Tempestus Aquilons and Tempestus Scions the ability to heal themselves during combat."/>
 	<entry name="AstraMilitarum/MediPackFlavor" value="<string name='Actions/MediPackFlavor'/>"/>
 	<entry name="AstraMilitarum/Misfortune" value="<string name='Actions/Misfortune'/>"/>
 	<entry name="AstraMilitarum/MisfortuneDescription" value="Grants Wyrdvane Psykers the ability to curse enemy units so they take increased damage."/>
@@ -1197,7 +1221,7 @@
 	<entry name="AstraMilitarum/VoidShieldGeneratorDescription" value="Grants Techpriest Enginseers the ability to construct shield generators that grant ranged damage reduction to units in range."/>
 	<entry name="AstraMilitarum/VoidShieldGeneratorFlavor" value="<string name='Units/AstraMilitarum/VoidShieldGeneratorFlavor'/>"/>
 	<entry name="AstraMilitarum/VoxCaster" value="<string name='Traits/VoxCaster'/>"/>
-	<entry name="AstraMilitarum/VoxCasterDescription" value="Reduces the morale loss for Guardsmen and Tempestus Scions."/>
+	<entry name="AstraMilitarum/VoxCasterDescription" value="Reduces the morale loss for Guardsmen, Tempestus Aquilons and Tempestus Scions."/>
 	<entry name="AstraMilitarum/VoxCasterFlavor" value="<string name='Traits/VoxCasterFlavor'/>"/>
 	<entry name="ChaosSpaceMarines/ArcaneOcculum" value="<string name='Traits/ChaosSpaceMarines/ArcaneOcculum'/>"/>
 	<entry name="ChaosSpaceMarines/ArcaneOcculumDescription" value="Grants Champions of Chaos the chance to gain permanently increased accuracy when killing an enemy (Boon of Chaos)."/>
@@ -1233,13 +1257,13 @@
 	<entry name="ChaosSpaceMarines/ExtraVehicleArmourDescription" value="Increases the armour of vehicles."/>
 	<entry name="ChaosSpaceMarines/ExtraVehicleArmourFlavor" value="Adding extra armour plates to tanks might be the height of heresy for Tech-Priests, but for the soldiers of the Astra Militarum it's the norm. Ablative plating or custom armour for dealing with particular weapons isn't unheard of."/>
 	<entry name="ChaosSpaceMarines/FragGrenade" value="<string name='Weapons/FragGrenade'/>"/>
-	<entry name="ChaosSpaceMarines/FragGrenadeDescription" value="Grants Chaos Lords, Chaos Space Marines, Havocs, Khorne Berzerkers, Noise Marines, Masters of Possession and Warpsmiths the ability to throw anti-infantry grenades."/>
+	<entry name="ChaosSpaceMarines/FragGrenadeDescription" value="Grants Chaos Bikers, Chaos Lords, Chaos Space Marines, Havocs, Khorne Berzerkers, Noise Marines, Masters of Possession and Warpsmiths the ability to throw anti-infantry grenades."/>
 	<entry name="ChaosSpaceMarines/FragGrenadeFlavor" value="<string name='Weapons/FragGrenadeFlavor'/>"/>
 	<entry name="ChaosSpaceMarines/GiftOfMutation" value="<string name='Traits/ChaosSpaceMarines/GiftOfMutation'/>"/>
-	<entry name="ChaosSpaceMarines/GiftOfMutationDescription" value="Grants Chaos Lord, Chaos Space Marines, Chaos Terminators, Havocs, Khorne Berzerkers, Master of Possession, Noise Marines, Plague Marines, Rubric Marines, Warp Talons and Warpsmith one random unlocked Boon of Chaos."/>
+	<entry name="ChaosSpaceMarines/GiftOfMutationDescription" value="Grants Chaos Bikers, Chaos Lord, Chaos Space Marines, Chaos Terminators, Havocs, Khorne Berzerkers, Master of Possession, Noise Marines, Plague Marines, Rubric Marines, Warp Talons and Warpsmith one random unlocked Boon of Chaos."/>
 	<entry name="ChaosSpaceMarines/GiftOfMutationFlavor" value="<string name='Traits/ChaosSpaceMarines/GiftOfMutationFlavor'/>"/>
 	<entry name="ChaosSpaceMarines/HammerOfWrath" value="<string name='Actions/HammerOfWrath'/>"/>
-	<entry name="ChaosSpaceMarines/HammerOfWrathDescription" value="Grants Daemon Princes, Defilers, Forgefiends, Greater Brass Scorpions, Helbrutes, Maulerfiends, Venomcrawlers and Warp Talons the ability to perform more devastating attacks."/>
+	<entry name="ChaosSpaceMarines/HammerOfWrathDescription" value="Grants Chaos Bikers, Daemon Princes, Defilers, Forgefiends, Greater Brass Scorpions, Helbrutes, Maulerfiends, Venomcrawlers and Warp Talons the ability to perform more devastating attacks."/>
 	<entry name="ChaosSpaceMarines/HammerOfWrathFlavor" value="<string name='Actions/HammerOfWrathFlavor'/>"/>
 	<entry name="ChaosSpaceMarines/HavocLauncher" value="<string name='Weapons/HavocLauncher'/>"/>
 	<entry name="ChaosSpaceMarines/HavocLauncherDescription" value="Grants Chaos Rhinos and Chaos Land Raiders a mid-range blast weapon."/>
@@ -1260,7 +1284,7 @@
 	<entry name="ChaosSpaceMarines/IconOfWrathDescription" value="<string name='Actions/ChaosSpaceMarines/IconOfWrathDescription'/>"/>
 	<entry name="ChaosSpaceMarines/IconOfWrathFlavor" value="<string name='Actions/ChaosSpaceMarines/IconOfWrathFlavor'/>"/>
 	<entry name="ChaosSpaceMarines/KrakGrenade" value="<string name='Weapons/KrakGrenade'/>"/>
-	<entry name="ChaosSpaceMarines/KrakGrenadeDescription" value="Grants Chaos Lord, Chaos Space Marines, Havocs, Khorne Berzerkers, Noise Marines, Master of Possession, Plague Marines and Warpsmith the ability to throw anti-armour grenades."/>
+	<entry name="ChaosSpaceMarines/KrakGrenadeDescription" value="Grants Chaos Bikers, Chaos Lord, Chaos Space Marines, Havocs, Khorne Berzerkers, Noise Marines, Master of Possession, Plague Marines and Warpsmith the ability to throw anti-armour grenades."/>
 	<entry name="ChaosSpaceMarines/KrakGrenadeFlavor" value="<string name='Weapons/KrakGrenadeFlavor'/>"/>
 	<entry name="ChaosSpaceMarines/LasDamage" value="<string name='Traits/ChaosSpaceMarines/LasDamage'/>"/>
 	<entry name="ChaosSpaceMarines/LasDamageDescription" value="Increases the armour penetration of las and plasma weapons."/>
@@ -1284,7 +1308,7 @@
 	<entry name="ChaosSpaceMarines/MeleeDamageDescription" value="Increases the armour penetration of melee weapons."/>
 	<entry name="ChaosSpaceMarines/MeleeDamageFlavor" value="<string name='Traits/ChaosSpaceMarines/MeleeDamageFlavor'/>"/>
 	<entry name="ChaosSpaceMarines/MeltaBomb" value="<string name='Weapons/MeltaBomb'/>"/>
-	<entry name="ChaosSpaceMarines/MeltaBombDescription" value="Grants Chaos Lord, Chaos Space Marines, Havocs, Khorne Berzerkers, Plague Marines and Rubric Marines the ability to deploy a melta bomb that is highly effective against heavy vehicles and fortifications."/>
+	<entry name="ChaosSpaceMarines/MeltaBombDescription" value="Grants Chaos Bikers, Chaos Lord, Chaos Space Marines, Havocs, Khorne Berzerkers, Noise Marines, Plague Marines and Rubric Marines the ability to deploy a melta bomb that is highly effective against heavy vehicles and fortifications."/>
 	<entry name="ChaosSpaceMarines/MeltaBombFlavor" value="<string name='Weapons/MeltaBombFlavor'/>"/>
 	<entry name="ChaosSpaceMarines/OurLivesForTheGods" value="Our Lives for the Gods"/>
 	<entry name="ChaosSpaceMarines/OurLivesForTheGodsDescription" value="Increases the growth rate of Cultist Sacrifice."/>
@@ -1483,7 +1507,7 @@
 	<entry name="Eldar/GhostwalkMatrixDescription" value="Allows Fire Prisms, Hornets, Vypers, Wave Serpents and War Walkers to move through cover."/>
 	<entry name="Eldar/GhostwalkMatrixFlavor" value="A ghostwalk matrix utilises the knowledge and wisdom contained within a spirit stone to guide the vehicle on its path."/>
 	<entry name="Eldar/HammerOfWrath" value="<string name='Actions/HammerOfWrath'/>"/>
-	<entry name="Eldar/HammerOfWrathDescription" value="Grants Shining Spears, Farseer Skyrunners, Avatar of Khaine, War Walkers, Wraithlords and Wraithknights the ability to perform more devastating attacks."/>
+	<entry name="Eldar/HammerOfWrathDescription" value="Grants Autarchs, Shining Spears, Swooping Hawks, Farseer Skyrunners, Avatar of Khaine, War Walkers, Wraithlords and Wraithknights the ability to perform more devastating attacks."/>
 	<entry name="Eldar/HammerOfWrathFlavor" value="<string name='Actions/HammerOfWrathFlavor'/>"/>
 	<entry name="Eldar/HeavyWeaponBonus" value="<string name='Traits/Eldar/HeavyWeaponBonus'/>"/>
 	<entry name="Eldar/HeavyWeaponBonusDescription" value="Increases the armour penetration of heavy weapons."/>
@@ -1507,7 +1531,7 @@
 	<entry name="Eldar/OreBuildingBonusDescription" value="Increases the ore output of Altmarls of Vaul."/>
 	<entry name="Eldar/OreBuildingBonusFlavor" value="<string name='Traits/Eldar/OreBuildingBonusFlavor'/>"/>
 	<entry name="Eldar/PlasmaGrenade" value="<string name='Weapons/PlasmaGrenade'/>"/>
-	<entry name="Eldar/PlasmaGrenadeDescription" value="Grants Guardians and Autarchs the ability to throw versatile grenades."/>
+	<entry name="Eldar/PlasmaGrenadeDescription" value="Grants Guardians, Autarchs and Swooping Hawks the ability to throw versatile grenades."/>
 	<entry name="Eldar/PlasmaGrenadeFlavor" value="<string name='Weapons/PlasmaGrenadeFlavor'/>"/>
 	<entry name="Eldar/ResearchBuildingBonus" value="<string name='Traits/Eldar/ResearchBuildingBonus'/>"/>
 	<entry name="Eldar/ResearchBuildingBonusDescription" value="Increases the research output of Spirit Ossuaries."/>
@@ -1742,13 +1766,13 @@
 	<entry name="Orks/GrabbinKlawDescription" value="Grants Battlewagons the ability to immobilize enemy ground vehicles."/>
 	<entry name="Orks/GrabbinKlawFlavor" value="<string name='Actions/GrabbinKlawFlavor'/>"/>
 	<entry name="Orks/GrotRiggers" value="Grot Riggers"/>
-	<entry name="Orks/GrotRiggersDescription" value="Grants Warbuggies, Killa Kans, Battlewagons, Deff Dreads, Gorkanauts and Kill Burstas passive hitpoint regeneration."/>
+	<entry name="Orks/GrotRiggersDescription" value="Grants Warbuggies, Killa Kans, Battlewagons, Deff Dreads, Gorkanauts, Kill Burstas and Stompas passive hitpoint regeneration."/>
 	<entry name="Orks/GrotRiggersFlavor" value="<string name='Traits/GrotRiggersFlavor'/>"/>
 	<entry name="Orks/HealingRate" value="Green Flood"/>
 	<entry name="Orks/HealingRateDescription" value="Increases the healing rate of units."/>
 	<entry name="Orks/HealingRateFlavor" value="Through the co-operation of a team of Bad Doks and Runtherdz, your Warlord has prescribed a new, 'more Orky' diet, to make the boyz bigger and stronger, quicker. Whether the cold Oil Squigs for breakfast and Faceeater Squigs for dinner actually has any physical effect is immaterial—the boyz believe it, and that makes it work."/>
 	<entry name="Orks/HammerOfWrath" value="<string name='Actions/HammerOfWrath'/>"/>
-	<entry name="Orks/HammerOfWrathDescription" value="Grants Deff Dreads, Deffkoptas, Gargantuan Squiggoths, Gorkanauts, Killa Kans, Squighog Boyz and Warbikers the ability to perform more devastating attacks."/>
+	<entry name="Orks/HammerOfWrathDescription" value="Grants Deff Dreads, Deffkoptas, Gargantuan Squiggoths, Gorkanauts, Killa Kans, Squighog Boyz, Stompas and Warbikers the ability to perform more devastating attacks."/>
 	<entry name="Orks/HammerOfWrathFlavor" value="<string name='Actions/HammerOfWrathFlavor'/>"/>
 	<entry name="Orks/MeleeDamage" value="<string name='Traits/Orks/MeleeDamage'/>"/>
 	<entry name="Orks/MeleeDamageDescription" value="Increases the armour penetration of melee weapons."/>
