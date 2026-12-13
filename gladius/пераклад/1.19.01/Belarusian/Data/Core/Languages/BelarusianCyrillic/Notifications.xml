@@ -1,18 +1,24 @@
 <?xml version="1.0" encoding="utf-8"?>
 <language>
+	<entry name="CityGrown" value="Горад Вырас"/>
 	<!-- %1% = subject, %2% = object -->
 	<entry name="CityGrownSummary" value="Насельніцтва %1% дасягнула %2%."/>
 	<entry name="FactionDefeated" value="Фракцыя Пераможана"/>
 	<entry name="FactionDiscovered" value="Знойдзена Фракцыя"/>
 	<entry name="FactionDiscoveredSummary" value="%1% знойдзена."/>
+	<entry name="FeatureExplored" value="Мясцовасьць Дасьледаваная"/>
 	<entry name="FeatureExploredSummary" value="%1% забясьпечвае %2%."/>
+	<entry name="FeatureTypeDiscovered" value="Мясцовасьць Адкрытая"/>
 	<entry name="FeatureTypeDiscoveredSummary" value="%1% знойдзена."/>
+	<entry name="LordOfSkullsAppeared" value="Лорд Чарапоў З'явіўся"/>
 	<entry name="LordOfSkullsAppearedSummary" value="%1% з'явіўся."/>
+	<entry name="LordOfSkullsDisappeared" value="Лорд Чарапоў Зьнік"/>
 	<entry name="LordOfSkullsDisappearedSummary" value="%1% зьнік."/>
 	<entry name="PlayerLost" value="Параза!"/>
 	<entry name="PlayerLostSummary" value="%1% · %2% %3% прайгралі!"/>
 	<entry name="PlayerWon" value="Перамога!"/>
 	<entry name="PlayerWonSummary" value="%1% · %2% %3% перамаглі!"/>
+	<entry name="ProductionCompleted" value="Вытворчасьць Скончаная"/>
 	<entry name="PlayerWonElimination" value="<string name='Notifications/PlayerWon'/>"/>
 	<entry name="PlayerWonEliminationSummary" value="<string name='Notifications/PlayerWonSummary'/>"/>
 	<entry name="PlayerWonQuest" value="<string name='Notifications/PlayerWon'/>"/>
@@ -21,16 +27,27 @@
 	<entry name="QuestAdded" value="Квэст Даданы"/>
 	<entry name="QuestCompleted" value="Квэст Завершаны"/>
 	<entry name="QuestUpdated" value="Квэст Абноўлены"/>
+	<entry name="RegionDiscovered" value="Рэгіён Адкрыты"/>
 	<entry name="RegionDiscoveredSummary" value="%1% знойдзены."/>
 	<entry name="ResearchCompleted" value="Дасьледаваньне Завершана"/>
+	<entry name="TileAcquired" value="Плітка Набытая"/>
 	<entry name="TileAcquiredSummary" value="%1% набыта плітка."/>
+	<entry name="TileCaptured" value="Плітка Захопленая"/>
 	<entry name="TileCapturedSummary" value="%1% захоплена %2%."/>
+	<entry name="TileCleared" value="Плітка Ачышчаная"/>
 	<entry name="TileClearedSummary" value="%1% ачышчана %2%."/>
+	<entry name="UnitAttacked" value="Адзінка Атакаваная"/>
 	<entry name="UnitAttackedSummary" value="%1% атакаваў<br/>%2%."/>
+	<entry name="UnitCaptured" value="Адзінка Захопленая"/>
 	<entry name="UnitCapturedSummary" value="%1% атакавала<br/>%2%."/>
+	<entry name="UnitGainedTrait" value="Адзінка Атрымала Асаблівасьць"/>
 	<entry name="UnitKilledSummary" value="%1% захапіла<br/>%2%."/>
+	<entry name="UnitTransformed" value="Адзінка Ператвораная"/>
 	<entry name="UnitGainedTraitSummary" value="%1% атрымала %2%."/>
+	<entry name="UnitKilled" value="Адзінка Забітая"/>
 	<entry name="UnitTransformedSummary" value="%1% ператварылася ў %2%."/>
+	<entry name="UnitTypeDiscovered" value="Адзінка Адкрытая"/>
 	<entry name="UnitTypeDiscoveredSummary" value="%1% знойдзена."/>
+	<entry name="UnitUsedActionOn" value="Выкарыстанае Дзеяньне Адзінкі"/>
 	<entry name="UnitUsedActionOnSummary" value="%1% выкарыстана %2% на %3%."/>
 </language>

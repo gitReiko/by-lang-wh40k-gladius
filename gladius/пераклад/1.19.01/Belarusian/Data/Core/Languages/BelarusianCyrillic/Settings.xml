@@ -15,6 +15,8 @@
 	<entry name="Audio/MasterVolumeHint" value="Рэгулюе агульную гучнасьць."/>
 	<entry name="Audio/MusicVolume" value="Гучнасьць Музыкі"/>
 	<entry name="Audio/MusicVolumeHint" value="Рэгулюе гучнасьць музыкі."/>
+	<entry name="Audio/MuteInBackground" value="Адключаць Гук у Фоне"/>
+	<entry name="Audio/MuteInBackgroundHint" value="Адключаць увесь гук, калі вакно гульні неактыўнае або згорнутае."/>
 	<entry name="Audio/OutputDevice" value="Прылада Вываду"/>
 	<entry name="Audio/OutputDeviceHint" value=""/>
 	<entry name="Audio/VoiceVolume" value="Гучнасьць Голасу"/>
@@ -32,12 +34,19 @@
 	<entry name="Controls/Cargo8" value="Груз 9"/>
 	<entry name="Controls/Cargo9" value="Груз 10"/>
 	<entry name="Controls/Chat" value="Чат"/>
+	<entry name="Controls/DismantleBuilding" value="Разабраць Будынак"/>
 	<entry name="Controls/ForceEndTurn" value="Прымусовае Завяршэньне Кроку"/>
+	<entry name="Controls/LobbyAdvancedParameters" value="Паказаць Пашыраныя Параметры Гульнявога Лобі"/>
+	<entry name="Controls/LobbyBasicParameters" value="Паказаць Асноўныя Параметры Гульнявога Лобі"/>
+	<entry name="Controls/LobbyChat" value="Паказаць Чат Гульнявога Лобі"/>
+	<entry name="Controls/LobbyDensityParameters" value="Паказаць Параметры Шчыльнасьці Гульнявога Лобі"/>
+	<entry name="Controls/LobbyDLC" value="Паказаць DLC Гульнявога Лобі"/>
 	<entry name="Controls/MarkTile" value="Пазначыць Плітку"/>
 	<entry name="Controls/NextMusicTrack" value="Наступны Музычны Трэк"/>
 	<entry name="Controls/NextTask" value="Наступная Задача"/>
 	<entry name="Controls/OK" value="Добра"/>
 	<entry name="Controls/OpenCompendiumScreen" value="Адкрыць Экран Кампендыума"/>
+	<entry name="Controls/OpenNotificationsScreen" value="Адкрыць Экран Апавяшчэньняў"/>
 	<entry name="Controls/OpenQuestsScreen" value="Адкрыць Экран Квэста"/>
 	<entry name="Controls/OpenResearchScreen" value="Адкрыць Экран Дасьледваньняў"/>
 	<entry name="Controls/PlayerAction0" value="Дзеяньне Гульца 1"/>
@@ -63,6 +72,7 @@
 	<entry name="Controls/ScrollUp" value="Пракруціць Уверх"/>
 	<entry name="Controls/SelectNext" value="Наступны Выбар"/>
 	<entry name="Controls/SelectPrevious" value="Папярэдні Выбар"/>
+	<entry name="Controls/ToggleBuilding" value="Уключыць або Адключыць Будынак"/>
 	<entry name="Controls/ToggleDebugPanel" value="Уключыць Панэль Адладкі"/>
 	<entry name="Controls/ToggleDisplayMode" value="Уключыць Рэжым Адлюстраваньня"/>
 	<entry name="Controls/ToggleFPSDisplay" value="Уключыць Адлюстраваньне FPS"/>
@@ -104,6 +114,11 @@
 	<entry name="General/AnimationSpeedHint" value=""/>
 	<entry name="General/AutoCycleUnits" value="Аўтавыбар Адзінак"/>
 	<entry name="General/AutoCycleUnitsHint" value="Аўтаматычны пераход да наступнай адзінкі што чакае загад."/>
+	<entry name="General/AutoSave" value="Аўтазахаваньне"/>
+	<entry name="General/AutoSave0" value="Ніколі"/>
+	<entry name="General/AutoSave1" value="Кожны Крок"/>
+	<entry name="General/AutoSaveHint" value="Вызначае частату аўтаматычнага захаваньня гульні."/>
+	<entry name="General/AutoSaveTurns" value="Кожныя %1% Крокаў"/>
 	<entry name="General/AutoSendReports" value="Адпраўленьне Статыстыкі Выкарыстаньня і Справаздач аб Збоях"/>
 	<entry name="General/AutoSendReportsHint" value="Аўтаматычнае адпраўленьне статыстыкі выкарыстаньня і справаздач аб збоях ў Proxy Studios для паляпшэньня асаблівасьцяў, стабільнасьці і прадукцыйнасьці гульні.<br/><br/><style color='GUI/Yellow'/>Мы паважаем Вашу прыватнасьць. Мы імкнёмся зьбіраць толькі тую інфармацыю, якая патрэбна для паляпшэньня гульні. Сабраныя дадзеныя ўключаюць ананімнае ўзаемадзеяньне з гульнёй (напрыклад, колькасьць спробаў і збояў сеткавага падлучэньня, тыпы запушчаных гульняў, карыстаныя функцыі, націснутыя кнопкі і час  гульні), а таксама ананімную тэхнічную інфармацыю (напрыклад, версію гульні і мову, зьвесткі аб аперацыйнай сістэме і абсталяваньне, а таксама базавую інфармацыю аб збоях і памылках). Гэтыя дадзеныя апрацоўваюцца ў адпаведнасьці з законным інтарэсам для прадастаўленьня якаснага і надзейнага прадукту. Дадзеныя захоўваецца да 1 года і ніколі не перадаюцца трэцім асобам."/>
 	<entry name="General/Language" value="Мова"/>
@@ -136,6 +151,8 @@
 	<entry name="Video" value="Відэа"/>
 	<entry name="Video/AnisotropicFiltering" value="Анізатропная Фільтрацыя"/>
 	<entry name="Video/AnisotropicFilteringHint" value=""/>
+	<entry name="Video/AntiAliasing" value="Згладжваньне"/>
+	<entry name="Video/AntiAliasingHint" value="Згладжвае няроўныя краі з дапамогай FXAA або больш якаснага SMAA. Больш якаснае згладжваньне можа зьнізіць прадукцыйнасьць."/>
 	<entry name="Video/Brightness" value="Яркасьць"/>
 	<entry name="Video/BrightnessHint" value=""/>
 	<entry name="Video/CloudShadows" value="Цені Воблакаў"/>
@@ -150,15 +167,14 @@
 	<entry name="Video/DeviceHint" value=""/>
 	<entry name="Video/DisplayMode" value="Рэжым Адлюстраваньня"/>
 	<entry name="Video/DisplayMode0" value="Поўнаэкранны"/>
-	<entry name="Video/DisplayMode1" value="Аконны"/>
-	<entry name="Video/DisplayMode2" value="Аконны бяз Рамак"/>
+	<entry name="Video/DisplayMode1" value="Поўнаэкранны бяз Рамак"/>
+	<entry name="Video/DisplayMode2" value="Аконны"/>
+	<entry name="Video/DisplayMode3" value="Аконны бяз Рамак"/>
 	<entry name="Video/DisplayModeHint" value="Дазваляе зьмяніць рэжым адлюстраваньня гульні. Аконныя рэжымы могуць выклікаць зьніжэньне прадукцыйнасьці.<br/><br/><style color='GUI/Yellow'/>Аконны рэжым найлепей падыходзіць для запісу ў роднай разрознасьці."/>
 	<entry name="Video/FixedTimeOfDay" value="Фіксаваны Час Сутак"/>
 	<entry name="Video/FixedTimeOfDayHint" value=""/>
 	<entry name="Video/FixedTimeOfDayAt" value="Фіксаваны Час Сутак у"/>
 	<entry name="Video/FixedTimeOfDayAtHint" value=""/>
-	<entry name="Video/FXAA" value="Згладжваньне"/>
-	<entry name="Video/FXAAHint" value="Зьменшвае няроўнасьці шляхам згладжваньня краёў з дапамогай FXAA. Можа панізіць прадукцыйнасьць. Залежыць ад вылічальнай магутнасьці вашай відэакарты."/>
 	<entry name="Video/Gamma" value="Гама"/>
 	<entry name="Video/GammaHint" value=""/>
 	<entry name="Video/GUIScale" value="Маштаб ГКІ"/>

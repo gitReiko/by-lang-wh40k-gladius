@@ -15,6 +15,8 @@
 	<entry name="Audio/MasterVolumeHint" value="Regulates the master volume."/>
 	<entry name="Audio/MusicVolume" value="Music Volume"/>
 	<entry name="Audio/MusicVolumeHint" value="Regulates the volume of music."/>
+	<entry name="Audio/MuteInBackground" value="Mute In Background"/>
+	<entry name="Audio/MuteInBackgroundHint" value="Mute all audio when the game window is unfocused or minimized."/>
 	<entry name="Audio/OutputDevice" value="Output Device"/>
 	<entry name="Audio/OutputDeviceHint" value=""/>
 	<entry name="Audio/VoiceVolume" value="Voice Volume"/>
@@ -32,12 +34,19 @@
 	<entry name="Controls/Cargo8" value="Cargo 9"/>
 	<entry name="Controls/Cargo9" value="Cargo 10"/>
 	<entry name="Controls/Chat" value="Chat"/>
+	<entry name="Controls/DismantleBuilding" value="Dismantle Building"/>
 	<entry name="Controls/ForceEndTurn" value="Force End Turn"/>
+	<entry name="Controls/LobbyAdvancedParameters" value="Show Game Lobby Advanced Parameters"/>
+	<entry name="Controls/LobbyBasicParameters" value="Show Game Lobby Basic Parameters"/>
+	<entry name="Controls/LobbyChat" value="Show Game Lobby Chat"/>
+	<entry name="Controls/LobbyDensityParameters" value="Show Game Lobby Density Parameters"/>
+	<entry name="Controls/LobbyDLC" value="Show Game Lobby DLC"/>
 	<entry name="Controls/MarkTile" value="Mark Tile"/>
 	<entry name="Controls/NextMusicTrack" value="Next Music Track"/>
 	<entry name="Controls/NextTask" value="Next Task"/>
 	<entry name="Controls/OK" value="OK"/>
 	<entry name="Controls/OpenCompendiumScreen" value="Open Compendium Screen"/>
+	<entry name="Controls/OpenNotificationsScreen" value="Open Notifications Screen"/>
 	<entry name="Controls/OpenQuestsScreen" value="Open Quests Screen"/>
 	<entry name="Controls/OpenResearchScreen" value="Open Research Screen"/>
 	<entry name="Controls/PlayerAction0" value="Player Action 1"/>
@@ -63,6 +72,7 @@
 	<entry name="Controls/ScrollUp" value="Scroll Up"/>
 	<entry name="Controls/SelectNext" value="Select Next"/>
 	<entry name="Controls/SelectPrevious" value="Select Previous"/>
+	<entry name="Controls/ToggleBuilding" value="Toggle Building Power"/>
 	<entry name="Controls/ToggleDebugPanel" value="Toggle Debug Panel"/>
 	<entry name="Controls/ToggleDisplayMode" value="Toggle Display Mode"/>
 	<entry name="Controls/ToggleFPSDisplay" value="Toggle FPS Display"/>
@@ -104,6 +114,11 @@
 	<entry name="General/AnimationSpeedHint" value=""/>
 	<entry name="General/AutoCycleUnits" value="Auto-Cycle Units"/>
 	<entry name="General/AutoCycleUnitsHint" value="Automatically cycle to the next idle unit."/>
+	<entry name="General/AutoSave" value="Auto-Save"/>
+	<entry name="General/AutoSave0" value="None"/>
+	<entry name="General/AutoSave1" value="Every Turn"/>
+	<entry name="General/AutoSaveHint" value="Determines how often the game is saved automatically."/>
+	<entry name="General/AutoSaveTurns" value="Every %1% Turns"/>
 	<entry name="General/AutoSendReports" value="Send Usage Statistics and Crash Reports"/>
 	<entry name="General/AutoSendReportsHint" value="Automatically send usage statistics and crash reports to Proxy Studios to help improve the game's features, stability and performance.<br/><br/><style color='GUI/Yellow'/>Privacy is important to us. We strive to collect only what we need to improve the game for everyone. The data collected includes anonymized interactions with the game (such as the number of multiplayer connection attempts and failures, types of games started, features used, buttons clicked, and playtime) as well as anonymized technical information (such as game version and language, operating system and hardware configuration, and basic information about crashes and errors). This data is processed in accordance with the legitimate interest of providing a high-quality, reliable product; it is stored for up to 1 year and never shared with any third-parties."/>
 	<entry name="General/Language" value="Language"/>
@@ -136,6 +151,8 @@
 	<entry name="Video" value="Video"/>
 	<entry name="Video/AnisotropicFiltering" value="Anisotropic Filtering"/>
 	<entry name="Video/AnisotropicFilteringHint" value=""/>
+	<entry name="Video/AntiAliasing" value="Anti-Aliasing"/>
+	<entry name="Video/AntiAliasingHint" value="Reduces jagged edges using FXAA or higher-quality SMAA. Higher-quality anti-aliasing may reduce performance."/>
 	<entry name="Video/Brightness" value="Brightness"/>
 	<entry name="Video/BrightnessHint" value=""/>
 	<entry name="Video/CloudShadows" value="Cloud Shadows"/>
@@ -150,15 +167,14 @@
 	<entry name="Video/DeviceHint" value=""/>
 	<entry name="Video/DisplayMode" value="Display Mode"/>
 	<entry name="Video/DisplayMode0" value="Fullscreen"/>
-	<entry name="Video/DisplayMode1" value="Windowed"/>
-	<entry name="Video/DisplayMode2" value="Windowed Undecorated"/>
+	<entry name="Video/DisplayMode1" value="Fullscreen Borderless"/>
+	<entry name="Video/DisplayMode2" value="Windowed"/>
+	<entry name="Video/DisplayMode3" value="Windowed Undecorated"/>
 	<entry name="Video/DisplayModeHint" value="Allows you to change the game's display mode. Windowed modes may cause a drop in performance.<br/><br/><style color='GUI/Yellow'/>Windowed mode may work best for recording in the native resolution."/>
 	<entry name="Video/FixedTimeOfDay" value="Fixed Time of Day"/>
 	<entry name="Video/FixedTimeOfDayHint" value=""/>
 	<entry name="Video/FixedTimeOfDayAt" value="Fixed Time of Day at"/>
 	<entry name="Video/FixedTimeOfDayAtHint" value=""/>
-	<entry name="Video/FXAA" value="Anti-Aliasing"/>
-	<entry name="Video/FXAAHint" value="Reduces aliasing by smoothing edges with FXAA, but may reduce performance. Relies on your graphics card's computing power."/>
 	<entry name="Video/Gamma" value="Gamma"/>
 	<entry name="Video/GammaHint" value=""/>
 	<entry name="Video/GUIScale" value="GUI Scale"/>

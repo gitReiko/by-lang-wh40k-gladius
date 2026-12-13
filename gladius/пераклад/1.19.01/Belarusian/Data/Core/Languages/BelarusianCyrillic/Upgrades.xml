@@ -282,6 +282,9 @@
 	<entry name="AdeptusMechanicus/KnightCrusader" value="<string name='Units/AdeptusMechanicus/KnightCrusader'/>"/>
 	<entry name="AdeptusMechanicus/KnightCrusaderDescription" value="<string name='Units/AdeptusMechanicus/KnightCrusaderDescription'/>"/>
 	<entry name="AdeptusMechanicus/KnightCrusaderFlavor" value="<string name='Units/AdeptusMechanicus/KnightCrusaderFlavor'/>"/>
+	<entry name="AdeptusMechanicus/KnightDestrier" value="<string name='Units/AdeptusMechanicus/KnightDestrier'/>"/>
+	<entry name="AdeptusMechanicus/KnightDestrierDescription" value="<string name='Units/AdeptusMechanicus/KnightDestrierDescription'/>"/>
+	<entry name="AdeptusMechanicus/KnightDestrierFlavor" value="<string name='Units/AdeptusMechanicus/KnightDestrierFlavor'/>"/>
 	<entry name="AdeptusMechanicus/OnagerDunecrawler" value="<string name='Units/AdeptusMechanicus/OnagerDunecrawler'/>"/>
 	<entry name="AdeptusMechanicus/OnagerDunecrawlerDescription" value="<string name='Units/AdeptusMechanicus/OnagerDunecrawlerDescription'/>"/>
 	<entry name="AdeptusMechanicus/OnagerDunecrawlerFlavor" value="<string name='Units/AdeptusMechanicus/OnagerDunecrawlerFlavor'/>"/>
@@ -378,6 +381,9 @@
 	<entry name="AstraMilitarum/TechpriestEnginseer" value="<string name='Units/AstraMilitarum/TechpriestEnginseer'/>"/>
 	<entry name="AstraMilitarum/TechpriestEnginseerDescription" value="<string name='Units/AstraMilitarum/TechpriestEnginseerDescription'/>"/>
 	<entry name="AstraMilitarum/TechpriestEnginseerFlavor" value="<string name='Units/AstraMilitarum/TechpriestEnginseerFlavor'/>"/>
+	<entry name="AstraMilitarum/TempestusAquilon" value="<string name='Units/AstraMilitarum/TempestusAquilon'/>"/>
+	<entry name="AstraMilitarum/TempestusAquilonDescription" value="<string name='Units/AstraMilitarum/TempestusAquilonDescription'/>"/>
+	<entry name="AstraMilitarum/TempestusAquilonFlavor" value="<string name='Units/AstraMilitarum/TempestusAquilonFlavor'/>"/>
 	<entry name="AstraMilitarum/TempestusScion" value="<string name='Units/AstraMilitarum/TempestusScion'/>"/>
 	<entry name="AstraMilitarum/TempestusScionDescription" value="<string name='Units/AstraMilitarum/TempestusScionDescription'/>"/>
 	<entry name="AstraMilitarum/TempestusScionFlavor" value="<string name='Units/AstraMilitarum/TempestusScionFlavor'/>"/>
@@ -390,6 +396,9 @@
 	<entry name="AstraMilitarum/WyrdvanePsyker" value="<string name='Units/AstraMilitarum/WyrdvanePsyker'/>"/>
 	<entry name="AstraMilitarum/WyrdvanePsykerDescription" value="<string name='Units/AstraMilitarum/WyrdvanePsykerDescription'/>"/>
 	<entry name="AstraMilitarum/WyrdvanePsykerFlavor" value="<string name='Units/AstraMilitarum/WyrdvanePsykerFlavor'/>"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker" value="<string name='Units/ChaosSpaceMarines/ChaosBiker'/>"/>
+	<entry name="ChaosSpaceMarines/ChaosBikerDescription" value="<string name='Units/ChaosSpaceMarines/ChaosBikerDescription'/>"/>
+	<entry name="ChaosSpaceMarines/ChaosBikerFlavor" value="<string name='Units/ChaosSpaceMarines/ChaosBikerFlavor'/>"/>
 	<entry name="ChaosSpaceMarines/ChaosLandRaider" value="<string name='Units/ChaosSpaceMarines/ChaosLandRaider'/>"/>
 	<entry name="ChaosSpaceMarines/ChaosLandRaiderDescription" value="<string name='Units/ChaosSpaceMarines/ChaosLandRaiderDescription'/>"/>
 	<entry name="ChaosSpaceMarines/ChaosLandRaiderFlavor" value="<string name='Units/ChaosSpaceMarines/ChaosLandRaiderFlavor'/>"/>
@@ -534,6 +543,9 @@
 	<entry name="Eldar/Spiritseer" value="<string name='Units/Eldar/Spiritseer'/>"/>
 	<entry name="Eldar/SpiritseerDescription" value="<string name='Units/Eldar/SpiritseerDescription'/>"/>
 	<entry name="Eldar/SpiritseerFlavor" value="<string name='Units/Eldar/SpiritseerFlavor'/>"/>
+	<entry name="Eldar/SwoopingHawk" value="<string name='Units/Eldar/SwoopingHawk'/>"/>
+	<entry name="Eldar/SwoopingHawkDescription" value="<string name='Units/Eldar/SwoopingHawkDescription'/>"/>
+	<entry name="Eldar/SwoopingHawkFlavor" value="<string name='Units/Eldar/SwoopingHawkFlavor'/>"/>
 	<entry name="Eldar/VaulsWrathSupportBattery" value="<string name='Units/Eldar/VaulsWrathSupportBattery'/>"/>
 	<entry name="Eldar/VaulsWrathSupportBatteryDescription" value="<string name='Units/Eldar/VaulsWrathSupportBatteryDescription'/>"/>
 	<entry name="Eldar/VaulsWrathSupportBatteryFlavor" value="<string name='Units/Eldar/VaulsWrathSupportBatteryFlavor'/>"/>
@@ -615,6 +627,9 @@
 	<entry name="Necrons/Obelisk" value="<string name='Units/Necrons/Obelisk'/>"/>
 	<entry name="Necrons/ObeliskDescription" value="<string name='Units/Necrons/ObeliskDescription'/>"/>
 	<entry name="Necrons/ObeliskFlavor" value="<string name='Units/Necrons/ObeliskFlavor'/>"/>
+	<entry name="Necrons/OphydianDestroyer" value="<string name='Units/Necrons/OphydianDestroyer'/>"/>
+	<entry name="Necrons/OphydianDestroyerDescription" value="<string name='Units/Necrons/OphydianDestroyerDescription'/>"/>
+	<entry name="Necrons/OphydianDestroyerFlavor" value="<string name='Units/Necrons/OphydianDestroyerFlavor'/>"/>
 	<entry name="Necrons/SeraptekHeavyConstruct" value="<string name='Units/Necrons/SeraptekHeavyConstruct'/>"/>
 	<entry name="Necrons/SeraptekHeavyConstructDescription" value="<string name='Units/Necrons/SeraptekHeavyConstructDescription'/>"/>
 	<entry name="Necrons/SeraptekHeavyConstructFlavor" value="<string name='Units/Necrons/SeraptekHeavyConstructFlavor'/>"/>
@@ -690,6 +705,9 @@
 	<entry name="Orks/SquighogBoy" value="<string name='Units/Orks/SquighogBoy'/>"/>
 	<entry name="Orks/SquighogBoyDescription" value="<string name='Units/Orks/SquighogBoyDescription'/>"/>
 	<entry name="Orks/SquighogBoyFlavor" value="<string name='Units/Orks/SquighogBoyFlavor'/>"/>
+	<entry name="Orks/Stompa" value="<string name='Units/Orks/Stompa'/>"/>
+	<entry name="Orks/StompaDescription" value="<string name='Units/Orks/StompaDescription'/>"/>
+	<entry name="Orks/StompaFlavor" value="<string name='Units/Orks/StompaFlavor'/>"/>
 	<entry name="Orks/Tankbusta" value="<string name='Units/Orks/Tankbusta'/>"/>
 	<entry name="Orks/TankbustaDescription" value="<string name='Units/Orks/TankbustaDescription'/>"/>
 	<entry name="Orks/TankbustaFlavor" value="<string name='Units/Orks/TankbustaFlavor'/>"/>
@@ -726,6 +744,9 @@
 	<entry name="SistersOfBattle/CerastusKnightLancer" value="<string name='Units/SistersOfBattle/CerastusKnightLancer'/>"/>
 	<entry name="SistersOfBattle/CerastusKnightLancerDescription" value="<string name='Units/SistersOfBattle/CerastusKnightLancerDescription'/>"/>
 	<entry name="SistersOfBattle/CerastusKnightLancerFlavor" value="<string name='Units/SistersOfBattle/CerastusKnightLancerFlavor'/>"/>
+	<entry name="SistersOfBattle/DeathCultAssassin" value="<string name='Units/SistersOfBattle/DeathCultAssassin'/>"/>
+	<entry name="SistersOfBattle/DeathCultAssassinDescription" value="<string name='Units/SistersOfBattle/DeathCultAssassinDescription'/>"/>
+	<entry name="SistersOfBattle/DeathCultAssassinFlavor" value="<string name='Units/SistersOfBattle/DeathCultAssassinFlavor'/>"/>
 	<entry name="SistersOfBattle/Dialogus" value="<string name='Units/SistersOfBattle/Dialogus'/>"/>
 	<entry name="SistersOfBattle/DialogusDescription" value="<string name='Units/SistersOfBattle/DialogusDescription'/>"/>
 	<entry name="SistersOfBattle/DialogusFlavor" value="<string name='Units/SistersOfBattle/DialogusFlavor'/>"/>
@@ -963,6 +984,9 @@
 	<entry name="Tyranids/Maleceptor" value="<string name='Units/Tyranids/Maleceptor'/>"/>
 	<entry name="Tyranids/MaleceptorDescription" value="<string name='Units/Tyranids/MaleceptorDescription'/>"/>
 	<entry name="Tyranids/MaleceptorFlavor" value="<string name='Units/Tyranids/MaleceptorFlavor'/>"/>
+	<entry name="Tyranids/Neurolictor" value="<string name='Units/Tyranids/Neurolictor'/>"/>
+	<entry name="Tyranids/NeurolictorDescription" value="<string name='Units/Tyranids/NeurolictorDescription'/>"/>
+	<entry name="Tyranids/NeurolictorFlavor" value="<string name='Units/Tyranids/NeurolictorFlavor'/>"/>
 	<entry name="Tyranids/NornEmissary" value="<string name='Units/Tyranids/NornEmissary'/>"/>
 	<entry name="Tyranids/NornEmissaryDescription" value="<string name='Units/Tyranids/NornEmissaryDescription'/>"/>
 	<entry name="Tyranids/NornEmissaryFlavor" value="<string name='Units/Tyranids/NornEmissaryFlavor'/>"/>
@@ -1047,7 +1071,7 @@
 	<entry name="AdeptusMechanicus/FidorumVossPrimeDescription" value="Павялічвае вытворчасьць уплыву будынка за кожны будынак на суседняй плітцы."/>
 	<entry name="AdeptusMechanicus/FidorumVossPrimeFlavor" value="<string name='Traits/AdeptusMechanicus/FidorumVossPrimeFlavor'/>"/>
 	<entry name="AdeptusMechanicus/HammerOfWrath" value="<string name='Actions/HammerOfWrath'/>"/>
-	<entry name="AdeptusMechanicus/HammerOfWrathDescription" value="Дае Армігерам Хэльверынам, Жалезным Крокаходам · Балістарыус, Сідонскім Драгунам, Фульгурытавым Электражрацам, Анаграм · Дзюнавы Паўзун, Стэрылізатарам-Птэраксіям і Рыцарам · Крыжак здольнасьць выконваць больш разбуральныя атакі."/>
+	<entry name="AdeptusMechanicus/HammerOfWrathDescription" value="Дае Армігерам Хэльверынам, Жалезным Крокаходам · Балістарыус, Сідонскім Драгунам, Фульгурытавым Электражрацам, Анаграм · Дзюнавы Паўзун, Стэрылізатарам-Птэраксіям, Рыцарам · Крыжак і Рыцарам · Дэстрыер здольнасьць выконваць больш разбуральныя атакі."/>
 	<entry name="AdeptusMechanicus/HammerOfWrathFlavor" value="<string name='Actions/HammerOfWrathFlavor'/>"/>
 	<entry name="AdeptusMechanicus/HeavyWeaponBonus" value="<string name='Traits/AdeptusMechanicus/HeavyWeaponBonus'/>"/>
 	<entry name="AdeptusMechanicus/HeavyWeaponBonusDescription" value="Павялічвае бронепрабівальнасьць цяжкай зброі."/>
@@ -1099,7 +1123,7 @@
 	<entry name="AdeptusMechanicus/TerranGeneralismFlavor" value="<string name='Traits/AdeptusMechanicus/TerranGeneralismFlavor'/>"/>
 	<entry name="AdeptusMechanicus/ThermoExchangeEfficiency" value="Эфектыўнасьць Тэрмапамену"/>
 	<entry name="AdeptusMechanicus/ThermoExchangeEfficiencyDescription" value="Павялічвае бонус прыбытку павышэньня магутнасьці."/>
-	<entry name="AdeptusMechanicus/ThermoExchangeEfficiencyFlavor" value="Як ні парадаксальна, памяншэньне падачы ў цеплаабменьнік і прапусканьне плязмы праз другі камплект цеплавых муфтаў і кандэнсатараў дазваляе падоўжыць ягоны час працы звыш намінальных паказьнікаў — ці прынамсі скараціць людзкія страты і патрэбу ў рамонце."/>
+	<entry name="AdeptusMechanicus/ThermoExchangeEfficiencyFlavor" value="Як ні парадаксальна, памяншэньне падачы ў цеплаабменьнік і прапусканьне плазмы праз другі камплект цеплавых муфтаў і кандэнсатараў дазваляе падоўжыць ягоны час працы звыш намінальных паказьнікаў — ці прынамсі скараціць людзкія страты і патрэбу ў рамонце."/>
 	<entry name="AdeptusMechanicus/TriplexNecessity" value="<string name='Traits/AdeptusMechanicus/TriplexNecessity'/>"/>
 	<entry name="AdeptusMechanicus/TriplexNecessityDescription" value="Павялічвае вытворчасьць руды будынка за кожны будынак на суседняй плітцы."/>
 	<entry name="AdeptusMechanicus/TriplexNecessityFlavor" value="<string name='Traits/AdeptusMechanicus/TriplexNecessityFlavor'/>"/>
@@ -1152,10 +1176,10 @@
 	<entry name="AstraMilitarum/ExtraVehicleArmourDescription" value="Павялічвае браню машынаў."/>
 	<entry name="AstraMilitarum/ExtraVehicleArmourFlavor" value="Мацаваньне дадатковых бранявых плітаў на танкі для тэхнажрацоў можа быць вяршыняй ерасі, але для жаўнераў Астра Мілітарум гэта норма. Абляцыйная абшыўка ці адмысловая браня для абароны ад пэўнай зброі — зусім ня дзіва."/>
 	<entry name="AstraMilitarum/FragGrenade" value="<string name='Weapons/FragGrenade'/>"/>
-	<entry name="AstraMilitarum/FragGrenadeDescription" value="Дае Атыланскім Мужным Наезьнікам, Быкрынам, Палявой Артылерыйнай Батарэі, Гвардзейцам, Цяжкаўзброенаму Разьліку, Лорду-Камісару, Прымарыс-Псайкеру, Тэхнажрэцам-Машынабачцам і Нашчадкам Тэмпестус здольнасьць кідаць супрацьпяхотныя гранаты."/>
+	<entry name="AstraMilitarum/FragGrenadeDescription" value="Дае Атыланскім Мужным Наезьнікам, Быкрынам, Палявой Артылерыйнай Батарэі, Гвардзейцам, Цяжкаўзброенаму Разьліку, Лорду-Камісару, Прымарыс-Псайкеру, Тэхнажрэцам-Машынабачцам, Тэмпестус Аквілонам і Нашчадкам Тэмпестус здольнасьць кідаць супрацьпяхотныя гранаты."/>
 	<entry name="AstraMilitarum/FragGrenadeFlavor" value="<string name='Weapons/FragGrenadeFlavor'/>"/>
 	<entry name="AstraMilitarum/HammerOfWrath" value="<string name='Actions/HammerOfWrath'/>"/>
-	<entry name="AstraMilitarum/HammerOfWrathDescription" value="Дае Выведным Стражам, Браняваным Стражам, Атыланскім Мужным Наезьнікам і Быкрынам здольнасьць зьдзяйсьняць больш разбуральныя атакі."/>
+	<entry name="AstraMilitarum/HammerOfWrathDescription" value="Дае Выведным Стражам, Браняваным Стражам, Атыланскім Мужным Наезьнікам, Быкрынам і Тэмпестус Аквілонам здольнасьць зьдзяйсьняць больш разбуральныя атакі."/>
 	<entry name="AstraMilitarum/HammerOfWrathFlavor" value="<string name='Actions/HammerOfWrathFlavor'/>"/>
 	<entry name="AstraMilitarum/HunterKillerMissile" value="<string name='Weapons/HunterKillerMissile'/>"/>
 	<entry name="AstraMilitarum/HunterKillerMissileDescription" value="Дае наземным машынам здольнасьць страляць ракетамі Паляўнічы-Забойца."/>
@@ -1167,13 +1191,13 @@
 	<entry name="AstraMilitarum/ImperialStrongpointDescription" value="Дае Тэхнажрэцам-Машынабачцам здольнасьць будаваць фартыфікацыі зь цяжкімі болтарамі."/>
 	<entry name="AstraMilitarum/ImperialStrongpointFlavor" value="<string name='Units/AstraMilitarum/ImperialStrongpointFlavor'/>"/>
 	<entry name="AstraMilitarum/KrakGrenade" value="<string name='Weapons/KrakGrenade'/>"/>
-	<entry name="AstraMilitarum/KrakGrenadeDescription" value="Дае Палявой Артылерыйнай Батарэі, Гвардзейцам, Цяжкаўзброенаму Разьліку, Лорду-Камісару, Тэхнажрэцам-Машынабачцам, Нашчадкам Тэмпестус здольнасьць кідаць супрацьтанкавыя гранаты."/>
+	<entry name="AstraMilitarum/KrakGrenadeDescription" value="Дае Палявой Артылерыйнай Батарэі, Гвардзейцам, Цяжкаўзброенаму Разьліку, Лорду-Камісару, Тэхнажрэцам-Машынабачцам, Тэмпестус Аквілонам і Нашчадкам Тэмпестус здольнасьць кідаць супрацьтанкавыя гранаты."/>
 	<entry name="AstraMilitarum/KrakGrenadeFlavor" value="<string name='Weapons/KrakGrenadeFlavor'/>"/>
 	<entry name="AstraMilitarum/LasDamage" value="<string name='Traits/AstraMilitarum/LasDamage'/>"/>
 	<entry name="AstraMilitarum/LasDamageDescription" value="Павялічвае бронепрабівальнасьць лазернай зброі."/>
 	<entry name="AstraMilitarum/LasDamageFlavor" value="<string name='Traits/AstraMilitarum/LasDamageFlavor'/>"/>
 	<entry name="AstraMilitarum/MediPack" value="<string name='Actions/MediPack'/>"/>
-	<entry name="AstraMilitarum/MediPackDescription" value="Дае Гвардзейцам ды Нашчадкам Тэмпестус здольнасьць лячыць сябе падчас бою."/>
+	<entry name="AstraMilitarum/MediPackDescription" value="Дае Гвардзейцам, Тэмпестус Аквілонам і Нашчадкам Тэмпестус здольнасьць лячыць сябе падчас бою."/>
 	<entry name="AstraMilitarum/MediPackFlavor" value="<string name='Actions/MediPackFlavor'/>"/>
 	<entry name="AstraMilitarum/Misfortune" value="<string name='Actions/Misfortune'/>"/>
 	<entry name="AstraMilitarum/MisfortuneDescription" value="Дае Вурдванскім Псайкерам здольнасьць праклінаць варожыя адзінкі, яны пачынаюць атрымліваць болей шкоды."/>
@@ -1197,7 +1221,7 @@
 	<entry name="AstraMilitarum/VoidShieldGeneratorDescription" value="Дае Тэхнажрэцам-Машынабачцам здольнасьць будаваць Генератары Шчытоў, якія зьніжаюць шкоду ад далёкіх атак адзінкам у радыусе дзеяньня."/>
 	<entry name="AstraMilitarum/VoidShieldGeneratorFlavor" value="<string name='Units/AstraMilitarum/VoidShieldGeneratorFlavor'/>"/>
 	<entry name="AstraMilitarum/VoxCaster" value="<string name='Traits/VoxCaster'/>"/>
-	<entry name="AstraMilitarum/VoxCasterDescription" value="Зьніжае страты маралі Гвардзейцаў і Нашчадкаў Тэмпестус."/>
+	<entry name="AstraMilitarum/VoxCasterDescription" value="Зьніжае страты маралі Гвардзейцаў, Тэмпестус Аквілонаў і Нашчадкаў Тэмпестус."/>
 	<entry name="AstraMilitarum/VoxCasterFlavor" value="<string name='Traits/VoxCasterFlavor'/>"/>
 	<entry name="ChaosSpaceMarines/ArcaneOcculum" value="<string name='Traits/ChaosSpaceMarines/ArcaneOcculum'/>"/>
 	<entry name="ChaosSpaceMarines/ArcaneOcculumDescription" value="Дае Чэмпіёнам Хаосу шанец на сталае павышэньне трапнасьці пасьля забойства ворага (Дарунак Хаосу)."/>
@@ -1233,13 +1257,13 @@
 	<entry name="ChaosSpaceMarines/ExtraVehicleArmourDescription" value="Павялічвае браню машынам."/>
 	<entry name="ChaosSpaceMarines/ExtraVehicleArmourFlavor" value="Мацаваньне дадатковых бранявых плітаў на танкі для тэхнажрацоў можа быць вяршыняй ерасі, але для жаўнераў Астра Мілітарум гэта норма. Абляцыйная абшыўка ці адмысловая браня для абароны ад пэўнай зброі — зусім ня дзіва."/>
 	<entry name="ChaosSpaceMarines/FragGrenade" value="<string name='Weapons/FragGrenade'/>"/>
-	<entry name="ChaosSpaceMarines/FragGrenadeDescription" value="Дае Лордам Хаосу, Касьмічным Марынам Хаосу, Апустэчвальнікам, Берсеркам Кхорна, Шумавым Марынам, Майстарам Апантанасьці ды Кавалям Варпу здольнасьць кідаць супрацьпяхотныя гранаты."/>
+	<entry name="ChaosSpaceMarines/FragGrenadeDescription" value="Дае Матацыклістам Хаосу, Лордам Хаосу, Касьмічным Марынам Хаосу, Апустэчвальнікам, Берсеркам Кхорна, Шумавым Марынам, Майстарам Апантанасьці ды Кавалям Варпу здольнасьць кідаць супрацьпяхотныя гранаты."/>
 	<entry name="ChaosSpaceMarines/FragGrenadeFlavor" value="<string name='Weapons/FragGrenadeFlavor'/>"/>
 	<entry name="ChaosSpaceMarines/GiftOfMutation" value="<string name='Traits/ChaosSpaceMarines/GiftOfMutation'/>"/>
-	<entry name="ChaosSpaceMarines/GiftOfMutationDescription" value="Дае Лордам Хаосу, Касьмічным Марынам Хаосу, Тэрмінатарам Хаосу, Апустэчвальнікам, Берсеркам Кхорна, Майстрам Апантанасьці, Шумавым Марынам, Чумным Марынам, Рубрыкавым Марынам, Кіпцюрам Варпу і Кавалям Варпу адзін выпадковы адблакаваны Дарунак Хаосу."/>
+	<entry name="ChaosSpaceMarines/GiftOfMutationDescription" value="Дае Матацыклістам Хаосу, Лордам Хаосу, Касьмічным Марынам Хаосу, Тэрмінатарам Хаосу, Апустэчвальнікам, Берсеркам Кхорна, Майстрам Апантанасьці, Шумавым Марынам, Чумным Марынам, Рубрыкавым Марынам, Кіпцюрам Варпу і Кавалям Варпу адзін выпадковы адблакаваны Дарунак Хаосу."/>
 	<entry name="ChaosSpaceMarines/GiftOfMutationFlavor" value="<string name='Traits/ChaosSpaceMarines/GiftOfMutationFlavor'/>"/>
 	<entry name="ChaosSpaceMarines/HammerOfWrath" value="<string name='Actions/HammerOfWrath'/>"/>
-	<entry name="ChaosSpaceMarines/HammerOfWrathDescription" value="Дае Дэманічным Прынцам, Апаганьнікам, Дэманам Кузьні, Вялікім Латуневым Скарпіёнам, Хэльбрутам, Дэманічным Катам, Атрутным Паўзунам і Кіпцюрам Варпу здольнасьць выконваць больш разбуральныя атакі."/>
+	<entry name="ChaosSpaceMarines/HammerOfWrathDescription" value="Дае Матацыклістам Хаосу, Дэманічным Прынцам, Апаганьнікам, Дэманам Кузьні, Вялікім Латуневым Скарпіёнам, Хэльбрутам, Дэманічным Катам, Атрутным Паўзунам і Кіпцюрам Варпу здольнасьць выконваць больш разбуральныя атакі."/>
 	<entry name="ChaosSpaceMarines/HammerOfWrathFlavor" value="<string name='Actions/HammerOfWrathFlavor'/>"/>
 	<entry name="ChaosSpaceMarines/HavocLauncher" value="<string name='Weapons/HavocLauncher'/>"/>
 	<entry name="ChaosSpaceMarines/HavocLauncherDescription" value="Дае Насарогам Хаосу і Зямным Рэйдарам Хаосу выбуховую зброю сярэдняй далёкасьці."/>
@@ -1260,7 +1284,7 @@
 	<entry name="ChaosSpaceMarines/IconOfWrathDescription" value="<string name='Actions/ChaosSpaceMarines/IconOfWrathDescription'/>"/>
 	<entry name="ChaosSpaceMarines/IconOfWrathFlavor" value="<string name='Actions/ChaosSpaceMarines/IconOfWrathFlavor'/>"/>
 	<entry name="ChaosSpaceMarines/KrakGrenade" value="<string name='Weapons/KrakGrenade'/>"/>
-	<entry name="ChaosSpaceMarines/KrakGrenadeDescription" value="Дае Лордам Хаосу, Касьмічным Марынам Хаосу, Апустэчвальнікам, Берсеркам Кхорна, Шумавым Марынам, Майстарам Апантанасьці, Чумным Марынам і Кавалям Варпу здольнасьць кідаць супрацьбранявыя гранаты."/>
+	<entry name="ChaosSpaceMarines/KrakGrenadeDescription" value="Дае Матацыклістам Хаосу, Лордам Хаосу, Касьмічным Марынам Хаосу, Апустэчвальнікам, Берсеркам Кхорна, Шумавым Марынам, Майстарам Апантанасьці, Чумным Марынам і Кавалям Варпу здольнасьць кідаць супрацьбранявыя гранаты."/>
 	<entry name="ChaosSpaceMarines/KrakGrenadeFlavor" value="<string name='Weapons/KrakGrenadeFlavor'/>"/>
 	<entry name="ChaosSpaceMarines/LasDamage" value="<string name='Traits/ChaosSpaceMarines/LasDamage'/>"/>
 	<entry name="ChaosSpaceMarines/LasDamageDescription" value="Павялічвае бронепрабівальнасьць лазернай і плазмавай зброі."/>
@@ -1284,7 +1308,7 @@
 	<entry name="ChaosSpaceMarines/MeleeDamageDescription" value="Павялічвае бронепрабівальнасьць зброі блізкага бою."/>
 	<entry name="ChaosSpaceMarines/MeleeDamageFlavor" value="<string name='Traits/ChaosSpaceMarines/MeleeDamageFlavor'/>"/>
 	<entry name="ChaosSpaceMarines/MeltaBomb" value="<string name='Weapons/MeltaBomb'/>"/>
-	<entry name="ChaosSpaceMarines/MeltaBombDescription" value="Дае Лордам Хаосу, Касьмічным Марынам Хаосу, Апустэчвальнікам, Берсеркам Кхорна, Чумным Марынам і Рубрыкавым Марынам здольнасьць ужываць мельтабомбу, якая вельмі эфектыўная супраць цяжкіх машынаў і фартыфікацыяў."/>
+	<entry name="ChaosSpaceMarines/MeltaBombDescription" value="Дае Матацыклістам Хаосу, Лордам Хаосу, Касьмічным Марынам Хаосу, Апустэчвальнікам, Берсеркам Кхорна, Шумавым Марынам, Чумным Марынам і Рубрыкавым Марынам здольнасьць ужываць мельтабомбу, якая вельмі эфектыўная супраць цяжкіх машынаў і фартыфікацыяў."/>
 	<entry name="ChaosSpaceMarines/MeltaBombFlavor" value="<string name='Weapons/MeltaBombFlavor'/>"/>
 	<entry name="ChaosSpaceMarines/OurLivesForTheGods" value="Нашыя Жыцьці дзеля Багоў"/>
 	<entry name="ChaosSpaceMarines/OurLivesForTheGodsDescription" value="Павялічвае хуткасьць узросту горада пасьля Ахвяраваньня Культыстаў."/>
@@ -1483,7 +1507,7 @@
 	<entry name="Eldar/GhostwalkMatrixDescription" value="Дазваляе Агнявым Прызмам, Шэршням, Гадзюкам, Хвалевым Зьмеям і Баявым Крокаходам праходзіць праз сховішчы."/>
 	<entry name="Eldar/GhostwalkMatrixFlavor" value="Матрыца прывіднага шляху выкарыстоўвае веды і мудрасьць, захаваныя ў камені душы, каб весьці машыну яе шляхам."/>
 	<entry name="Eldar/HammerOfWrath" value="<string name='Actions/HammerOfWrath'/>"/>
-	<entry name="Eldar/HammerOfWrathDescription" value="Дае Зіхатлівым Дзідам, Вяшчунам Нябесным Бягунам, Аватарам Кхайна, Баявыям Крокаходам, Прывідным Лордам і Прывідным Рыцарам магчымасьць зьдзяйсьняць больш разбуральныя атакі."/>
+	<entry name="Eldar/HammerOfWrathDescription" value="Дае Аўтархам, Зіхатлівым Дзідам, Пікіроўным Ястрабам, Вяшчунам Нябесным Бягунам, Аватарам Кхайна, Баявым Крокаходам, Прывідным Лордам і Прывідным Рыцарам магчымасьць зьдзяйсьняць больш разбуральныя атакі."/>
 	<entry name="Eldar/HammerOfWrathFlavor" value="<string name='Actions/HammerOfWrathFlavor'/>"/>
 	<entry name="Eldar/HeavyWeaponBonus" value="<string name='Traits/Eldar/HeavyWeaponBonus'/>"/>
 	<entry name="Eldar/HeavyWeaponBonusDescription" value="Павялічвае бронепрабівальнасьць цяжкай зброі."/>
@@ -1507,14 +1531,14 @@
 	<entry name="Eldar/OreBuildingBonusDescription" value="Павялічвае здабычу руды ў Альтмарлах Ваула."/>
 	<entry name="Eldar/OreBuildingBonusFlavor" value="<string name='Traits/Eldar/OreBuildingBonusFlavor'/>"/>
 	<entry name="Eldar/PlasmaGrenade" value="<string name='Weapons/PlasmaGrenade'/>"/>
-	<entry name="Eldar/PlasmaGrenadeDescription" value="Дае Вартавым і Аўтархам здольнасьць кідаць універсальныя гранаты."/>
+	<entry name="Eldar/PlasmaGrenadeDescription" value="Дае Вартавым, Аўтархам і Пікіроўным Ястрабам здольнасьць кідаць універсальныя гранаты."/>
 	<entry name="Eldar/PlasmaGrenadeFlavor" value="<string name='Weapons/PlasmaGrenadeFlavor'/>"/>
 	<entry name="Eldar/ResearchBuildingBonus" value="<string name='Traits/Eldar/ResearchBuildingBonus'/>"/>
 	<entry name="Eldar/ResearchBuildingBonusDescription" value="Павялічвае эфектыўнасьць дасьледаваньня ў Склепах Душ."/>
 	<entry name="Eldar/ResearchBuildingBonusFlavor" value="<string name='Traits/Eldar/ResearchBuildingBonusFlavor'/>"/>
 	<entry name="Eldar/SpiritPreservationBonus" value="Мантаж Гербавых Шчытоў"/>
 	<entry name="Eldar/SpiritPreservationBonusDescription" value="Павялічвае энергію атрыманую ад сьмерці адзінак Аэльдары."/>
-	<entry name="Eldar/SpiritPreservationBonusFlavor" value="Зь незапамятных часоў мы ўсталёўвалі камяні душаў у простыя аправы, спадзеючыся, што майстэрства ўладальнікаў дазволіць іх зьберагчы. Але старажытныя збудаваньні Шляху Павуціньня, якія мы знайшлі на Гладыусе Прайм, паказваюць, што ў любую аправу з прывіднай косткі можна ўбудаваць складаную сыстэму шчытоў. Гэта дазволіць нам вырываць больш душаў загінулых ваяроў з пашчы Той, Што Чакае."/>
+	<entry name="Eldar/SpiritPreservationBonusFlavor" value="Зь незапамятных часоў мы ўсталёўвалі камяні душаў у простыя аправы, спадзеючыся, што майстэрства ўладальнікаў дазволіць іх зьберагчы. Але старажытныя збудаваньні Шляху Павуціньня, якія мы знайшлі на Гладыусе Прайм, паказваюць, што ў любую аправу з прывіднай косткі можна ўбудаваць складаную сістэму шчытоў. Гэта дазволіць нам вырываць больш душаў загінулых ваяроў з пашчы Той, Што Чакае."/>
 	<entry name="Eldar/SpiritStones" value="<string name='Traits/Eldar/SpiritStones'/>"/>
 	<entry name="Eldar/SpiritStonesDescription" value="Зьніжае страты маралі Агнявым Прызмам, Шэршням, Гадзюкам, Хвалевым Зьмеям і Баявым Крокаходам."/>
 	<entry name="Eldar/SpiritStonesFlavor" value="<string name='Traits/Eldar/SpiritStonesFlavor'/>"/>
@@ -1574,10 +1598,10 @@
 	<entry name="Necrons/DimensionalCorridorFlavor" value="<string name='Actions/Necrons/DimensionalCorridorFlavor'/>"/>
 	<entry name="Necrons/DimensionalCorridor2" value="Прасторавая Стабільнасьць"/>
 	<entry name="Necrons/DimensionalCorridor2Description" value="Зьніжае кошт уплыву для Прасторавых Калідораў."/>
-	<entry name="Necrons/DimensionalCorridor2Flavor" value="Выкарыстаньне моцы пакінутых тэхналёгіяў Старажытных дазволіла Некронам стабілізаваць сваю тэхналёгію вяртаньня, значна зьнізіўшы выдаткі на фазавы перанос ваяроў да Брамаў Вечнасьці."/>
+	<entry name="Necrons/DimensionalCorridor2Flavor" value="Выкарыстаньне моцы пакінутых тэхналогіяў Старажытных дазволіла Некронам стабілізаваць сваю тэхналогію вяртаньня, значна зьнізіўшы выдаткі на фазавы перанос ваяроў да Брамаў Вечнасьці."/>
 	<entry name="Necrons/DimensionalCorridor3" value="Прасторавая Санкцыя"/>
 	<entry name="Necrons/DimensionalCorridor3Description" value="Прыбірае кошт дзеяньня і руху для Прасторавых Калідораў."/>
-	<entry name="Necrons/DimensionalCorridor3Flavor" value="Дазвол хітрага Крыптэка даў Некронам магчымасьць дакладна наладзіць тэхналёгію вяртаньня, значна павысіўшы дакладнасьць вызначэньня пункту прызначэньня пры фазавым пераносе."/>
+	<entry name="Necrons/DimensionalCorridor3Flavor" value="Дазвол хітрага Крыптэка даў Некронам магчымасьць дакладна наладзіць тэхналогію вяртаньня, значна павысіўшы дакладнасьць вызначэньня пункту прызначэньня пры фазавым пераносе."/>
 	<entry name="Necrons/EnergyBuildingBonus" value="<string name='Traits/Necrons/EnergyBuildingBonus'/>"/>
 	<entry name="Necrons/EnergyBuildingBonusDescription" value="Павялічвае вытворчасьць энергіі ў Энергетычных Ядрах."/>
 	<entry name="Necrons/EnergyBuildingBonusFlavor" value="<string name='Traits/Necrons/EnergyBuildingBonusFlavor'/>"/>
@@ -1641,7 +1665,7 @@
 	<entry name="Necrons/RapidRiseBonusFlavor" value="Лорд узмацняе пратаколы адносінаў паміж патронам і кліентам, каб ягоныя загады выконвалі хутчэй і зь меншымі роздумамі — хоць і зь меншай свабодай волі."/>
 	<entry name="Necrons/ReanimationProtocols2" value="Эфектыўныя Пратаколы Рэанімацыі"/>
 	<entry name="Necrons/ReanimationProtocols2Description" value="Павялічвае лячэньне ад Пратаколаў Рэанімацыі."/>
-	<entry name="Necrons/ReanimationProtocols2Flavor" value="З гэтымі сыстэмамі рамонту і адраджэньня, распрацаванымі Крыптэкамі, Некроны яшчэ часьцей перажываюць пашкоджаньні, якія здаюцца сьмяротнымі."/>
+	<entry name="Necrons/ReanimationProtocols2Flavor" value="З гэтымі сістэмамі рамонту і адраджэньня, распрацаванымі Крыптэкамі, Некроны яшчэ часьцей перажываюць пашкоджаньні, якія здаюцца сьмяротнымі."/>
 	<entry name="Necrons/ResearchBuildingBonus" value="<string name='Traits/Necrons/ResearchBuildingBonus'/>"/>
 	<entry name="Necrons/ResearchBuildingBonusDescription" value="Павялічвае аб'ём дасьледваньняў Забароненых Архіваў."/>
 	<entry name="Necrons/ResearchBuildingBonusFlavor" value="<string name='Traits/Necrons/ResearchBuildingBonusFlavor'/>"/>
@@ -1742,13 +1766,13 @@
 	<entry name="Orks/GrabbinKlawDescription" value="Дае Ваявым Фурам здольнасьць зьнерухомліваць наземныя машыны ворага."/>
 	<entry name="Orks/GrabbinKlawFlavor" value="<string name='Actions/GrabbinKlawFlavor'/>"/>
 	<entry name="Orks/GrotRiggers" value="Гроты-Такелажы"/>
-	<entry name="Orks/GrotRiggersDescription" value="Дае пасіўную рэгенерацыю здароўя Ваявым Багі, Бляшанкам-Забойцам, Ваявым Фурам, Шмертажахам, Горканаўтам і Выбухалам-Забойцам."/>
+	<entry name="Orks/GrotRiggersDescription" value="Дае пасіўную рэгенерацыю здароўя Ваявым Багі, Бляшанкам-Забойцам, Ваявым Фурам, Шмертажахам, Горканаўтам, Выбухалам-Забойцам і Тапталам."/>
 	<entry name="Orks/GrotRiggersFlavor" value="<string name='Traits/GrotRiggersFlavor'/>"/>
 	<entry name="Orks/HealingRate" value="Зялёная Плынь"/>
 	<entry name="Orks/HealingRateDescription" value="Павялічвае хуткасьць лячэньня адзінак."/>
 	<entry name="Orks/HealingRateFlavor" value="З дапамогай каманды злых докаў і Паганятых ваш ваеначальнік прызначыў новую, «больш орчую» дыету, каб Хлопцы хутчэй расьлі і мацнелі. Ці маюць халодныя алейныя сквігі на сьняданак і сквігі-тваражэры на вячэру нейкае рэальнае ўзьдзеяньне на цела — няважна: Хлопцы ў гэта вераць, і таму яно дзейнічае."/>
 	<entry name="Orks/HammerOfWrath" value="<string name='Actions/HammerOfWrath'/>"/>
-	<entry name="Orks/HammerOfWrathDescription" value="Дае Шмертажахам, Шмертавёртам, Гіганцкім Сквіготам, Горканаўтам, Бляшанкам-Забойцам, Хлопцам-Сквігавяпрукам і Ваявым Матацыклям магчымасьць выконваць больш разбуральныя атакі."/>
+	<entry name="Orks/HammerOfWrathDescription" value="Дае Шмертажахам, Шмертавёртам, Гіганцкім Сквіготам, Горканаўтам, Бляшанкам-Забойцам, Хлопцам-Сквігавяпрукам, Тапталам і Ваявым Матацыклям магчымасьць выконваць больш разбуральныя атакі."/>
 	<entry name="Orks/HammerOfWrathFlavor" value="<string name='Actions/HammerOfWrathFlavor'/>"/>
 	<entry name="Orks/MeleeDamage" value="<string name='Traits/Orks/MeleeDamage'/>"/>
 	<entry name="Orks/MeleeDamageDescription" value="Павялічвае бронепрабівальнасьць зброі блізкага бою."/>
@@ -1824,7 +1848,7 @@
 	<entry name="SistersOfBattle/ExpertFightersFlavor" value="<string name='Traits/SistersOfBattle/ExpertFightersFlavor'/>"/>
 	<entry name="SistersOfBattle/ExtraInfantryArmour" value="<string name='Traits/ExtraInfantryArmour'/>"/>
 	<entry name="SistersOfBattle/ExtraInfantryArmourDescription" value="Павялічвае браню пяхоты."/>
-	<entry name="SistersOfBattle/ExtraInfantryArmourFlavor" value="Сілавая браня Адэпта Сарорытас, складзеная з тоўстых керамітных плітаў, грунтуецца на тых жа архаічных сыстэмах, што і браня іхных братоў з Адэптус Астартэс. Яна забясьпечвае такі самы ўзровень бранявой абароны, але пазбаўленая больш дасканалых дапаможных сыстэмаў і магчымасьцяў узмацненьня сілы: Сёстры Бітвы ня здольныя непасрэдна злучацца з уласнай бранёй, як Касьмічныя Марыны."/>
+	<entry name="SistersOfBattle/ExtraInfantryArmourFlavor" value="Сілавая браня Адэпта Сарорытас, складзеная з тоўстых керамітных плітаў, грунтуецца на тых жа архаічных сістэмах, што і браня іхных братоў з Адэптус Астартэс. Яна забясьпечвае такі самы ўзровень бранявой абароны, але пазбаўленая больш дасканалых дапаможных сістэмаў і магчымасьцяў узмацненьня сілы: Сёстры Бітвы ня здольныя непасрэдна злучацца з уласнай бранёй, як Касьмічныя Марыны."/>
 	<entry name="SistersOfBattle/ExtraVehicleArmour" value="<string name='Traits/ExtraVehicleArmour'/>"/>
 	<entry name="SistersOfBattle/ExtraVehicleArmourDescription" value="Павялічвае браню машынам."/>
 	<entry name="SistersOfBattle/ExtraVehicleArmourFlavor" value="Машыны Адэпта Сарорытас — увасабленьне веры, таму надзвычай важна даглядаць і абараняць выстаўленыя на іх артэфакты. Захаваныя такім чынам машыны змогуць лягчэй прыкрываць наступ баявых ордэнаў Адэпта Сарорытас."/>
@@ -2071,7 +2095,7 @@
 	<entry name="Tau/FlechetteDischargerFlavor" value="<string name='Traits/Tau/FlechetteDischargerFlavor'/>"/>
 	<entry name="Tau/ForTheGreaterGoodBonus" value="Амбасаспоры Чарпакцін"/>
 	<entry name="Tau/ForTheGreaterGoodBonusDescription" value="Зьмяншае кошт уплыву на «У Імя Найвышэйшага Дабрабыту»."/>
-	<entry name="Tau/ForTheGreaterGoodBonusFlavor" value="Калі нашы дыпляматы Касты Вады працуюць на месцах, яны часам лічаць карысным браць з сабой нашых грыбападобных хаўрусьнікаў чарпакцін. Іхныя мігатлівыя ўльтрафіялетавыя сыгналы сувязі дзейнічаюць заспакаяльна, амаль гіпнатычна, на прадстаўнікоў амаль усіх народаў."/>
+	<entry name="Tau/ForTheGreaterGoodBonusFlavor" value="Калі нашы дыпламаты Касты Вады працуюць на месцах, яны часам лічаць карысным браць з сабой нашых грыбападобных хаўрусьнікаў чарпакцін. Іхныя мігатлівыя ўльтрафіялетавыя сыгналы сувязі дзейнічаюць заспакаяльна, амаль гіпнатычна, на прадстаўнікоў амаль усіх народаў."/>
 	<entry name="Tau/HammerOfWrath" value="<string name='Actions/HammerOfWrath'/>"/>
 	<entry name="Tau/HammerOfWrathDescription" value="Дае баявым гарнітурам XV95 Прывідны Карабель, XV104 Рэжучы Струмень, XV107 Р'Варна, KV128 Штармавая Хваля здольнасьць зьдяйсьняць больш разбуральныя атакі."/>
 	<entry name="Tau/HammerOfWrathFlavor" value="<string name='Actions/HammerOfWrathFlavor'/>"/>
@@ -2107,7 +2131,7 @@
 	<entry name="Tau/SeekerMissileFlavor" value="<string name='Weapons/SeekerMissileFlavor'/>"/>
 	<entry name="Tau/SensorSpines" value="Сэнсарныя Шыпы"/>
 	<entry name="Tau/SensorSpinesDescription" value="Дае тэхніцы магчымасьць руху праз хованкі."/>
-	<entry name="Tau/SensorSpinesFlavor" value="Сэнсарныя шыпы перадаюць зьвесткі ў перадавую сыстэму кіраваньня палётам з агінаньнем рэльефу, якая пракладае бясьпечныя маршруты празь небясьпечную мясцовасьць, абмінаючы схаваныя пасткі і міны."/>
+	<entry name="Tau/SensorSpinesFlavor" value="Сэнсарныя шыпы перадаюць зьвесткі ў перадавую сістэму кіраваньня палётам з агінаньнем рэльефу, якая пракладае бясьпечныя маршруты празь небясьпечную мясцовасьць, абмінаючы схаваныя пасткі і міны."/>
 	<entry name="Tau/ShieldGenerator" value="<string name='Traits/Tau/ShieldGenerator'/>"/>
 	<entry name="Tau/ShieldGeneratorDescription" value="Сістэма падтрымкі баявога гарнітура дае непаражальнае зьніжэньне шкоды."/>
 	<entry name="Tau/ShieldGeneratorFlavor" value="<string name='Traits/Tau/ShieldGeneratorFlavor'/>"/>
@@ -2146,7 +2170,7 @@
 	<entry name="Tyranids/BoneMaceFlavor" value="<string name='Weapons/BoneMaceFlavor'/>"/>
 	<entry name="Tyranids/CityCost" value="Метамарфічныя Малантропы"/>
 	<entry name="Tyranids/CityCostDescription" value="Зьніжае кошт будаваньня новых гарадоў."/>
-	<entry name="Tyranids/CityCostFlavor" value="Імперскія генетары мала вывучалі ролю Малантропа ў заснаваньні новых вульляў Тыранідаў: звычайна да моманту зьяўленьня вульля яны ўжо мёртвыя ці ўцякаюць. Аднак лічыцца, што Малантропы пераносяць зародак гораду на новае месца, калі патрэбная пярэдняя база для вывадку. Часам назіралі незвычайных Малантропаў з адмысловымі ўтварэньнямі цела, якія дазваляюць выконваць гэтую задачу больш эфэктыўна."/>
+	<entry name="Tyranids/CityCostFlavor" value="Імперскія генетары мала вывучалі ролю Малантропа ў заснаваньні новых вульляў Тыранідаў: звычайна да моманту з'яўленьня вульля яны ўжо мёртвыя ці ўцякаюць. Аднак лічыцца, што Малантропы пераносяць зародак гораду на новае месца, калі патрэбная пярэдняя база для вывадку. Часам назіралі незвычайных Малантропаў з адмысловымі ўтварэньнямі цела, якія дазваляюць выконваць гэтую задачу больш эфэктыўна."/>
 	<entry name="Tyranids/CityDamage" value="<string name='Traits/Tyranids/CityDamage'/>"/>
 	<entry name="Tyranids/CityDamageDescription" value="Варожыя адзінкі ў гарадах Тыранідаў атрымліваюць шкоду кожны крок."/>
 	<entry name="Tyranids/CityDamageFlavor" value="<string name='Traits/Tyranids/CityDamageFlavor'/>"/>
@@ -2179,7 +2203,7 @@
 	<entry name="Tyranids/ExtraInfantryArmourFlavor" value="Розум Вульля ашчадны. Навошта марнаваць рэсурсы на браню для войскаў, якія ўсё адно будуць перапрацаваныя? Толькі калі рызыка апраўданая, ён укладае рэсурсы ў асабліва тоўсты хітын і косткі для сваёй фаўны."/>
 	<entry name="Tyranids/ExtraMonstrousCreatureArmour" value="<string name='Traits/ExtraMonstrousCreatureArmour'/>"/>
 	<entry name="Tyranids/ExtraMonstrousCreatureArmourDescription" value="Павялічвае браню жахлівых стварэньняў."/>
-	<entry name="Tyranids/ExtraMonstrousCreatureArmourFlavor" value="Спалучаючы зацьвярдзелыя панцыры, палі перашкодаў і прытупленыя нэрвовыя канчаткі, Розум Вульля можа лёгка зьмяняць трываласьць сваіх буйнейшых стварэньняў."/>
+	<entry name="Tyranids/ExtraMonstrousCreatureArmourFlavor" value="Спалучаючы зацьвярдзелыя панцыры, палі перашкодаў і прытупленыя нервовыя канчаткі, Розум Вульля можа лёгка зьмяняць трываласьць сваіх буйнейшых стварэньняў."/>
 	<entry name="Tyranids/FleshHooks" value="<string name='Weapons/FleshHooks'/>"/>
 	<entry name="Tyranids/FleshHooksDescription" value="Дае Ваярам Тыранідаў, Гонару Тыранідаў і Ліктарам дадатковую зброю далёкага бою."/>
 	<entry name="Tyranids/FleshHooksFlavor" value="<string name='Weapons/FleshHooksFlavor'/>"/>

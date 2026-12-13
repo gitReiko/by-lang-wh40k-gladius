@@ -30,6 +30,9 @@
 	<entry name="AdeptusMechanicus/KnightCrusader" value="Knight Crusader"/>
 	<entry name="AdeptusMechanicus/KnightCrusaderDescription" value="Super-heavy walker unit with an endless array of deadly ranged weapons."/>
 	<entry name="AdeptusMechanicus/KnightCrusaderFlavor" value="Finding the optimal firing position, the Knight Crusader locks down its motive actuators in preparation to unleash a punishing salvo. From its avenger gatling cannon it levels a fusillade of heavy shells, sketching deadly patterns across the enemy army’s frontage. Those that are equipped with Icarus autocannons on their shoulders are given an additional duty: to protect their comrades from airborne attack. Swivelling in response to their predictive auto-auguries, the Icarus cannons spit streams of flak fire into the skies to detonate enemy aircraft in distant fireballs. With each section of the battlefield it clears of foes, the Crusader’s steady advance brings new targets under its sights, and it continues to unleash destruction with every stride."/>
+	<entry name="AdeptusMechanicus/KnightDestrier" value="Knight Destrier"/>
+	<entry name="AdeptusMechanicus/KnightDestrierDescription" value="Super-heavy walker with a powerful arsenal for close-combat."/>
+	<entry name="AdeptusMechanicus/KnightDestrierFlavor" value="The Knight Destrier is agile and fleet-footed. Employing rocket thrusters, skilled pilots are able to lend greater speed to their charge, tearing into the foe with thundershock spears before mowing down any remaining enemies with hails of chastiser gatling rounds."/>
 	<entry name="AdeptusMechanicus/OnagerDunecrawler" value="Onager Dunecrawler"/>
 	<entry name="AdeptusMechanicus/OnagerDunecrawlerDescription" value="Doctrina Imperatives walker unit focused on exterminating flying units."/>
 	<entry name="AdeptusMechanicus/OnagerDunecrawlerFlavor" value="Onager Dunecrawlers decimate the foes of the Skitarii whilst channelling great swathes of battlefield information to their masters high above. Squadrons of these versatile walkers clank to war in long columns that stalk forwards in uncanny unison, clambering over shattered ruins and wading through toxic run-off without breaking stride. The enemies of the Cult Mechanicus have good reason to fear the Dunecrawler, for these ornate monsters are protected by overlapping emanatus force fields, and bear some of the most esoteric and destructive tank-portable weaponry the Tech-Priests can devise."/>
@@ -138,6 +141,9 @@
 	<entry name="AstraMilitarum/TechpriestEnginseer" value="Tech-Priest Enginseers"/>
 	<entry name="AstraMilitarum/TechpriestEnginseerDescription" value="Infantry unit that supports vehicles, clears tiles and founds new cities."/>
 	<entry name="AstraMilitarum/TechpriestEnginseerFlavor" value="Tech-Priest Enginseers serve as custodians for the vehicles of the Imperial Guard. With binary prayers and mystic rites, the Enginseers soothe the machine spirits of their tracked congregation. Without the diligent maintenance of the Enginseers, the Imperial Guard would soon find themselves without the heavy armour vital to their very survival."/>
+	<entry name="AstraMilitarum/TempestusAquilon" value="Tempestus Aquilons"/>
+	<entry name="AstraMilitarum/TempestusAquilonDescription" value="Elite jump infantry armed with hot-shot lascarbines."/>
+	<entry name="AstraMilitarum/TempestusAquilonFlavor" value="Tempestus Aquilons drop into the heart of enemy-held territory with all guns blazing. Their regulation-issue loadouts of unusual equipment mark out specialist operatives whose skills can change the course of entire engagements - and should their mission demand the ultimate price, the Aquilons pay it without question."/>
 	<entry name="AstraMilitarum/TempestusScion" value="Tempestus Scions"/>
 	<entry name="AstraMilitarum/TempestusScionDescription" value="Elite shock infantry unit."/>
 	<entry name="AstraMilitarum/TempestusScionFlavor" value="Militarum Tempestus Scions are often viewed with fear or resentment by the regular troops—nicknames such as 'glory boys' and 'big toy soldiers' are common. Yet this rancour is nothing to the Scions themselves. Trained in covert operations and rapid insertion strike-tactics, they go to battle confident that their every deed is for the good of the Imperium itself."/>
@@ -153,6 +159,9 @@
 	<entry name="AstraMilitarum/WyrdvanePsyker" value="Wyrdvane Psykers"/>
 	<entry name="AstraMilitarum/WyrdvanePsykerDescription" value="Psyker unit that specializes in debuffs."/>
 	<entry name="AstraMilitarum/WyrdvanePsykerFlavor" value="Wyrdvane Psykers transform the howling might of the Warp into a deadly weapon of Imperial supremacy. They are formed from those Scholastica Psykana inductees not able to control their burgeoning powers without guidance and aid. As individuals, such psykers are unpredictable and unsafe. Yet working in concert, these deadly mutants can be a valuable asset."/>
+	<entry name="ChaosSpaceMarines/ChaosBiker" value="Chaos Biker"/>
+	<entry name="ChaosSpaceMarines/ChaosBikerDescription" value="Fast bike unit specialized in close-combat."/>
+	<entry name="ChaosSpaceMarines/ChaosBikerFlavor" value="Vicious long-range hunters as adept in reconnaissance as they are in bloody chases, Chaos Bikers ride powerful, growling machines whose combi-bolters spew explosive death. In rapid assaults, they smash through enemy defence lines, before circling back like a pack of predators to cut down survivors in bloody melee."/>
 	<entry name="ChaosSpaceMarines/ChaosCultist" value="Chaos Cultists"/>
 	<entry name="ChaosSpaceMarines/ChaosCultistDescription" value="Mass infantry unit that can clear tiles, found cities and sacrifice itself to the Dark Gods."/>
 	<entry name="ChaosSpaceMarines/ChaosCultistFlavor" value="The cultists of Chaos can be found, in one form or another, almost anywhere the Imperium has spread. At first glance, they are indistinguishable from normal men, but under their clothes, their flesh is tattooed and branded with sigils that hurt the eyes of any faithful who look upon them. When the Chaos Space Marines come to a planet, the true colours of the cultists are revealed. The powers of darkness are ever quick to promise glory, and even the lowliest initiate knows that to fight alongside such legendary warriors is to court the gaze of the gods."/>
@@ -349,6 +358,9 @@
 	<entry name="Eldar/Spiritseer" value="Spiritseer"/>
 	<entry name="Eldar/SpiritseerDescription" value="Psyker hero unit that can choose to channel his abilities in two ways: either to protect or to destroy."/>
 	<entry name="Eldar/SpiritseerFlavor" value="The Spiritseer has a dual existence, caught on the cusp of life and death. The power of life he delivers to the ghost warriors of the craftworlds, not only by placing the spirit stones that animate them within their wraithbone shells, but by using his psychic powers to enhance and invigorate them during battle. The gift of death he brings to those who threaten the craftworld. A simple gesture from a Spiritseer can see his enemies assailed by lithe, powerful constructs that are all but indestructible, each immortal hero burning with a cold malevolence from beyond the grave."/>
+	<entry name="Eldar/SwoopingHawk" value="Swooping Hawks"/>
+	<entry name="Eldar/SwoopingHawkDescription" value="Ranged jump infantry able to drop grenades on nearby enemy ground units on the move and release hails of fire against enemy light infantry."/>
+	<entry name="Eldar/SwoopingHawkFlavor" value="Taking their name from the wild hunting birds of Aeldari mythology, Swooping Hawks are winged warriors representing the vengeful side of Khaine. Swifter than any other Aspect Warriors, they are masters of harassment warfare, perfectly suited to breaking up enemy counterattacks or picking off vulnerable formations."/>
 	<entry name="Eldar/VaulsWrathSupportBattery" value="Vaul’s Wrath Support Battery"/>
 	<entry name="Eldar/VaulsWrathSupportBatteryDescription" value="Artillery unit that can clear tiles and excels against slow targets."/>
 	<entry name="Eldar/VaulsWrathSupportBatteryFlavor" value="Aeldari artillery glides forward upon broad grav-platforms, each gun’s generator thrumming low as it obliterates the craftworld’s enemies. Unlike the crude solid explosives hurled by the ordnance of lesser races, these elegant weapons of death cast forth clouds of monofilament strands, waves of sonic fury and roiling blasts of carefully contained Warp energy."/>
@@ -442,6 +454,9 @@
 	<entry name="Necrons/Obelisk" value="Obelisk"/>
 	<entry name="Necrons/ObeliskDescription" value="Super-heavy skimmer unit with powerful anti-air capabilities."/>
 	<entry name="Necrons/ObeliskFlavor" value="The Obelisk hovers low over the battlefield, the somnolent hum of its gravitic repulsors sowing dread in the hearts of the foe. As it drifts into view, black lightning arcing across its glowing hull, the Obelisk presents a darkly majestic sight. Yet wonder turns swiftly to horror as the Obelisk's weapons cycle up, glowing tesla spheres irising open to spit crawling skeins of lightning that reduce those nearby to blackened, twitching husks."/>
+	<entry name="Necrons/OphydianDestroyer" value="Ophydian Destroyers"/>
+	<entry name="Necrons/OphydianDestroyerDescription" value="Melee unit able to teleport behind enemy lines."/>
+	<entry name="Necrons/OphydianDestroyerFlavor" value="Repugnant to other Necrons, Ophydian Destroyers echo elements of servile Canoptek Wraiths and reviled Flayed Ones in their murder-optimised bodies."/>
 	<entry name="Necrons/SeraptekHeavyConstruct" value="Seraptek Heavy Construct"/>
 	<entry name="Necrons/SeraptekHeavyConstructDescription" value="Super-heavy walker with powerful ranged weapons."/>
 	<entry name="Necrons/SeraptekHeavyConstructFlavor" value="Ancient Cryptek conclaves designed Seraptek Heavy Constructs to act as the final defence for each world’s master program. Despite its bulk, they are agile machines, exerting dominance over nearby Canoptek-class constructs, and wielding energies that disintegrate organic and mechanical matter at any scale. Even the pilots of Knights or Stompas should beware."/>
@@ -604,6 +619,9 @@
 	<entry name="Orks/SquighogBoy" value="Squighog Boyz"/>
 	<entry name="Orks/SquighogBoyDescription" value="Heavy infantry unit that excels at taking down large prey."/>
 	<entry name="Orks/SquighogBoyFlavor" value="Riding Squigs into battle, these Beast Snagga boyz are nomadic Orks, predominantly from the traditionalist Snakebites Clan. Their goal is always to take down the biggest enemy on the battlefield—be that Tyranid, Necron or Ogryn."/>
+	<entry name="Orks/Stompa" value="Stompa"/>
+	<entry name="Orks/StompaDescription" value="Super-heavy walker with a vast range of heavy weapons."/>
+	<entry name="Orks/StompaFlavor" value="When a mere dreadnought just isn't stompy enough, a Mek builds a Stompa. As big as a Battle Fortress, this walking, shooting, roaring idol of Gork has a crew of several Orks aided by dozens of Grot riggers, runners and assistants. A Stompa usually mounts two or three enormous guns as well as an oversized claw or whirring blade for chewing up enemy tanks and titans in close combat."/>
 	<entry name="Orks/MegatrakkScrapjet" value="Megatrakk Scrapjet"/>
 	<entry name="Orks/MegatrakkScrapjetDescription" value="A metal tube covered in things that make enemies die."/>
 	<entry name="Orks/MegatrakkScrapjetFlavor" value="A favourite amongst Speed Freeks and grounded Flyboyz alike, Megatrakk Scrapjets provide rocket-propelled acceleration, impressive firepower and the hilarity of ramming into enemy lines at the helm of what is effectively a gigantic, thrust-driven drill. These vehicles allow former Ork pilots to revel in the dimly-remembered joy of mowing down enemies at point-blank range – a joy which, of course, often caused the Flyboy to crash in the first place. Explosions blossom amidst the enemy as rokkits and missiles collide with their targets, while Grot tail-gunners blaze away with chattering big shootas – the array of weaponry welded, bolted, riveted and lashed onto a Megatrakk Scrapjet is fearsome."/>
@@ -649,6 +667,9 @@
 	<entry name="SistersOfBattle/CerastusKnightLancer" value="Cerastus Knight-Lancer"/>
 	<entry name="SistersOfBattle/CerastusKnightLancerDescription" value="Fast super-heavy walker unit that outflanks and smashes into its opponents."/>
 	<entry name="SistersOfBattle/CerastusKnightLancerFlavor" value="The Cerastus Knight-Lancer is a first strike weapon, attuned to rapid assault tactics and lethal outflanking charges against a foe. It is justly renowned for its speed and its power, as well as for the temperamental and restive nature of the machine-spirits which dwell as anima within its colossal frame. Because of this reputation, the most impetuous and glory-hungry of the Knight Households are driven to bond with these war machines, their own souls a match for the fury caged within their mounts. The greatest of these pairings will go on to create martial legends among their lineage, while for those whose temper cannot fully master that of their Knight-engine or whose own lust for glory might see valour outweigh caution on the battlefield, their triumphs are likely to blaze brightly, if briefly, in the chronicles of their Households."/>
+	<entry name="SistersOfBattle/DeathCultAssassin" value="Death Cult Assassins"/>
+	<entry name="SistersOfBattle/DeathCultAssassinDescription" value="Light melee infantry unit with power blades to take down armoured targets."/>
+	<entry name="SistersOfBattle/DeathCultAssassinFlavor" value="Adherents of the extreme Death Cults believe that every victim they strike down is a sacrifice to the Emperor. In battle, these cold-blooded killers ply their lethal trade from the shadows with digiweapons, needlers, throwing knives and deadly ritual power blades."/>
 	<entry name="SistersOfBattle/Dialogus" value="Dialogus"/>
 	<entry name="SistersOfBattle/DialogusDescription" value="Faithful support hero unit that uses hymns of battle to bolster allied units."/>
 	<entry name="SistersOfBattle/DialogusFlavor" value="A Sister Dialogus drowns out the filthy war cries of the enemy with shouts of exalting praise to the God-Emperor. She is a locus of faith in the Adepta Sororitas battle line, standing upon fire-swept promontories, arm thrust proudly out with her staff of office in an iron grip as shots whine around her. Her laud hailer amplifies her inspirational rhetoric over the din of battle, and through broadcasts to vox-beads and sensoria arrays she ensures that all nearby Sororitas can benefit spiritually from her deep well of holy knowledge."/>
@@ -757,7 +778,7 @@
 	<entry name="SpaceMarines/PrimarisIntercessor" value="Primaris Intercessors"/>
 	<entry name="SpaceMarines/PrimarisIntercessorDescription" value="Tough versatile infantry unit."/>
 	<entry name="SpaceMarines/PrimarisIntercessorFlavor" value="Intercessor Squads are capable of laying down punishing fire while advancing or holding ground against the enemy. They have access to a range of bolt weaponry suited to varied battlefield assignments, from engaging enemies at long range to cleansing bunker complexes."/>
-	<entry name="SpaceMarines/PrimarisInvaderATV" value="Primaris Invader ATVs"/>
+	<entry name="SpaceMarines/PrimarisInvaderATV" value="Primaris Invader ATV"/>
 	<entry name="SpaceMarines/PrimarisInvaderATVDescription" value="Fast vehicle equipped with a gatling cannon."/>
 	<entry name="SpaceMarines/PrimarisInvaderATVFlavor" value="The Invader is a highly flexible all-terrain vehicle, perfectly adapted to an aggressive reconnaissance role. Outfitted with an onslaught gatling cannon, it can rapidly deliver punishing fire against vulnerable parts of the enemy line, or swiftly engage and destroy scouting elements of opposing forces."/>
 	<entry name="SpaceMarines/PrimarisRepulsorExecutioner" value="Primaris Repulsor Executioner"/>
@@ -952,6 +973,9 @@
 	<entry name="Tyranids/Maleceptor" value="Maleceptor"/>
 	<entry name="Tyranids/MaleceptorDescription" value="Synapse monstrous creature with support psychic capabilites."/>
 	<entry name="Tyranids/MaleceptorFlavor" value="Though blind, the rare and mighty Maleceptor is a living vessel for the Hive Mind. Warp energy spears from its eyeless cranium to vaporise anything in its path, and those with minds strong enough to survive its keening psychic screams are laid low by its powerful talons."/>
+	<entry name="Tyranids/Neurolictor" value="Neurolictor"/>
+	<entry name="Tyranids/NeurolictorDescription" value="Stealthy melee support unit that spreads terror and preys on routing units."/>
+	<entry name="Tyranids/NeurolictorFlavor" value="Neurolictors are nightmarish living weapons of psychological warfare. The field of neural disruption that they project causes atavistic terror responses in even the most hardened prey, rendered all the more nightmarish as - thanks to the Neurolictors’ nigh-supernatural ability to fool their victims’ senses and evade notice - these effects seem often to come from out of thin air."/>
 	<entry name="Tyranids/NornEmissary" value="Norn Emissary"/>
 	<entry name="Tyranids/NornEmissaryDescription" value="Elite Synapse monstrous creature bred to annihilate strategic enemy targets."/>
 	<entry name="Tyranids/NornEmissaryFlavor" value="Each Norn Emissary is spawned for a specific purpose, be it predating on a strategically gifted commander, abducting a knowledgeable prey-being at the behest of its Norn Queen, or some other ineffable task. Melding terrifying psionic potential with speed, agility and awful strength, the Norn Emissary is more than equal to its mission."/>

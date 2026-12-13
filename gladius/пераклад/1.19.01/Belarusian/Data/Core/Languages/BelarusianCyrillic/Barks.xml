@@ -797,7 +797,6 @@
     <entry name="AstraMilitarum/TechpriestEnginseer:VictoryCount" value="1"/>
     <entry name="AstraMilitarum/TechpriestEnginseer:WireWeed#0" value="Біядрот — гэта такое шчасьце. Мы павінны яго скапіяваць."/>
     <entry name="AstraMilitarum/TechpriestEnginseer:WireWeedCount" value="1"/>
-    <entry name="AstraMilitarum/TempestusScion" value="AstraMilitarum/Guardsman"/>
     <entry name="AstraMilitarum/Thunderbolt:AlliedFaction:SpaceMarines#0" value="Нешта бліскучае ўнізе!"/>
     <entry name="AstraMilitarum/Thunderbolt:AlliedFaction:SpaceMarinesCount" value="1"/>
     <entry name="AstraMilitarum/Thunderbolt:AlliedUnit:AstraMilitarum/MarauderBomber#0" value="Нам, лётчыкам, трэба трымацца разам!"/>
@@ -1000,6 +999,7 @@
     <entry name="Necrons/Lord:Shaken#1" value="Старажытныя навучылі іх добра."/>
 	<entry name="Necrons/Lord:ShakenCount" value="2"/>
 	<entry name="Necrons/Lord:Victory#0" value="Адчай і сьмерць."/>
+	<entry name="Necrons/Lord:VictoryCount" value="1"/>
     <entry name="Necrons/Monolith:Attack#0" value="Часьцінкавая пуга разгорнута."/>
     <entry name="Necrons/Monolith:AttackCount" value="1"/>
     <entry name="Necrons/Monolith:Broken#0" value="Адыходзім… павольна."/>
@@ -1119,8 +1119,8 @@
     <entry name="Necrons/Warrior:EnemyUnit:Neutral/EnslaverCount" value="1"/>
     <entry name="Necrons/Warrior:EnemyUnit:Neutral/KastelanRobot#0" value="Ці зьдзекуюцца з нас людзі? Такія расчаравальныя копіі."/>
     <entry name="Necrons/Warrior:EnemyUnit:Neutral/KastelanRobotCount" value="1"/>
-    <entry name="Necrons/Warrior:EnemyUnit:Neutral/KhorneLordOfSkulls#0" value="1"/>
-    <entry name="Necrons/Warrior:EnemyUnit:Neutral/KhorneLordOfSkullsCount" value="Датчыкі адмаўляюць! Невядомае, невядомае, невядомае."/>
+    <entry name="Necrons/Warrior:EnemyUnit:Neutral/KhorneLordOfSkulls#0" value="Датчыкі адмаўляюць! Невядомае, невядомае, невядомае."/>
+    <entry name="Necrons/Warrior:EnemyUnit:Neutral/KhorneLordOfSkullsCount" value="1"/>
     <entry name="Necrons/Warrior:EnemyUnit:Neutral/Psychneuein#0" value="Мегафаўна. Пагроза толькі для арганічных рас."/>
     <entry name="Necrons/Warrior:EnemyUnit:Neutral/PsychneueinCount" value="1"/>
     <entry name="Necrons/Warrior:Hurt#0" value="Пашкоджаньні перавышаюць чаканьні… пратаколы выкліку?"/>
@@ -4029,26 +4029,26 @@
     <entry name="AdeptusMechanicus/ArmigerHelverin:ShakenCount" value="1"/>
     <entry name="AdeptusMechanicus/ArmigerHelverin:Victory#0" value="Чакана для Рыцара."/>
     <entry name="AdeptusMechanicus/ArmigerHelverin:VictoryCount" value="1"/>
-    <entry name="ChaosSpaceMarines/PlagueMarines:Attack#0" value="За Дзядулю Нургла!"/>
-    <entry name="ChaosSpaceMarines/PlagueMarines:Attack#1" value="Пашыраем эпідэміі…"/>
-    <entry name="ChaosSpaceMarines/PlagueMarines:Attack#2" value="Халеру на вас!"/>
-    <entry name="ChaosSpaceMarines/PlagueMarines:Attack#3" value="Дарункі нясем…"/>
-    <entry name="ChaosSpaceMarines/PlagueMarines:AttackCount" value="4"/>
-    <entry name="ChaosSpaceMarines/PlagueMarines:Broken#0" value="Слабакі! Як вы сьмееце?"/>
-    <entry name="ChaosSpaceMarines/PlagueMarines:BrokenCount" value="1"/>
-    <entry name="ChaosSpaceMarines/PlagueMarines:Hurt#0" value="Нашыя целы не адчуваюць болю."/>
-    <entry name="ChaosSpaceMarines/PlagueMarines:HurtCount" value="1"/>
-    <entry name="ChaosSpaceMarines/PlagueMarines:Idle#0" value="Вылучаем сьмяротныя радасьці."/>
-    <entry name="ChaosSpaceMarines/PlagueMarines:Idle#1" value="Тыфус блаславіў нас."/>
-    <entry name="ChaosSpaceMarines/PlagueMarines:Idle#2" value="Я памятаю… Айзэнштайна…"/>
-    <entry name="ChaosSpaceMarines/PlagueMarines:Idle#3" value="Гной і хвала!"/>
-    <entry name="ChaosSpaceMarines/PlagueMarines:IdleCount" value="4"/>
-    <entry name="ChaosSpaceMarines/PlagueMarines:Shaken#0" value="Гнойныя нарывы лопнулі, вой!"/>
-    <entry name="ChaosSpaceMarines/PlagueMarines:ShakenCount" value="1"/>
-    <entry name="ChaosSpaceMarines/PlagueMarines:Victory#0" value="Дзядуля, прымі гэтую душу як наш дарунак!"/>
-    <entry name="ChaosSpaceMarines/PlagueMarines:VictoryCount" value="1"/>
-    <entry name="ChaosSpaceMarines/PlagueMarines:EnemyFaction:SpaceMarines#0" value=""/>
-    <entry name="ChaosSpaceMarines/PlagueMarines:EnemyFaction:SpaceMarinesCount" value="1"/>
+    <entry name="ChaosSpaceMarines/PlagueMarine:Attack#0" value="За Дзядулю Нургла!"/>
+    <entry name="ChaosSpaceMarines/PlagueMarine:Attack#1" value="Пашыраем эпідэміі…"/>
+    <entry name="ChaosSpaceMarines/PlagueMarine:Attack#2" value="Халеру на вас!"/>
+    <entry name="ChaosSpaceMarines/PlagueMarine:Attack#3" value="Дарункі нясем…"/>
+    <entry name="ChaosSpaceMarines/PlagueMarine:AttackCount" value="4"/>
+    <entry name="ChaosSpaceMarines/PlagueMarine:Broken#0" value="Слабакі! Як вы сьмееце?"/>
+    <entry name="ChaosSpaceMarines/PlagueMarine:BrokenCount" value="1"/>
+    <entry name="ChaosSpaceMarines/PlagueMarine:Hurt#0" value="Нашыя целы не адчуваюць болю."/>
+    <entry name="ChaosSpaceMarines/PlagueMarine:HurtCount" value="1"/>
+    <entry name="ChaosSpaceMarines/PlagueMarine:Idle#0" value="Вылучаем сьмяротныя радасьці."/>
+    <entry name="ChaosSpaceMarines/PlagueMarine:Idle#1" value="Тыфус блаславіў нас."/>
+    <entry name="ChaosSpaceMarines/PlagueMarine:Idle#2" value="Я памятаю… Айзэнштайна…"/>
+    <entry name="ChaosSpaceMarines/PlagueMarine:Idle#3" value="Гной і хвала!"/>
+    <entry name="ChaosSpaceMarines/PlagueMarine:IdleCount" value="4"/>
+    <entry name="ChaosSpaceMarines/PlagueMarine:Shaken#0" value="Гнойныя нарывы лопнулі, вой!"/>
+    <entry name="ChaosSpaceMarines/PlagueMarine:ShakenCount" value="1"/>
+    <entry name="ChaosSpaceMarines/PlagueMarine:Victory#0" value="Дзядуля, прымі гэтую душу як наш дарунак!"/>
+    <entry name="ChaosSpaceMarines/PlagueMarine:VictoryCount" value="1"/>
+    <entry name="ChaosSpaceMarines/PlagueMarine:EnemyFaction:SpaceMarines#0" value=""/>
+    <entry name="ChaosSpaceMarines/PlagueMarine:EnemyFaction:SpaceMarinesCount" value="1"/>
     <entry name="SistersOfBattle/Seraphim" value="SistersOfBattle/Zephyrim"/>
     <entry name="Tau/KrootoxRider" value="Neutral/KrootoxRampager"/>
     <entry name="Tau/KrootoxRampager:Attack#0" value="Жры! Жры іх усіх!"/>
@@ -4165,7 +4165,87 @@
     <entry name="SistersOfBattle/CelestianInsidiant:ShakenCount" value="1"/>
     <entry name="SistersOfBattle/CelestianInsidiant:Victory#0" value="У пекла, ерэтык."/>
 	<entry name="SistersOfBattle/CelestianInsidiant:VictoryCount" value="1"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Attack#0" value="Паспрабуй уцячы!"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Attack#1" value="Выражам вашыя сэрцы!"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Attack#2" value="Уцякайце, слабакі, уцякайце!"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Attack#3" value="Мы спапялім гэты сьвет!"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:AttackCount" value="4"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Broken#0" value="Пабілі! Разьбілі!"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:BrokenCount" value="1"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Hurt#0" value="Я жыву, я паміраю."/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:HurtCount" value="1"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Idle#0" value="Трымаю высокія абароты!"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Idle#1" value="Надзея — памылка."/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Idle#2" value="Праклятая плянэта."/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Idle#3" value="Я пральлю іхную кроў!"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:IdleCount" value="4"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Shaken#0" value="Наперад! Хутчэй!"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:ShakenCount" value="1"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Victory#0" value="Глядзіце, насьмешлівыя багі!"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:VictoryCount" value="1"/>
+	<entry name="Eldar/SwoopingHawk:Attack#0" value="Твая віна выдае цябе."/>
+	<entry name="Eldar/SwoopingHawk:Attack#1" value="Мы — прысуд!"/>
+	<entry name="Eldar/SwoopingHawk:Attack#2" value="На покліч Бахарота!"/>
+	<entry name="Eldar/SwoopingHawk:Attack#3" value="Уступаю ў бой—"/>
+	<entry name="Eldar/SwoopingHawk:AttackCount" value="4"/>
+	<entry name="Eldar/SwoopingHawk:Broken#0" value="Воблакі схаваюць нас!"/>
+	<entry name="Eldar/SwoopingHawk:BrokenCount" value="1"/>
+	<entry name="Eldar/SwoopingHawk:Hurt#0" value="Мы смуткуем па ёй."/>
+	<entry name="Eldar/SwoopingHawk:HurtCount" value="1"/>
+	<entry name="Eldar/SwoopingHawk:Idle#0" value="Згадайце Страляльныя Зоркі даўніх часоў..."/>
+	<entry name="Eldar/SwoopingHawk:Idle#1" value="...Трон Раптара."/>
+	<entry name="Eldar/SwoopingHawk:Idle#2" value="Мы чакаем, каб рынуцца ўніз."/>
+	<entry name="Eldar/SwoopingHawk:Idle#3" value="Сядзім, склаўшы крылы."/>
+	<entry name="Eldar/SwoopingHawk:IdleCount" value="4"/>
+	<entry name="Eldar/SwoopingHawk:Shaken#0" value="Ці прыйшоў наш час?"/>
+	<entry name="Eldar/SwoopingHawk:ShakenCount" value="1"/>
+	<entry name="Eldar/SwoopingHawk:Victory#0" value="Цяпер — падла."/>
+	<entry name="Eldar/SwoopingHawk:VictoryCount" value="1"/>
+	<entry name="Orks/Stompa:Attack#0" value="ВАААГХ!"/>
+	<entry name="Orks/Stompa:Attack#1" value="ЛУПЦУЮ!"/>
+	<entry name="Orks/Stompa:Attack#2" value="ДАККА ДАККА!"/>
+	<entry name="Orks/Stompa:Attack#3" value="ГОРК ЦІБІ ХОЧА!"/>
+	<entry name="Orks/Stompa:AttackCount" value="4"/>
+	<entry name="Orks/Stompa:Broken#0" value="Ну во, больш ні варушымся!"/>
+	<entry name="Orks/Stompa:BrokenCount" value="1"/>
+	<entry name="Orks/Stompa:EnemyUnit:AdeptusMechanicus/KnightDestrier#0" value="Вялізная бляшнка! Во будзе шапраўдная бойка, хлопцы!"/>
+	<entry name="Orks/Stompa:EnemyUnit:AdeptusMechanicus/KnightDestrierCount" value="1"/>
+	<entry name="Orks/Stompa:EnemyUnit:SistersOfBattle/CerastusKnightLancer#0" value="Вялізная бляшнка! Во будзе шапраўдная бойка, хлопцы!"/>
+	<entry name="Orks/Stompa:EnemyUnit:SistersOfBattle/CerastusKnightLancerCount" value="1"/>
+	<entry name="Orks/Stompa:Hurt#0" value="А эта дзірка тут і была?"/>
+	<entry name="Orks/Stompa:HurtCount" value="1"/>
+	<entry name="Orks/Stompa:Idle#0" value="Ну, пашлі!"/>
+	<entry name="Orks/Stompa:Idle#1" value="У хвалу Морка!"/>
+	<entry name="Orks/Stompa:Idle#2" value="Гм. Трэба больш штралялак!"/>
+	<entry name="Orks/Stompa:Idle#3" value="Няма каго раштрушчыць? Нууудна!"/>
+	<entry name="Orks/Stompa:IdleCount" value="4"/>
+	<entry name="Orks/Stompa:Shaken#0" value="НУ ДАВАЙЦЕ!"/>
+	<entry name="Orks/Stompa:ShakenCount" value="1"/>
+	<entry name="Orks/Stompa:Victory#0" value="ВААААААГХ!"/>
+	<entry name="Orks/Stompa:VictoryCount" value="1"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Attack#0" value="Ахвяра Імператару!"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Attack#1" value="Кроў дзеля... Імператара."/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Attack#2" value="Выпрабуй сваю веру!"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Attack#3" value="Памазаныя клінкі!"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:AttackCount" value="4"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Broken#0" value="Нам канец!"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:BrokenCount" value="1"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Hurt#0" value="Добра. Больш крыві майму Валадару."/>
+	<entry name="SistersOfBattle/DeathCultAssassin:HurtCount" value="1"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Idle#0" value="Дазволь мне стаць пакутніцай!"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Idle#1" value="Я мушу трэніравацца."/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Idle#2" value="З блаславеньня Інквізыцыі."/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Idle#3" value="Малю, асьвяці гэты клінок."/>
+	<entry name="SistersOfBattle/DeathCultAssassin:IdleCount" value="4"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Shaken#0" value="Ён — Бог. Ён — Бог!"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:ShakenCount" value="1"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Victory#0" value="Гэтая сьмерць дзеля цябе, Валадар."/>
+	<entry name="SistersOfBattle/DeathCultAssassin:VictoryCount" value="1"/>
+	<entry name="AdeptusMechanicus/KnightDestrier" value="SistersOfBattle/CerastusKnightLancer"/>
 	<entry name="AstraMilitarum/ArmoredSentinel" value="AstraMilitarum/ScoutSentinel"/>
+	<entry name="AstraMilitarum/TempestusAquilon" value="AstraMilitarum/TempestusScion"/>
+	<entry name="Necrons/OphydianDestroyer" value="Necrons/HeavyDestroyer"/>
 	<entry name="Necrons/SeraptekHeavyConstruct" value="Necrons/CanoptekScarab"/>
 	<entry name="Tyranids/Harpy" value="Tyranids/Carnifex"/>
+	<entry name="Tyranids/Neurolictor" value="Tyranids/Carnifex"/>
 </language>

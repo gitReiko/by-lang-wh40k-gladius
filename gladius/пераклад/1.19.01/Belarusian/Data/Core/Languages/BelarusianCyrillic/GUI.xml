@@ -9,6 +9,7 @@
 	<entry name="AddPlayerHint" value="Дадаць гульца."/>
 	<entry name="AdditionalContentAvailable" value="Дадатковы кантэнт даступны"/>
 	<entry name="Advanced" value="Пашыраныя"/>
+	<entry name="AdvancedParametersHint" value="Пашыраныя Параметры [<control name='Controls/LobbyAdvancedParameters'/>]"/>
 	<entry name="AdeptusMechanicusPlayerPowers" value="Слава Бога Машын"/>
 	<entry name="Agree" value="Згодзен"/>
 	<entry name="AgreeTermsAndConditionsHint" value="Я прачытаў і згодзен з умовамі."/>
@@ -19,16 +20,19 @@
 	<entry name="AvailableNow" value="Даступны Зараз"/>
 	<entry name="Back" value="Назад"/>
 	<entry name="Basic" value="Асноўныя"/>
+	<entry name="BasicParametersHint" value="Асноўныя Параметры [<control name='Controls/LobbyBasicParameters'/>]"/>
 	<entry name="Battle" value="Бітва"/>
 	<entry name="BindingHint" value="[Мыш Налева], каб зьмяніць прывязку. <br/> <style color = 'GUI / Yellow' /> [Мыш па Цэнтры], каб дадаць новую прывязку. <br/> <style color = 'GUI / Red' /> [Мыш Направа ], каб адвязаць."/>
 	<entry name="Buildings" value="Будынкі"/>
 	<entry name="BuildingsConstructed" value="Пабудаваных Будынкаў"/>
+	<entry name="BuildingSlotHint" value="[<control name='Controls/ToggleBuilding'/>] — уключыць або адключыць.<br/>[<control name='Controls/DismantleBuilding'/>] — разабраць."/>
 	<entry name="CannotDisembarkThisTurn" value="Нельга высадзіць на гэтым кроку."/>
 	<entry name="Cancel" value="Адмяніць"/>
 	<entry name="Cargo" value="Груз"/>
 	<entry name="Charges" value="Зарады"/>
 	<entry name="Charging" value="Зараджаецца"/>
 	<entry name="Chat" value="Чат"/>
+	<entry name="ChatHint" value="Чат [<control name='Controls/LobbyChat'/>]"/>
 	<entry name="ChooseResearch" value="Абярыце Дасьледаваньне"/>
 	<entry name="ChooseResearchHint" value="Абярыце мэту дасьледаваньня [<control name='Controls/NextTask'/>]."/>
 	<entry name="CityResources" value="Рэсурсы Горада"/>
@@ -38,6 +42,7 @@
 	<entry name="Community" value="Супольнасьць"/>
 	<entry name="Compendium" value="Кампендыум"/>
 	<entry name="CompendiumFlavor" value="Кампендыум захоўвае карысную інфармацыю пра гульню. Тут вы можаце прачытаць пра фракцыі, будынкі, адзінкі, атрымаць рады і шмат што іншае."/>
+	<entry name="CompendiumHint" value="<style name='Heading'/><string name='GUI/Compendium'/> [<control name='Controls/OpenCompendiumScreen'/>]<br/><style name='Default'/>Праглядзець зьвесткі пра фракцыі, адзінкі, будынкі ды іншае."/>
 	<entry name="Connect" value="Злучыць"/>
 	<entry name="ConnectEpicAccount" value="Падлучыць Epic Account"/>
 	<entry name="ConsumesAction" value="<icon height='20' texture='Icons/Attributes/Actions'/> <style color='GUI/Yellow'/>Расходуе дзеяньне<style color='Default'/>"/>
@@ -51,7 +56,8 @@
 	<entry name="Create" value="Стварыць"/>
 	<entry name="Credits" value="Пра Стваральнікаў"/>
 	<entry name="DLC" value="DLC"/>
-	<entry name="DLCNotEnabled" value="<style color='GUI/Red'/>%1% не ўлучаны для гэтай гульні. Уключыце яго ў пашыраных наладах гульнявога лобі перад пачаткам новай гульні."/>
+	<entry name="DLCHint" value="DLC [<control name='Controls/LobbyDLC'/>]"/>
+	<entry name="DLCNotEnabled" value="<style color='GUI/Red'/>%1% не ўлучаны для гэтай гульні. Уключыце яго на ўкладцы DLC ў гульнявым лобі перад пачаткам новай гульні."/>
 	<entry name="DLCNotInstalled" value="<style color='GUI/Red'/>%1% не ўсталяваны."/>
 	<entry name="DamageDealt" value="Нанесеная Шкода"/>
 	<entry name="DamageTaken" value="Атрыманая Шкода"/>
@@ -59,14 +65,17 @@
 	<entry name="Default" value="Па змаўчаньні"/>
 	<entry name="Defeated" value="Параза"/>
 	<entry name="Delete" value="Выдаліць"/>
+	<entry name="Density" value="Шчыльнасьць"/>
+	<entry name="DensityParametersHint" value="Параметры Шчыльнасьці [<control name='Controls/LobbyDensityParameters'/>]"/>
 	<entry name="Details" value="Дэталі"/>
 	<entry name="DirectConnect" value="Прамое Злучэньне"/>
-	<entry name="DisableBuildingHint" value="Адключыць будынак гэтага тыпу, каб вызваліць занятае насельніцтва."/>
+	<entry name="DisableBuildingHint" value="Адключыць будынак гэтага тыпу з найменшым прыбыткам, вызваліўшы занятае насельніцтва для іншых будынкаў.<br/><br/>Каб адключыць пэўны будынак, скарыстайцеся ягоным значком на мапе."/>
 	<entry name="DisableSimultaneousTurns" value="Адключыць Адначасовыя Крокі"/>
 	<entry name="DisableTips" value="Адключыць Падказкі"/>
 	<entry name="DisableTipsHint" value="Адключыць усплывальныя падказкі. Вы можаце ўключыць іх ізноў у панэлі налад."/>
 	<entry name="DisconnectEpicAccount" value="Адключыць Epic Account"/>
 	<entry name="Disconnected" value="Адключаны"/>
+	<entry name="DismantleBuildingHint" value="Разабраць будынак гэтага тыпу з найменшым патэнцыйным прыбыткам.<br/><br/>Каб разабраць пэўны будынак, скарыстайцеся ягоным значком на мапе."/>
 	<entry name="DismissReports" value="Адхіліць Усё (%1%)"/>
 	<entry name="DragToChangeLoadOrder" value="Перацягніце, каб зьмяніць прыярытэт загрузкі."/>
 	<entry name="DrukhariPlayerPowers" value="Цёмныя Дысцыпліны"/>
@@ -75,7 +84,7 @@
 	<entry name="EldarCityPowers" value="Шлях Азурыяна"/>
 	<entry name="EldarPlayerPowers" value="Кантроль Павуціны"/>
 	<entry name="Elite" value="Эліта"/>
-	<entry name="EnableBuildingHint" value="Уключыць будынак гэтага тыпу. Адправіць у яго насельніцтва."/>
+	<entry name="EnableBuildingHint" value="Уключыць будынак гэтага тыпу з найбольшым прыбыткам, накіраваўшы ў яго насельніцтва.<br/><br/>Каб уключыць пэўны будынак, скарыстайцеся ягоным значком на мапе."/>
 	<entry name="EnableMod" value="Уключыць мод."/>
 	<entry name="EnableSimultaneousTurns" value="Уключыць адначасныя крокі"/>
 	<entry name="EndTurn" value="Скончыць Крок"/>
@@ -149,6 +158,19 @@
 	<entry name="NoChargesRemaining" value="Не засталося зарадаў."/>
 	<entry name="NoFreeItemSlots" value="Бракуе свабоднага месца для прадметаў."/>
 	<entry name="NoResearchSelected" value="Дасьледаваньне Не Абрана"/>
+	<entry name="Notifications" value="Апавяшчэньні"/>
+	<entry name="NotificationsAll" value="Усе"/>
+	<entry name="NotificationsCategory" value="Катэгорыя"/>
+	<entry name="NotificationsCities" value="Гарады"/>
+	<entry name="NotificationsCombat" value="Бой"/>
+	<entry name="NotificationsDiplomacy" value="Дыпламатыя"/>
+	<entry name="NotificationsEmpty" value="Няма адпаведных апавяшчэньняў."/>
+	<entry name="NotificationsExploration" value="Выведка"/>
+	<entry name="NotificationsGoTo" value="Перайсьці да месца."/>
+	<entry name="NotificationsHint" value="<style name='Heading'/><string name='GUI/Notifications'/> [<control name='Controls/OpenNotificationsScreen'/>]<br/><style name='Default'/>Праглядзець ранейшыя апавяшчэньні."/>
+	<entry name="NotificationsResearch" value="Дасьледаваньні"/>
+	<entry name="NotificationsStory" value="Заданьні"/>
+	<entry name="NotificationsTurn" value="Крок %1%"/>
 	<entry name="NoValidTargets" value="Няма прыдатных цэляў."/>
 	<entry name="NotEnoughResources" value="Бракуе рэсурсаў."/>
 	<entry name="NotReady" value="Не Гатовы"/>
@@ -156,6 +178,7 @@
 	<entry name="OK" value="Добра"/>
 	<entry name="Objectives" value="Мэты"/>
 	<entry name="ObjectivesCompleted" value="Мэты дасягнуты"/>
+	<entry name="Off" value="Адключана"/>
 	<entry name="OnCooldown" value="На перазарадцы."/>
 	<entry name="OpenStore" value="Націсьніце, каб адкрыць краму."/>
 	<entry name="Operations" value="Аперацыі і Тактыкі"/>
@@ -182,6 +205,7 @@
 	<entry name="PleaseWait" value="Калі Ласка, Пачакайце…"/>
 	<entry name="PleaseWaitHint" value="Калі ласка, пачакайце іншых гульцоў."/>
 	<entry name="Quests" value="Заданьні"/>
+	<entry name="QuestsHint" value="<style name='Heading'/><string name='GUI/Quests'/> [<control name='Controls/OpenQuestsScreen'/>]<br/><style name='Default'/>Праглядзець дзейныя і выкананыя заданьні."/>
 	<entry name="QuickSelectFactionHint" value="Хуткі выбар фракцыі."/>
 	<entry name="Quit" value="Выхад"/>
 	<entry name="SacredRites" value="Сьвяшчэнныя Абрады"/>
@@ -202,6 +226,7 @@
 	<entry name="RequiresAction" value="<icon height='20' texture='Icons/Attributes/Actions'/> <style color='GUI/Yellow'/>Патрабуецца дзеяньне<style color='Default'/>"/>
 	<entry name="RequiresMovement" value="<icon height='20' texture='Icons/Attributes/Movement'/> <style color='GUI/Yellow'/>Патрабуецца рух<style color='Default'/>"/>
 	<entry name="Research" value="Дасьледаваньне"/>
+	<entry name="ResearchHint" value="<style name='Heading'/><string name='GUI/Research'/> [<control name='Controls/OpenResearchScreen'/>]<br/><style name='Default'/>Праглядзець тэхналогіі і выбраць дасьледаваньне."/>
 	<entry name="Resource" value="<icon texture='GUI/Bullet'/>%1%"/>
 	<entry name="ResourceAccumulated" value="<icon texture='GUI/Bullet'/>%1% набыта"/>
 	<entry name="ResourceFromAdjacentBuildings" value="    <icon texture='GUI/Bullet'/>%1% ад суседніх будынкаў"/>
@@ -231,6 +256,7 @@
 	<entry name="SaveGame" value="Захаваць Гульню"/>
 	<entry name="Scenarios" value="Сцэнарыі"/>
 	<entry name="Scores" value="Вынікі"/>
+	<entry name="Search" value="Пошук"/>
 	<entry name="SelectCityHint" value="Абраць горад."/>
 	<entry name="SelectColorHint" value="Абраць колер."/>
 	<entry name="SelectDifficultyHint" value="Абраць складанасьць."/>
@@ -250,6 +276,7 @@
 	<entry name="Spectating" value="Назіраньне"/>
 	<entry name="Start" value="Пачаць"/>
 	<entry name="Stats" value="Статыстыка"/>
+	<entry name="Steam" value="Steam"/>
 	<entry name="SteamWorkshop" value="Майстэрня Steam"/>
 	<entry name="Subscribe" value="Падпісацца"/>
 	<entry name="Surrender" value="Здацца"/>

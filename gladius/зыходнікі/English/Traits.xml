@@ -663,7 +663,7 @@
 	<entry name="Drukhari/BetrayalCultureFlavor" value="To the depraved Drukhari, it seems normal for a child betraying their parents into an eternity of torture just for the merest inkling of advantage. There is no trust in a Drukhari city, only power. The more powerful you are, the more will flock to your side."/>
 	<entry name="Drukhari/BetrayalCultureUpgrade" value="<string name='Upgrades/Drukhari/BetrayalCultureUpgrade'/>"/>
 	<entry name="Drukhari/BetrayalCultureUpgradeDescription" value="<string name='Upgrades/Drukhari/BetrayalCultureUpgradeDescription'/>"/>
-	<entry name="Drukhari/BetrayalCultureUpgradeFlavor" value="<string name='Upgrades/Drukhari/BetrayalCultureUpgradeDescription'/>"/>
+	<entry name="Drukhari/BetrayalCultureUpgradeFlavor" value="<string name='Upgrades/Drukhari/BetrayalCultureUpgradeFlavor'/>"/>
 	<entry name="Drukhari/BladeArtists" value="Blade Artists"/>
 	<entry name="Drukhari/BladeArtistsDescription" value="Increases the armour penetration in melee."/>
 	<entry name="Drukhari/BladeArtistsFlavor" value="Every denizen of Commorragh learns from a young age the value of blades, and all are adept in their usage, whether those wielded by their cruel hands or as part of their razor-edged armour."/>
@@ -693,7 +693,7 @@
 	<entry name="Drukhari/CorsairOutpostsFlavor" value="Though these townships appear like cities to the herd races, the Drukhari will not remain in them long unless they know there is wealth to be found nearby. But more successful raiding bases will attract more Drukhari, keen to get their share of the murder and pain."/>
 	<entry name="Drukhari/CorsairOutpostsUpgrade" value="<string name='Upgrades/Drukhari/CorsairOutpostsUpgrade'/>"/>
 	<entry name="Drukhari/CorsairOutpostsUpgradeDescription" value="<string name='Upgrades/Drukhari/CorsairOutpostsUpgradeDescription'/>"/>
-	<entry name="Drukhari/CorsairOutpostsUpgradeFlavor" value="<string name='Upgrades/Drukhari/CorsairOutpostsUpgradeDescription'/>"/>
+	<entry name="Drukhari/CorsairOutpostsUpgradeFlavor" value="<string name='Upgrades/Drukhari/CorsairOutpostsUpgradeFlavor'/>"/>
 	<entry name="Drukhari/Dodge" value="Dodge"/>
 	<entry name="Drukhari/DodgeDescription" value="Increases the melee damage reduction."/>
 	<entry name="Drukhari/DodgeFlavor" value="The diverse warriors – known as Hekatarii – within the Wych Cults wield a wildly divergent array of exotic tools to maim, entrap, slash and skewer. They wear little in the way of armour; their defence is their speed and agility, displaying their arrogance as they dodge the clumsy blows of the foe."/>
@@ -1372,6 +1372,9 @@
 	<entry name="Orks/CreateOrkoidFungusOnDeathFlavor" value="“Exhibit 27: a single 'spore' of xenos species #0451 'Ork'. Acolytes, you should note the fungoid texture and microhomuncular structures. We theorise that these 'spores' generate new 'Orks' in any sufficiently fertile setting. When an Ork reaches maturity (typically 30 minutes after emergence) it emits these constantly—but they are released en masse at the moment of death. Please don't drop it.”<br/>  — Lecture transcripts, Grigomen “Orklover” Delr, Rogue Trader and amateur Xenologist"/>
 	<entry name="Orks/CyborkImplants" value="<string name='Actions/Orks/CyborkImplants'/>"/>
 	<entry name="Orks/CyborkImplantsDescription" value="Increases the damage and damage reduction."/>
+	<entry name="Orks/EffigyTarget" value="<string name='Traits/Fearless'/>"/>
+	<entry name="Orks/EffigyTargetDescription" value="<string name='Traits/FearlessDescription'/>"/>
+	<entry name="Orks/EffigyTargetFlavor" value="<string name='Traits/FearlessFlavor'/>"/>
 	<entry name="Orks/ExtraBitz" value="<string name='Actions/Orks/ExtraBitz'/>"/>
 	<entry name="Orks/ExtraBitzDescription" value="Reduces the food, ore and energy upkeep."/>
 	<entry name="Orks/ExperimentalProcedure" value="<string name='Actions/Orks/ExperimentalProcedure'/>"/>
@@ -1677,6 +1680,9 @@
 	<entry name="SistersOfBattle/ThePassion" value="<string name='Actions/SistersOfBattle/ThePassion'/>"/>
 	<entry name="SistersOfBattle/ThePassionDescription" value="Increases the melee accuracy."/>
 	<entry name="SistersOfBattle/ThePassionFlavor" value="<string name='Actions/SistersOfBattle/ThePassionFlavor'/>"/>
+	<entry name="SistersOfBattle/UncannyReflexes" value="Uncanny Reflexes"/>
+	<entry name="SistersOfBattle/UncannyReflexesDescription" value="Increases invulnerable damage reduction."/>
+	<entry name="SistersOfBattle/UncannyReflexesFlavor" value="When hiding in the shadows fails, the Death Cultists have to rely on their preternatural ability to avoid danger - and the blessings of the Cult that they follow."/>
 	<entry name="SistersOfBattle/UsedActOfFaith" value="Used Act Of Faith"/>
 	<entry name="SistersOfBattle/UsedActOfFaithDescription" value="This unit used its act of faith ability this turn."/>
 	<entry name="SistersOfBattle/UsedActOfFaithFlavor" value="<string name='Traits/SistersOfBattle/UsedActOfFaithDescription'/>"/>
@@ -2093,6 +2099,9 @@
 	<entry name="Tyranids/LivingBatteringRam" value="<string name='Actions/Tyranids/LivingBatteringRam'/>"/>
 	<entry name="Tyranids/LivingBatteringRamDescription" value="Increases the damage."/>
 	<entry name="Tyranids/LivingBatteringRamFlavor" value="<string name='Actions/Tyranids/LivingBatteringRamFlavor'/>"/>
+	<entry name="Tyranids/HiddenInPlainSight" value="Hidden in Plain Sight"/>
+	<entry name="Tyranids/HiddenInPlainSightDescription" value="Can only be targeted by adjacent enemy units."/>
+	<entry name="Tyranids/HiddenInPlainSightFlavor" value="As an offshoot of the Lictor bioform, Neurolictors possess a nigh-supernatural ability to evade notice – which renders their sabotage all the more terrifying, as these insidious effects often seem to emerge from out of thin air."/>
 	<entry name="Tyranids/LongRangedDamage" value="Ocular Proliferation"/>
 	<entry name="Tyranids/LongRangedDamageDescription" value="Increases the armour penetration."/>
 	<entry name="Tyranids/LongRangedDamageFlavor" value="Targeting enemies at range can be difficult with simple binocular vision. A sensible adaptation is to increase the variety and number of ocular sensors available to the organism, to improve the targeting of all enemy types."/>
@@ -2102,6 +2111,9 @@
 	<entry name="Tyranids/MeleeDamage" value="Bioweapon Symbiosis"/>
 	<entry name="Tyranids/MeleeDamageDescription" value="Increases the armour penetration."/>
 	<entry name="Tyranids/MeleeDamageFlavor" value="When the Tyranids were first encountered, particularly their forerunners the Zoats, their weaponry was typically a range of separate organisms. As time has gone by, the Tyranids and their weapons have grown closer together."/>
+	<entry name="Tyranids/NeurolictorInvulnerableSave" value="<string name='Traits/Tyranids/PsychicBarrier'/>"/>
+	<entry name="Tyranids/NeurolictorInvulnerableSaveDescription" value="Increases the invulnerable damage reduction."/>
+	<entry name="Tyranids/NeurolictorInvulnerableSaveFlavor" value="Confounding its prey’s perceptions is natural to the Neurolictor. Combined with its formidable psychic defenses, it is a brave warrior that attempts to take down this neural assassin."/>
 	<entry name="Tyranids/Onslaught" value="<string name='Actions/Tyranids/Onslaught'/>"/>
 	<entry name="Tyranids/OnslaughtDescription" value="Increases the movement."/>
 	<entry name="Tyranids/OnslaughtFlavor" value="<string name='Actions/Tyranids/OnslaughtFlavor'/>"/>
@@ -2116,10 +2128,13 @@
 	<entry name="Tyranids/ProductionBuildingUpkeepFlavor" value="A simple shift in the structure of the great organisms that make up the Tyranid hive, birthing canals are something like biological production lines, enabling many creatures to be produced in parallel without the direct oversight of the Hive Mind."/>
 	<entry name="Tyranids/PsychicBarrier" value="Psychic Barrier"/>
 	<entry name="Tyranids/PsychicBarrierDescription" value="Increases the invulnerable damage reduction."/>
-	<entry name="Tyranids/PsychicBarrierFlavor" value="Tyranid horrors the size of the Maleceptor are not without inherent defenses. But beyond its sheer bulk and resilient armour, the Malceptor also projects a formidable psychic barrier, capable of vaporizing or deflecting bullets and energy bolts fired at it before they strike it."/>
+	<entry name="Tyranids/PsychicBarrierFlavor" value="Tyranid horrors the size of the Maleceptor are not without inherent defenses. But beyond its sheer bulk and resilient armour, the Maleceptor also projects a formidable psychic barrier, capable of vaporizing or deflecting bullets and energy bolts fired at it before they strike it."/>
 	<entry name="Tyranids/PsychicOverload" value="<string name='Actions/Tyranids/PsychicOverload'/>"/>
 	<entry name="Tyranids/PsychicOverloadDescription" value="Hits with increased accuracy."/>
 	<entry name="Tyranids/PsychicOverloadFlavor" value="The ethereal pseudopods projected by a Maleceptor’s encephalic tissue are manifestations of the Shadow in the Warp itself, the Hive Mind’s nullifying psychic presence. If these should even brush a weakened opponent’s consciousness, they will directly experience the horrifying immensity of that immanence—and die rapidly, horribly and explosively."/>
+	<entry name="Tyranids/PsychologicalSabotageTarget" value="<string name='Actions/Tyranids/PsychologicalSabotage'/>"/>
+	<entry name="Tyranids/PsychologicalSabotageTargetDescription" value="Reduces the accuracy if broken. Increases the damage taken from Tyranid units."/>
+	<entry name="Tyranids/PsychologicalSabotageTargetFlavor" value="<string name='Actions/Tyranids/PsychologicalSabotageFlavor'/>"/>
 	<entry name="Tyranids/RakingStrike" value="Raking Strike"/>
 	<entry name="Tyranids/RakingStrikeDescription" value="Increases the Hive Crone's melee attacks. Additionally increases the melee attacks against flyers."/>
 	<entry name="Tyranids/RakingStrikeFlavor" value="Lengthening and hardening the bladed spurs on a Hive Crone's underside allows it to perform lethal fly-by strikes against enemies. In addition, sharpened wingtips enable the Crone to accurately target enemy pilots."/>

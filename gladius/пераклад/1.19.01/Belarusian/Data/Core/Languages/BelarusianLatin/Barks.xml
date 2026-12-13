@@ -797,7 +797,6 @@
     <entry name="AstraMilitarum/TechpriestEnginseer:VictoryCount" value="1"/>
     <entry name="AstraMilitarum/TechpriestEnginseer:WireWeed#0" value="Bijadrot — heta takoje ščaście. My pavinny jaho skapijavać."/>
     <entry name="AstraMilitarum/TechpriestEnginseer:WireWeedCount" value="1"/>
-    <entry name="AstraMilitarum/TempestusScion" value="AstraMilitarum/Guardsman"/>
     <entry name="AstraMilitarum/Thunderbolt:AlliedFaction:SpaceMarines#0" value="Niešta bliskučaje ŭnizie!"/>
     <entry name="AstraMilitarum/Thunderbolt:AlliedFaction:SpaceMarinesCount" value="1"/>
     <entry name="AstraMilitarum/Thunderbolt:AlliedUnit:AstraMilitarum/MarauderBomber#0" value="Nam, lotčykam, treba trymacca razam!"/>
@@ -1000,6 +999,7 @@
     <entry name="Necrons/Lord:Shaken#1" value="Staražytnyja navučyli ich dobra."/>
 	<entry name="Necrons/Lord:ShakenCount" value="2"/>
 	<entry name="Necrons/Lord:Victory#0" value="Adčaj i śmierć."/>
+	<entry name="Necrons/Lord:VictoryCount" value="1"/>
     <entry name="Necrons/Monolith:Attack#0" value="Čaścinkavaja puha razhornuta."/>
     <entry name="Necrons/Monolith:AttackCount" value="1"/>
     <entry name="Necrons/Monolith:Broken#0" value="Adychodzim… pavolna."/>
@@ -1119,8 +1119,8 @@
     <entry name="Necrons/Warrior:EnemyUnit:Neutral/EnslaverCount" value="1"/>
     <entry name="Necrons/Warrior:EnemyUnit:Neutral/KastelanRobot#0" value="Ci ździekujucca z nas ludzi? Takija rasčaravalnyja kopii."/>
     <entry name="Necrons/Warrior:EnemyUnit:Neutral/KastelanRobotCount" value="1"/>
-    <entry name="Necrons/Warrior:EnemyUnit:Neutral/KhorneLordOfSkulls#0" value="1"/>
-    <entry name="Necrons/Warrior:EnemyUnit:Neutral/KhorneLordOfSkullsCount" value="Datčyki admaŭlajuć! Nieviadomaje, nieviadomaje, nieviadomaje."/>
+    <entry name="Necrons/Warrior:EnemyUnit:Neutral/KhorneLordOfSkulls#0" value="Datčyki admaŭlajuć! Nieviadomaje, nieviadomaje, nieviadomaje."/>
+    <entry name="Necrons/Warrior:EnemyUnit:Neutral/KhorneLordOfSkullsCount" value="1"/>
     <entry name="Necrons/Warrior:EnemyUnit:Neutral/Psychneuein#0" value="Miehafaŭna. Pahroza tolki dla arhaničnych ras."/>
     <entry name="Necrons/Warrior:EnemyUnit:Neutral/PsychneueinCount" value="1"/>
     <entry name="Necrons/Warrior:Hurt#0" value="Paškodžańni pieravyšajuć čakańni… pratakoły vykliku?"/>
@@ -4029,26 +4029,26 @@
     <entry name="AdeptusMechanicus/ArmigerHelverin:ShakenCount" value="1"/>
     <entry name="AdeptusMechanicus/ArmigerHelverin:Victory#0" value="Čakana dla Rycara."/>
     <entry name="AdeptusMechanicus/ArmigerHelverin:VictoryCount" value="1"/>
-    <entry name="ChaosSpaceMarines/PlagueMarines:Attack#0" value="Za Dziadulu Nurhła!"/>
-    <entry name="ChaosSpaceMarines/PlagueMarines:Attack#1" value="Pašyrajem epidemii…"/>
-    <entry name="ChaosSpaceMarines/PlagueMarines:Attack#2" value="Chaleru na vas!"/>
-    <entry name="ChaosSpaceMarines/PlagueMarines:Attack#3" value="Darunki niasiem…"/>
-    <entry name="ChaosSpaceMarines/PlagueMarines:AttackCount" value="4"/>
-    <entry name="ChaosSpaceMarines/PlagueMarines:Broken#0" value="Słabaki! Jak vy śmiejecie?"/>
-    <entry name="ChaosSpaceMarines/PlagueMarines:BrokenCount" value="1"/>
-    <entry name="ChaosSpaceMarines/PlagueMarines:Hurt#0" value="Našyja cieły nie adčuvajuć bolu."/>
-    <entry name="ChaosSpaceMarines/PlagueMarines:HurtCount" value="1"/>
-    <entry name="ChaosSpaceMarines/PlagueMarines:Idle#0" value="Vyłučajem śmiarotnyja radaści."/>
-    <entry name="ChaosSpaceMarines/PlagueMarines:Idle#1" value="Tyfus błasłaviŭ nas."/>
-    <entry name="ChaosSpaceMarines/PlagueMarines:Idle#2" value="Ja pamiataju… Ajzenštajna…"/>
-    <entry name="ChaosSpaceMarines/PlagueMarines:Idle#3" value="Hnoj i chvała!"/>
-    <entry name="ChaosSpaceMarines/PlagueMarines:IdleCount" value="4"/>
-    <entry name="ChaosSpaceMarines/PlagueMarines:Shaken#0" value="Hnojnyja naryvy łopnuli, voj!"/>
-    <entry name="ChaosSpaceMarines/PlagueMarines:ShakenCount" value="1"/>
-    <entry name="ChaosSpaceMarines/PlagueMarines:Victory#0" value="Dziadula, prymi hetuju dušu jak naš darunak!"/>
-    <entry name="ChaosSpaceMarines/PlagueMarines:VictoryCount" value="1"/>
-    <entry name="ChaosSpaceMarines/PlagueMarines:EnemyFaction:SpaceMarines#0" value=""/>
-    <entry name="ChaosSpaceMarines/PlagueMarines:EnemyFaction:SpaceMarinesCount" value="1"/>
+    <entry name="ChaosSpaceMarines/PlagueMarine:Attack#0" value="Za Dziadulu Nurhła!"/>
+    <entry name="ChaosSpaceMarines/PlagueMarine:Attack#1" value="Pašyrajem epidemii…"/>
+    <entry name="ChaosSpaceMarines/PlagueMarine:Attack#2" value="Chaleru na vas!"/>
+    <entry name="ChaosSpaceMarines/PlagueMarine:Attack#3" value="Darunki niasiem…"/>
+    <entry name="ChaosSpaceMarines/PlagueMarine:AttackCount" value="4"/>
+    <entry name="ChaosSpaceMarines/PlagueMarine:Broken#0" value="Słabaki! Jak vy śmiejecie?"/>
+    <entry name="ChaosSpaceMarines/PlagueMarine:BrokenCount" value="1"/>
+    <entry name="ChaosSpaceMarines/PlagueMarine:Hurt#0" value="Našyja cieły nie adčuvajuć bolu."/>
+    <entry name="ChaosSpaceMarines/PlagueMarine:HurtCount" value="1"/>
+    <entry name="ChaosSpaceMarines/PlagueMarine:Idle#0" value="Vyłučajem śmiarotnyja radaści."/>
+    <entry name="ChaosSpaceMarines/PlagueMarine:Idle#1" value="Tyfus błasłaviŭ nas."/>
+    <entry name="ChaosSpaceMarines/PlagueMarine:Idle#2" value="Ja pamiataju… Ajzenštajna…"/>
+    <entry name="ChaosSpaceMarines/PlagueMarine:Idle#3" value="Hnoj i chvała!"/>
+    <entry name="ChaosSpaceMarines/PlagueMarine:IdleCount" value="4"/>
+    <entry name="ChaosSpaceMarines/PlagueMarine:Shaken#0" value="Hnojnyja naryvy łopnuli, voj!"/>
+    <entry name="ChaosSpaceMarines/PlagueMarine:ShakenCount" value="1"/>
+    <entry name="ChaosSpaceMarines/PlagueMarine:Victory#0" value="Dziadula, prymi hetuju dušu jak naš darunak!"/>
+    <entry name="ChaosSpaceMarines/PlagueMarine:VictoryCount" value="1"/>
+    <entry name="ChaosSpaceMarines/PlagueMarine:EnemyFaction:SpaceMarines#0" value=""/>
+    <entry name="ChaosSpaceMarines/PlagueMarine:EnemyFaction:SpaceMarinesCount" value="1"/>
     <entry name="SistersOfBattle/Seraphim" value="SistersOfBattle/Zephyrim"/>
     <entry name="Tau/KrootoxRider" value="Neutral/KrootoxRampager"/>
     <entry name="Tau/KrootoxRampager:Attack#0" value="Žry! Žry ich usich!"/>
@@ -4165,7 +4165,87 @@
     <entry name="SistersOfBattle/CelestianInsidiant:ShakenCount" value="1"/>
     <entry name="SistersOfBattle/CelestianInsidiant:Victory#0" value="U piekła, jeretyk."/>
 	<entry name="SistersOfBattle/CelestianInsidiant:VictoryCount" value="1"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Attack#0" value="Pasprabuj uciačy!"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Attack#1" value="Vyražam vašyja sercy!"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Attack#2" value="Uciakajcie, słabaki, uciakajcie!"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Attack#3" value="My spapialim hety śviet!"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:AttackCount" value="4"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Broken#0" value="Pabili! Raźbili!"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:BrokenCount" value="1"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Hurt#0" value="Ja žyvu, ja pamiraju."/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:HurtCount" value="1"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Idle#0" value="Trymaju vysokija abaroty!"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Idle#1" value="Nadzieja — pamyłka."/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Idle#2" value="Praklataja planeta."/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Idle#3" value="Ja prallu ichnuju kroŭ!"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:IdleCount" value="4"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Shaken#0" value="Napierad! Chutčej!"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:ShakenCount" value="1"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Victory#0" value="Hladzicie, naśmiešlivyja bahi!"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:VictoryCount" value="1"/>
+	<entry name="Eldar/SwoopingHawk:Attack#0" value="Tvaja vina vydaje ciabie."/>
+	<entry name="Eldar/SwoopingHawk:Attack#1" value="My — prysud!"/>
+	<entry name="Eldar/SwoopingHawk:Attack#2" value="Na poklič Bacharota!"/>
+	<entry name="Eldar/SwoopingHawk:Attack#3" value="Ustupaju ŭ boj—"/>
+	<entry name="Eldar/SwoopingHawk:AttackCount" value="4"/>
+	<entry name="Eldar/SwoopingHawk:Broken#0" value="Vobłaki schavajuć nas!"/>
+	<entry name="Eldar/SwoopingHawk:BrokenCount" value="1"/>
+	<entry name="Eldar/SwoopingHawk:Hurt#0" value="My smutkujem pa joj."/>
+	<entry name="Eldar/SwoopingHawk:HurtCount" value="1"/>
+	<entry name="Eldar/SwoopingHawk:Idle#0" value="Zhadajcie Stralalnyja Zorki daŭnich časoŭ..."/>
+	<entry name="Eldar/SwoopingHawk:Idle#1" value="...Tron Raptara."/>
+	<entry name="Eldar/SwoopingHawk:Idle#2" value="My čakajem, kab rynucca ŭniz."/>
+	<entry name="Eldar/SwoopingHawk:Idle#3" value="Siadzim, skłaŭšy kryły."/>
+	<entry name="Eldar/SwoopingHawk:IdleCount" value="4"/>
+	<entry name="Eldar/SwoopingHawk:Shaken#0" value="Ci pryjšoŭ naš čas?"/>
+	<entry name="Eldar/SwoopingHawk:ShakenCount" value="1"/>
+	<entry name="Eldar/SwoopingHawk:Victory#0" value="Ciapier — padła."/>
+	<entry name="Eldar/SwoopingHawk:VictoryCount" value="1"/>
+	<entry name="Orks/Stompa:Attack#0" value="VAAAHCH!"/>
+	<entry name="Orks/Stompa:Attack#1" value="ŁUPCUJU!"/>
+	<entry name="Orks/Stompa:Attack#2" value="DAKKA DAKKA!"/>
+	<entry name="Orks/Stompa:Attack#3" value="HORK CIBI CHOČA!"/>
+	<entry name="Orks/Stompa:AttackCount" value="4"/>
+	<entry name="Orks/Stompa:Broken#0" value="Nu vo, bolš ni varušymsia!"/>
+	<entry name="Orks/Stompa:BrokenCount" value="1"/>
+	<entry name="Orks/Stompa:EnemyUnit:AdeptusMechanicus/KnightDestrier#0" value="Vializnaja blašnka! Vo budzie šapraŭdnaja bojka, chłopcy!"/>
+	<entry name="Orks/Stompa:EnemyUnit:AdeptusMechanicus/KnightDestrierCount" value="1"/>
+	<entry name="Orks/Stompa:EnemyUnit:SistersOfBattle/CerastusKnightLancer#0" value="Vializnaja blašnka! Vo budzie šapraŭdnaja bojka, chłopcy!"/>
+	<entry name="Orks/Stompa:EnemyUnit:SistersOfBattle/CerastusKnightLancerCount" value="1"/>
+	<entry name="Orks/Stompa:Hurt#0" value="A eta dzirka tut i była?"/>
+	<entry name="Orks/Stompa:HurtCount" value="1"/>
+	<entry name="Orks/Stompa:Idle#0" value="Nu, pašli!"/>
+	<entry name="Orks/Stompa:Idle#1" value="U chvału Morka!"/>
+	<entry name="Orks/Stompa:Idle#2" value="Hm. Treba bolš štralałak!"/>
+	<entry name="Orks/Stompa:Idle#3" value="Niama kaho raštruščyć? Nuuudna!"/>
+	<entry name="Orks/Stompa:IdleCount" value="4"/>
+	<entry name="Orks/Stompa:Shaken#0" value="NU DAVAJCIE!"/>
+	<entry name="Orks/Stompa:ShakenCount" value="1"/>
+	<entry name="Orks/Stompa:Victory#0" value="VAAAAAAHCH!"/>
+	<entry name="Orks/Stompa:VictoryCount" value="1"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Attack#0" value="Achviara Impierataru!"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Attack#1" value="Kroŭ dziela... Impieratara."/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Attack#2" value="Vyprabuj svaju vieru!"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Attack#3" value="Pamazanyja klinki!"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:AttackCount" value="4"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Broken#0" value="Nam kaniec!"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:BrokenCount" value="1"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Hurt#0" value="Dobra. Bolš kryvi majmu Vaładaru."/>
+	<entry name="SistersOfBattle/DeathCultAssassin:HurtCount" value="1"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Idle#0" value="Dazvol mnie stać pakutnicaj!"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Idle#1" value="Ja mušu treniravacca."/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Idle#2" value="Z błasłavieńnia Inkvizycyi."/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Idle#3" value="Malu, aśviaci hety klinok."/>
+	<entry name="SistersOfBattle/DeathCultAssassin:IdleCount" value="4"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Shaken#0" value="Jon — Boh. Jon — Boh!"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:ShakenCount" value="1"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Victory#0" value="Hetaja śmierć dziela ciabie, Vaładar."/>
+	<entry name="SistersOfBattle/DeathCultAssassin:VictoryCount" value="1"/>
+	<entry name="AdeptusMechanicus/KnightDestrier" value="SistersOfBattle/CerastusKnightLancer"/>
 	<entry name="AstraMilitarum/ArmoredSentinel" value="AstraMilitarum/ScoutSentinel"/>
+	<entry name="AstraMilitarum/TempestusAquilon" value="AstraMilitarum/TempestusScion"/>
+	<entry name="Necrons/OphydianDestroyer" value="Necrons/HeavyDestroyer"/>
 	<entry name="Necrons/SeraptekHeavyConstruct" value="Necrons/CanoptekScarab"/>
 	<entry name="Tyranids/Harpy" value="Tyranids/Carnifex"/>
+	<entry name="Tyranids/Neurolictor" value="Tyranids/Carnifex"/>
 </language>

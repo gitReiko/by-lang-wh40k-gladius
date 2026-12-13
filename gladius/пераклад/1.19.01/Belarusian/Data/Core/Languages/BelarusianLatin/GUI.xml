@@ -9,6 +9,7 @@
 	<entry name="AddPlayerHint" value="Dadać hulca."/>
 	<entry name="AdditionalContentAvailable" value="Dadatkovy kantent dastupny"/>
 	<entry name="Advanced" value="Pašyranyja"/>
+	<entry name="AdvancedParametersHint" value="Pašyranyja Paramietry [<control name='Controls/LobbyAdvancedParameters'/>]"/>
 	<entry name="AdeptusMechanicusPlayerPowers" value="Słava Boha Mašyn"/>
 	<entry name="Agree" value="Zhodzien"/>
 	<entry name="AgreeTermsAndConditionsHint" value="Ja pračytaŭ i zhodzien z umovami."/>
@@ -19,16 +20,19 @@
 	<entry name="AvailableNow" value="Dastupny Zaraz"/>
 	<entry name="Back" value="Nazad"/>
 	<entry name="Basic" value="Asnoŭnyja"/>
+	<entry name="BasicParametersHint" value="Asnoŭnyja Paramietry [<control name='Controls/LobbyBasicParameters'/>]"/>
 	<entry name="Battle" value="Bitva"/>
 	<entry name="BindingHint" value="[Myš Naleva], kab źmianić pryviazku. <br/> <style color = 'GUI / Yellow' /> [Myš pa Centry], kab dadać novuju pryviazku. <br/> <style color = 'GUI / Red' /> [Myš Naprava ], kab adviazać."/>
 	<entry name="Buildings" value="Budynki"/>
 	<entry name="BuildingsConstructed" value="Pabudavanych Budynkaŭ"/>
+	<entry name="BuildingSlotHint" value="[<control name='Controls/ToggleBuilding'/>] — uklučyć abo adklučyć.<br/>[<control name='Controls/DismantleBuilding'/>] — razabrać."/>
 	<entry name="CannotDisembarkThisTurn" value="Nielha vysadzić na hetym kroku."/>
 	<entry name="Cancel" value="Admianić"/>
 	<entry name="Cargo" value="Hruz"/>
 	<entry name="Charges" value="Zarady"/>
 	<entry name="Charging" value="Zaradžajecca"/>
 	<entry name="Chat" value="Čat"/>
+	<entry name="ChatHint" value="Čat [<control name='Controls/LobbyChat'/>]"/>
 	<entry name="ChooseResearch" value="Abiarycie Daśledavańnie"/>
 	<entry name="ChooseResearchHint" value="Abiarycie metu daśledavańnia [<control name='Controls/NextTask'/>]."/>
 	<entry name="CityResources" value="Resursy Horada"/>
@@ -38,6 +42,7 @@
 	<entry name="Community" value="Supolnaść"/>
 	<entry name="Compendium" value="Kampiendyum"/>
 	<entry name="CompendiumFlavor" value="Kampiendyum zachoŭvaje karysnuju infarmacyju pra hulniu. Tut vy možacie pračytać pra frakcyi, budynki, adzinki, atrymać rady i šmat što inšaje."/>
+	<entry name="CompendiumHint" value="<style name='Heading'/><string name='GUI/Compendium'/> [<control name='Controls/OpenCompendiumScreen'/>]<br/><style name='Default'/>Prahladzieć źviestki pra frakcyi, adzinki, budynki dy inšaje."/>
 	<entry name="Connect" value="Złučyć"/>
 	<entry name="ConnectEpicAccount" value="Padłučyć Epic Account"/>
 	<entry name="ConsumesAction" value="<icon height='20' texture='Icons/Attributes/Actions'/> <style color='GUI/Yellow'/>Raschoduje dziejańnie<style color='Default'/>"/>
@@ -51,7 +56,8 @@
 	<entry name="Create" value="Stvaryć"/>
 	<entry name="Credits" value="Pra Stvaralnikaŭ"/>
 	<entry name="DLC" value="DLC"/>
-	<entry name="DLCNotEnabled" value="<style color='GUI/Red'/>%1% nie ŭłučany dla hetaj hulni. Uklučycie jaho ŭ pašyranych naładach hulniavoha łobi pierad pačatkam novaj hulni."/>
+	<entry name="DLCHint" value="DLC [<control name='Controls/LobbyDLC'/>]"/>
+	<entry name="DLCNotEnabled" value="<style color='GUI/Red'/>%1% nie ŭłučany dla hetaj hulni. Uklučycie jaho na ŭkładcy DLC ŭ hulniavym łobi pierad pačatkam novaj hulni."/>
 	<entry name="DLCNotInstalled" value="<style color='GUI/Red'/>%1% nie ŭstalavany."/>
 	<entry name="DamageDealt" value="Naniesienaja Škoda"/>
 	<entry name="DamageTaken" value="Atrymanaja Škoda"/>
@@ -59,14 +65,17 @@
 	<entry name="Default" value="Pa zmaŭčańni"/>
 	<entry name="Defeated" value="Paraza"/>
 	<entry name="Delete" value="Vydalić"/>
+	<entry name="Density" value="Ščylnaść"/>
+	<entry name="DensityParametersHint" value="Paramietry Ščylnaści [<control name='Controls/LobbyDensityParameters'/>]"/>
 	<entry name="Details" value="Detali"/>
 	<entry name="DirectConnect" value="Pramoje Złučeńnie"/>
-	<entry name="DisableBuildingHint" value="Adklučyć budynak hetaha typu, kab vyzvalić zaniataje nasielnictva."/>
+	<entry name="DisableBuildingHint" value="Adklučyć budynak hetaha typu z najmienšym prybytkam, vyzvaliŭšy zaniataje nasielnictva dla inšych budynkaŭ.<br/><br/>Kab adklučyć peŭny budynak, skarystajciesia jahonym značkom na mapie."/>
 	<entry name="DisableSimultaneousTurns" value="Adklučyć Adnačasovyja Kroki"/>
 	<entry name="DisableTips" value="Adklučyć Padkazki"/>
 	<entry name="DisableTipsHint" value="Adklučyć uspłyvalnyja padkazki. Vy možacie ŭklučyć ich iznoŭ u paneli naład."/>
 	<entry name="DisconnectEpicAccount" value="Adklučyć Epic Account"/>
 	<entry name="Disconnected" value="Adklučany"/>
+	<entry name="DismantleBuildingHint" value="Razabrać budynak hetaha typu z najmienšym patencyjnym prybytkam.<br/><br/>Kab razabrać peŭny budynak, skarystajciesia jahonym značkom na mapie."/>
 	<entry name="DismissReports" value="Adchilić Usio (%1%)"/>
 	<entry name="DragToChangeLoadOrder" value="Pieraciahnicie, kab źmianić pryjarytet zahruzki."/>
 	<entry name="DrukhariPlayerPowers" value="Ciomnyja Dyscypliny"/>
@@ -75,7 +84,7 @@
 	<entry name="EldarCityPowers" value="Šlach Azuryjana"/>
 	<entry name="EldarPlayerPowers" value="Kantrol Pavuciny"/>
 	<entry name="Elite" value="Elita"/>
-	<entry name="EnableBuildingHint" value="Uklučyć budynak hetaha typu. Adpravić u jaho nasielnictva."/>
+	<entry name="EnableBuildingHint" value="Uklučyć budynak hetaha typu z najbolšym prybytkam, nakiravaŭšy ŭ jaho nasielnictva.<br/><br/>Kab uklučyć peŭny budynak, skarystajciesia jahonym značkom na mapie."/>
 	<entry name="EnableMod" value="Uklučyć mod."/>
 	<entry name="EnableSimultaneousTurns" value="Uklučyć adnačasnyja kroki"/>
 	<entry name="EndTurn" value="Skončyć Krok"/>
@@ -149,6 +158,19 @@
 	<entry name="NoChargesRemaining" value="Nie zastałosia zaradaŭ."/>
 	<entry name="NoFreeItemSlots" value="Brakuje svabodnaha miesca dla pradmietaŭ."/>
 	<entry name="NoResearchSelected" value="Daśledavańnie Nie Abrana"/>
+	<entry name="Notifications" value="Apaviaščeńni"/>
+	<entry name="NotificationsAll" value="Usie"/>
+	<entry name="NotificationsCategory" value="Katehoryja"/>
+	<entry name="NotificationsCities" value="Harady"/>
+	<entry name="NotificationsCombat" value="Boj"/>
+	<entry name="NotificationsDiplomacy" value="Dypłamatyja"/>
+	<entry name="NotificationsEmpty" value="Niama adpaviednych apaviaščeńniaŭ."/>
+	<entry name="NotificationsExploration" value="Vyviedka"/>
+	<entry name="NotificationsGoTo" value="Pierajści da miesca."/>
+	<entry name="NotificationsHint" value="<style name='Heading'/><string name='GUI/Notifications'/> [<control name='Controls/OpenNotificationsScreen'/>]<br/><style name='Default'/>Prahladzieć raniejšyja apaviaščeńni."/>
+	<entry name="NotificationsResearch" value="Daśledavańni"/>
+	<entry name="NotificationsStory" value="Zadańni"/>
+	<entry name="NotificationsTurn" value="Krok %1%"/>
 	<entry name="NoValidTargets" value="Niama prydatnych celaŭ."/>
 	<entry name="NotEnoughResources" value="Brakuje resursaŭ."/>
 	<entry name="NotReady" value="Nie Hatovy"/>
@@ -156,6 +178,7 @@
 	<entry name="OK" value="Dobra"/>
 	<entry name="Objectives" value="Mety"/>
 	<entry name="ObjectivesCompleted" value="Mety dasiahnuty"/>
+	<entry name="Off" value="Adklučana"/>
 	<entry name="OnCooldown" value="Na pierazaradcy."/>
 	<entry name="OpenStore" value="Naciśnicie, kab adkryć kramu."/>
 	<entry name="Operations" value="Apieracyi i Taktyki"/>
@@ -182,6 +205,7 @@
 	<entry name="PleaseWait" value="Kali Łaska, Pačakajcie…"/>
 	<entry name="PleaseWaitHint" value="Kali łaska, pačakajcie inšych hulcoŭ."/>
 	<entry name="Quests" value="Zadańni"/>
+	<entry name="QuestsHint" value="<style name='Heading'/><string name='GUI/Quests'/> [<control name='Controls/OpenQuestsScreen'/>]<br/><style name='Default'/>Prahladzieć dziejnyja i vykananyja zadańni."/>
 	<entry name="QuickSelectFactionHint" value="Chutki vybar frakcyi."/>
 	<entry name="Quit" value="Vychad"/>
 	<entry name="SacredRites" value="Śviaščennyja Abrady"/>
@@ -202,6 +226,7 @@
 	<entry name="RequiresAction" value="<icon height='20' texture='Icons/Attributes/Actions'/> <style color='GUI/Yellow'/>Patrabujecca dziejańnie<style color='Default'/>"/>
 	<entry name="RequiresMovement" value="<icon height='20' texture='Icons/Attributes/Movement'/> <style color='GUI/Yellow'/>Patrabujecca ruch<style color='Default'/>"/>
 	<entry name="Research" value="Daśledavańnie"/>
+	<entry name="ResearchHint" value="<style name='Heading'/><string name='GUI/Research'/> [<control name='Controls/OpenResearchScreen'/>]<br/><style name='Default'/>Prahladzieć technałohii i vybrać daśledavańnie."/>
 	<entry name="Resource" value="<icon texture='GUI/Bullet'/>%1%"/>
 	<entry name="ResourceAccumulated" value="<icon texture='GUI/Bullet'/>%1% nabyta"/>
 	<entry name="ResourceFromAdjacentBuildings" value="    <icon texture='GUI/Bullet'/>%1% ad susiednich budynkaŭ"/>
@@ -231,6 +256,7 @@
 	<entry name="SaveGame" value="Zachavać Hulniu"/>
 	<entry name="Scenarios" value="Scenaryi"/>
 	<entry name="Scores" value="Vyniki"/>
+	<entry name="Search" value="Pošuk"/>
 	<entry name="SelectCityHint" value="Abrać horad."/>
 	<entry name="SelectColorHint" value="Abrać koler."/>
 	<entry name="SelectDifficultyHint" value="Abrać składanaść."/>
@@ -250,6 +276,7 @@
 	<entry name="Spectating" value="Nazirańnie"/>
 	<entry name="Start" value="Pačać"/>
 	<entry name="Stats" value="Statystyka"/>
+	<entry name="Steam" value="Steam"/>
 	<entry name="SteamWorkshop" value="Majsternia Steam"/>
 	<entry name="Subscribe" value="Padpisacca"/>
 	<entry name="Surrender" value="Zdacca"/>

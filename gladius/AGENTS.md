@@ -4,9 +4,9 @@ The root `AGENTS.md` contains shared language and terminology rules. These instr
 
 ## Working files
 
-- Work with the latest version **present in the repository** under `gladius/пераклад/`. Compare numeric version components, not alphabetical order or modification dates: `1.10.0` is newer than `1.9.3`. The latest version when these instructions were written was `1.18.1`; determine it again before working.
+- Work with the latest version **present in the repository** under `gladius/пераклад/`. Compare numeric version components, not alphabetical order or modification dates: `1.10.0` is newer than `1.9.3`. The latest version when these instructions were written was `1.19.01`; determine it again before working.
 - Other versions are archives: read them for comparison, but do not edit them without an explicit request. Do not create a new version when the task is to improve the current one.
-- English originals are in `gladius/зыходнікі/English/*.xml` and `gladius/зыходнікі/srt/*.English.srt`. Do not change them while translating. The directory name does not establish their game version; verify that they match the target version when updating.
+- For the current `1.19.01` update, the new English XML baseline is `gladius/зыходнікі new/English/*.xml`; `gladius/зыходнікі/English/*.xml` is the old baseline. Keep both unchanged. English originals are otherwise in `gladius/зыходнікі/English/*.xml` and `gladius/зыходнікі/srt/*.English.srt`. Do not change them while translating. The directory name does not establish their game version; verify that they match the target version when updating.
 - In the latest version, language files are under `gladius/пераклад/<version>/Belarusian/Data/Core/Languages/BelarusianCyrillic/` and the sibling `BelarusianLatin/`. Subtitles are under `gladius/пераклад/<version>/Belarusian/Data/Cinematics/Clips/Intros/`. Check actual paths: archived versions have different layouts.
 - Translate into `BelarusianCyrillic`. Follow the root rules for explicitly requested Latin-script work; do not independently romanize text or automatically synchronize `BelarusianLatin`.
 - Within a release's `Belarusian/` directory, `Data/Core/Languages/Languages.xml`, `Data/GUI/LabelStyles/`, fonts, images and `SteamID.txt` are mod settings and assets; exclude them from bulk text translation.

@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <language>
 	<entry name="ConfirmDelete" value="Вы ўпэўнены, што жадаеце выдаліць “%1%”?"/>
-	<entry name="ConfirmDisband" value="Вы ўпэўнены, што жадаеце расфармаваць “%1%”?"/>
+	<entry name="ConfirmDisband" value="Вы ўпэўненыя, што жадаеце расфармаваць «%1%»? Кошт вытворчасьці ня вернецца."/>
+	<entry name="ConfirmDismantle" value="Вы ўпэўненыя, што жадаеце разабраць «%1%»? Кошт будаўніцтва ня вернецца."/>
+	<entry name="ConfirmDismantleWithQueuedProduction" value="Вы ўпэўненыя, што жадаеце разабраць «%1%»? Кошт будаўніцтва ня вернецца, а вытворчасьць у чарзе будзе страчаная."/>
 	<entry name="ConfirmOverwrite" value="Вы ўпэўнены, што жадаеце перазапісаць “%1%”?"/>
 	<entry name="ConfirmRemoveItem" value="Вы ўпэўнены, што жадаеце зьнішчыць “%1%”?"/>
 	<entry name="ConfirmRestoreDefaults" value="Вы ўпэўнены, што жадаеце аднавіць налады %1% па змаўчаньні?"/>
@@ -15,6 +17,8 @@
 	<entry name="GraphicsDriverOutdated" value="Драйвер вашай відэакарты састарэў.<br/><br/>Для паляпшэньня стабільнасьці і прадукцыйнасьці, калі ласка, абнавіць яго на сайце вырабляльніка."/>
 	<entry name="IncompatibleVersion" value="Несумяшчальная версія гульні."/>
 	<entry name="Info" value="Інфа"/>
+	<entry name="IntelCPUPossiblyDegraded" value="Вашая сістэма ўжо выкарыстоўвае мікракод, рэкамэндаваны Intel, але настольныя працэсары 13-га і 14-га пакаленьняў, якія ўжо былі пашкоджаныя, усё яшчэ могуць выклікаць збоі або завісаньні.<br/><br/>Калі вы сутыкаецеся зь невытлумачальнымі збоямі, паспрабуйце зьнізіць множнік ядраў P-core. Калі гэта спыніць збоі, зьвярніцеся ў Intel, да вытворцы кампутара або прадаўца наконт гарантыйнай замены."/>
+	<entry name="IntelCPUStability" value="Некаторыя настольныя працэсары Intel 13-га і 14-га пакаленьняў могуць выклікаць невытлумачальныя збоі або завісаньні.<br/><br/>Калі гэта адбываецца, абнавіце BIOS матчынай платы да апошняй вэрсіі, загрузіце Intel Default Settings, калі яны даступныя, і скасуйце разгон ды паніжэньне напружаньня працэсара. Intel пашырыла гарантыю на адпаведныя працэсары."/>
 	<entry name="JoinDiscord" value="Гэй!<br/><br/>Далучайся да нашай суполкі Discord. Мы маем шмат падобных на цябе гульцоў, тусуемся, гутарым пра Gladius, Warhammer і іншыя рэчы.<br/><br/>  - Рок"/>
 	<entry name="Kicked" value="Вас выгналі зь сервера."/>
 	<entry name="MasterServerUnreachable" value="Не атрымалася далучыцца да галоўнага сервера."/>
@@ -26,6 +30,9 @@
 	<entry name="NoGames" value="У гэты час няма публічных гульняў. <br/> Чаму б не пачаць адну зь іх?"/>
 	<entry name="NoMods" value="Няма ўсталяваных модаў."/>
 	<entry name="NoValidTargets" value="<style color='GUI/Red'/>Няма прыдатных цэляў"/>
+	<entry name="OutOfMemory" value="%1% вычарпала памяць. Выкарыстаньне памяці (аператыўная памяць і файл падпампоўкі): %1% — %2% ГБ, іншыя праграмы — %3% ГБ, ліміт — %4% ГБ."/>
+	<entry name="OutOfMemoryOtherPrograms" value="Іншыя праграмы выкарыстоўваюць большую частку памяці. Закрыйце іх або перазагрузіце кампутар і паспрабуйце зноў."/>
+	<entry name="OutOfMemoryPagingFile" value="Закрыйце іншыя праграмы або павялічце памер файла падпампоўкі Windows і паспрабуйце зноў."/>
 	<entry name="PlayerJoined" value="%1% далучыўся."/>
 	<entry name="PlayerLeft" value="%1% выйшаў."/>
 	<entry name="PleaseEnterYourName" value="Калі ласка, увядзіце Ваша імя."/>
@@ -38,6 +45,7 @@
 	<entry name="SetBinding" value="Націсьніце новую камбінацыю клавіш для прывязкі да %1%."/>
 	<entry name="ServerUnreachable" value="Не атрымалася далучыцца да сервера. <br/> <br/> Каб палепшыць падлучэньне, пераканайцеся, што вы адключылі брандмаўэры і ўключылі UPnP на маршрутызатары або перанакіравалі порт TCP% 1% на лакальны кампутар."/>
 	<entry name="SelectTarget" value="Абярыце цэль"/>
+	<entry name="Terminated" value="У %1% узьнікла праблема, і праграму трэба закрыць. Зьвярніцеся ў службу падтрымкі, прыклаўшы файлы журналаў і захаваныя гульні (%2%)."/>
 	<entry name="TerminatedWithDisableMods" value="Моды адключаны з-за збою. Наведайце экран модаў, каб ізноў іх уключыць."/>
 	<entry name="TermsAndConditions" value="Умовы і становішчы"/>
 	<entry name="TurnTimerPaused" value="%1% час паўзы."/>

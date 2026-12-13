@@ -15,6 +15,8 @@
 	<entry name="Audio/MasterVolumeHint" value="Rehuluje ahulnuju hučnaść."/>
 	<entry name="Audio/MusicVolume" value="Hučnaść Muzyki"/>
 	<entry name="Audio/MusicVolumeHint" value="Rehuluje hučnaść muzyki."/>
+	<entry name="Audio/MuteInBackground" value="Adklučać Huk u Fonie"/>
+	<entry name="Audio/MuteInBackgroundHint" value="Adklučać uvieś huk, kali vakno hulni nieaktyŭnaje abo zhornutaje."/>
 	<entry name="Audio/OutputDevice" value="Pryłada Vyvadu"/>
 	<entry name="Audio/OutputDeviceHint" value=""/>
 	<entry name="Audio/VoiceVolume" value="Hučnaść Hołasu"/>
@@ -32,12 +34,19 @@
 	<entry name="Controls/Cargo8" value="Hruz 9"/>
 	<entry name="Controls/Cargo9" value="Hruz 10"/>
 	<entry name="Controls/Chat" value="Čat"/>
+	<entry name="Controls/DismantleBuilding" value="Razabrać Budynak"/>
 	<entry name="Controls/ForceEndTurn" value="Prymusovaje Zaviaršeńnie Kroku"/>
+	<entry name="Controls/LobbyAdvancedParameters" value="Pakazać Pašyranyja Paramietry Hulniavoha Łobi"/>
+	<entry name="Controls/LobbyBasicParameters" value="Pakazać Asnoŭnyja Paramietry Hulniavoha Łobi"/>
+	<entry name="Controls/LobbyChat" value="Pakazać Čat Hulniavoha Łobi"/>
+	<entry name="Controls/LobbyDensityParameters" value="Pakazać Paramietry Ščylnaści Hulniavoha Łobi"/>
+	<entry name="Controls/LobbyDLC" value="Pakazać DLC Hulniavoha Łobi"/>
 	<entry name="Controls/MarkTile" value="Paznačyć Plitku"/>
 	<entry name="Controls/NextMusicTrack" value="Nastupny Muzyčny Trek"/>
 	<entry name="Controls/NextTask" value="Nastupnaja Zadača"/>
 	<entry name="Controls/OK" value="Dobra"/>
 	<entry name="Controls/OpenCompendiumScreen" value="Adkryć Ekran Kampiendyuma"/>
+	<entry name="Controls/OpenNotificationsScreen" value="Adkryć Ekran Apaviaščeńniaŭ"/>
 	<entry name="Controls/OpenQuestsScreen" value="Adkryć Ekran Kvesta"/>
 	<entry name="Controls/OpenResearchScreen" value="Adkryć Ekran Daśledvańniaŭ"/>
 	<entry name="Controls/PlayerAction0" value="Dziejańnie Hulca 1"/>
@@ -63,6 +72,7 @@
 	<entry name="Controls/ScrollUp" value="Prakrucić Uvierch"/>
 	<entry name="Controls/SelectNext" value="Nastupny Vybar"/>
 	<entry name="Controls/SelectPrevious" value="Papiaredni Vybar"/>
+	<entry name="Controls/ToggleBuilding" value="Uklučyć abo Adklučyć Budynak"/>
 	<entry name="Controls/ToggleDebugPanel" value="Uklučyć Panel Adładki"/>
 	<entry name="Controls/ToggleDisplayMode" value="Uklučyć Režym Adlustravańnia"/>
 	<entry name="Controls/ToggleFPSDisplay" value="Uklučyć Adlustravańnie FPS"/>
@@ -104,6 +114,11 @@
 	<entry name="General/AnimationSpeedHint" value=""/>
 	<entry name="General/AutoCycleUnits" value="Aŭtavybar Adzinak"/>
 	<entry name="General/AutoCycleUnitsHint" value="Aŭtamatyčny pierachod da nastupnaj adzinki što čakaje zahad."/>
+	<entry name="General/AutoSave" value="Aŭtazachavańnie"/>
+	<entry name="General/AutoSave0" value="Nikoli"/>
+	<entry name="General/AutoSave1" value="Kožny Krok"/>
+	<entry name="General/AutoSaveHint" value="Vyznačaje častatu aŭtamatyčnaha zachavańnia hulni."/>
+	<entry name="General/AutoSaveTurns" value="Kožnyja %1% Krokaŭ"/>
 	<entry name="General/AutoSendReports" value="Adpraŭleńnie Statystyki Vykarystańnia i Spravazdač ab Zbojach"/>
 	<entry name="General/AutoSendReportsHint" value="Aŭtamatyčnaje adpraŭleńnie statystyki vykarystańnia i spravazdač ab zbojach ŭ Proxy Studios dla palapšeńnia asablivaściaŭ, stabilnaści i pradukcyjnaści hulni.<br/><br/><style color='GUI/Yellow'/>My pavažajem Vašu pryvatnaść. My imkniomsia źbirać tolki tuju infarmacyju, jakaja patrebna dla palapšeńnia hulni. Sabranyja dadzienyja ŭklučajuć ananimnaje ŭzajemadziejańnie z hulnioj (naprykład, kolkaść sprobaŭ i zbojaŭ sietkavaha padłučeńnia, typy zapuščanych hulniaŭ, karystanyja funkcyi, nacisnutyja knopki i čas  hulni), a taksama ananimnuju techničnuju infarmacyju (naprykład, viersiju hulni i movu, źviestki ab apieracyjnaj sistemie i abstalavańnie, a taksama bazavuju infarmacyju ab zbojach i pamyłkach). Hetyja dadzienyja apracoŭvajucca ŭ adpaviednaści z zakonnym intaresam dla pradastaŭleńnia jakasnaha i nadziejnaha praduktu. Dadzienyja zachoŭvajecca da 1 hoda i nikoli nie pieradajucca trecim asobam."/>
 	<entry name="General/Language" value="Mova"/>
@@ -136,6 +151,8 @@
 	<entry name="Video" value="Videa"/>
 	<entry name="Video/AnisotropicFiltering" value="Anizatropnaja Filtracyja"/>
 	<entry name="Video/AnisotropicFilteringHint" value=""/>
+	<entry name="Video/AntiAliasing" value="Zhładžvańnie"/>
+	<entry name="Video/AntiAliasingHint" value="Zhładžvaje niaroŭnyja krai z dapamohaj FXAA abo bolš jakasnaha SMAA. Bolš jakasnaje zhładžvańnie moža źnizić pradukcyjnaść."/>
 	<entry name="Video/Brightness" value="Jarkaść"/>
 	<entry name="Video/BrightnessHint" value=""/>
 	<entry name="Video/CloudShadows" value="Cieni Vobłakaŭ"/>
@@ -150,15 +167,14 @@
 	<entry name="Video/DeviceHint" value=""/>
 	<entry name="Video/DisplayMode" value="Režym Adlustravańnia"/>
 	<entry name="Video/DisplayMode0" value="Poŭnaekranny"/>
-	<entry name="Video/DisplayMode1" value="Akonny"/>
-	<entry name="Video/DisplayMode2" value="Akonny biaz Ramak"/>
+	<entry name="Video/DisplayMode1" value="Poŭnaekranny biaz Ramak"/>
+	<entry name="Video/DisplayMode2" value="Akonny"/>
+	<entry name="Video/DisplayMode3" value="Akonny biaz Ramak"/>
 	<entry name="Video/DisplayModeHint" value="Dazvalaje źmianić režym adlustravańnia hulni. Akonnyja režymy mohuć vyklikać źnižeńnie pradukcyjnaści.<br/><br/><style color='GUI/Yellow'/>Akonny režym najlepiej padychodzić dla zapisu ŭ rodnaj razroznaści."/>
 	<entry name="Video/FixedTimeOfDay" value="Fiksavany Čas Sutak"/>
 	<entry name="Video/FixedTimeOfDayHint" value=""/>
 	<entry name="Video/FixedTimeOfDayAt" value="Fiksavany Čas Sutak u"/>
 	<entry name="Video/FixedTimeOfDayAtHint" value=""/>
-	<entry name="Video/FXAA" value="Zhładžvańnie"/>
-	<entry name="Video/FXAAHint" value="Źmienšvaje niaroŭnaści šlacham zhładžvańnia krajoŭ z dapamohaj FXAA. Moža panizić pradukcyjnaść. Zaležyć ad vyličalnaj mahutnaści vašaj videakarty."/>
 	<entry name="Video/Gamma" value="Hama"/>
 	<entry name="Video/GammaHint" value=""/>
 	<entry name="Video/GUIScale" value="Maštab HKI"/>

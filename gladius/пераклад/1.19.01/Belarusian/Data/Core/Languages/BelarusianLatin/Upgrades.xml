@@ -282,6 +282,9 @@
 	<entry name="AdeptusMechanicus/KnightCrusader" value="<string name='Units/AdeptusMechanicus/KnightCrusader'/>"/>
 	<entry name="AdeptusMechanicus/KnightCrusaderDescription" value="<string name='Units/AdeptusMechanicus/KnightCrusaderDescription'/>"/>
 	<entry name="AdeptusMechanicus/KnightCrusaderFlavor" value="<string name='Units/AdeptusMechanicus/KnightCrusaderFlavor'/>"/>
+	<entry name="AdeptusMechanicus/KnightDestrier" value="<string name='Units/AdeptusMechanicus/KnightDestrier'/>"/>
+	<entry name="AdeptusMechanicus/KnightDestrierDescription" value="<string name='Units/AdeptusMechanicus/KnightDestrierDescription'/>"/>
+	<entry name="AdeptusMechanicus/KnightDestrierFlavor" value="<string name='Units/AdeptusMechanicus/KnightDestrierFlavor'/>"/>
 	<entry name="AdeptusMechanicus/OnagerDunecrawler" value="<string name='Units/AdeptusMechanicus/OnagerDunecrawler'/>"/>
 	<entry name="AdeptusMechanicus/OnagerDunecrawlerDescription" value="<string name='Units/AdeptusMechanicus/OnagerDunecrawlerDescription'/>"/>
 	<entry name="AdeptusMechanicus/OnagerDunecrawlerFlavor" value="<string name='Units/AdeptusMechanicus/OnagerDunecrawlerFlavor'/>"/>
@@ -378,6 +381,9 @@
 	<entry name="AstraMilitarum/TechpriestEnginseer" value="<string name='Units/AstraMilitarum/TechpriestEnginseer'/>"/>
 	<entry name="AstraMilitarum/TechpriestEnginseerDescription" value="<string name='Units/AstraMilitarum/TechpriestEnginseerDescription'/>"/>
 	<entry name="AstraMilitarum/TechpriestEnginseerFlavor" value="<string name='Units/AstraMilitarum/TechpriestEnginseerFlavor'/>"/>
+	<entry name="AstraMilitarum/TempestusAquilon" value="<string name='Units/AstraMilitarum/TempestusAquilon'/>"/>
+	<entry name="AstraMilitarum/TempestusAquilonDescription" value="<string name='Units/AstraMilitarum/TempestusAquilonDescription'/>"/>
+	<entry name="AstraMilitarum/TempestusAquilonFlavor" value="<string name='Units/AstraMilitarum/TempestusAquilonFlavor'/>"/>
 	<entry name="AstraMilitarum/TempestusScion" value="<string name='Units/AstraMilitarum/TempestusScion'/>"/>
 	<entry name="AstraMilitarum/TempestusScionDescription" value="<string name='Units/AstraMilitarum/TempestusScionDescription'/>"/>
 	<entry name="AstraMilitarum/TempestusScionFlavor" value="<string name='Units/AstraMilitarum/TempestusScionFlavor'/>"/>
@@ -390,6 +396,9 @@
 	<entry name="AstraMilitarum/WyrdvanePsyker" value="<string name='Units/AstraMilitarum/WyrdvanePsyker'/>"/>
 	<entry name="AstraMilitarum/WyrdvanePsykerDescription" value="<string name='Units/AstraMilitarum/WyrdvanePsykerDescription'/>"/>
 	<entry name="AstraMilitarum/WyrdvanePsykerFlavor" value="<string name='Units/AstraMilitarum/WyrdvanePsykerFlavor'/>"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker" value="<string name='Units/ChaosSpaceMarines/ChaosBiker'/>"/>
+	<entry name="ChaosSpaceMarines/ChaosBikerDescription" value="<string name='Units/ChaosSpaceMarines/ChaosBikerDescription'/>"/>
+	<entry name="ChaosSpaceMarines/ChaosBikerFlavor" value="<string name='Units/ChaosSpaceMarines/ChaosBikerFlavor'/>"/>
 	<entry name="ChaosSpaceMarines/ChaosLandRaider" value="<string name='Units/ChaosSpaceMarines/ChaosLandRaider'/>"/>
 	<entry name="ChaosSpaceMarines/ChaosLandRaiderDescription" value="<string name='Units/ChaosSpaceMarines/ChaosLandRaiderDescription'/>"/>
 	<entry name="ChaosSpaceMarines/ChaosLandRaiderFlavor" value="<string name='Units/ChaosSpaceMarines/ChaosLandRaiderFlavor'/>"/>
@@ -534,6 +543,9 @@
 	<entry name="Eldar/Spiritseer" value="<string name='Units/Eldar/Spiritseer'/>"/>
 	<entry name="Eldar/SpiritseerDescription" value="<string name='Units/Eldar/SpiritseerDescription'/>"/>
 	<entry name="Eldar/SpiritseerFlavor" value="<string name='Units/Eldar/SpiritseerFlavor'/>"/>
+	<entry name="Eldar/SwoopingHawk" value="<string name='Units/Eldar/SwoopingHawk'/>"/>
+	<entry name="Eldar/SwoopingHawkDescription" value="<string name='Units/Eldar/SwoopingHawkDescription'/>"/>
+	<entry name="Eldar/SwoopingHawkFlavor" value="<string name='Units/Eldar/SwoopingHawkFlavor'/>"/>
 	<entry name="Eldar/VaulsWrathSupportBattery" value="<string name='Units/Eldar/VaulsWrathSupportBattery'/>"/>
 	<entry name="Eldar/VaulsWrathSupportBatteryDescription" value="<string name='Units/Eldar/VaulsWrathSupportBatteryDescription'/>"/>
 	<entry name="Eldar/VaulsWrathSupportBatteryFlavor" value="<string name='Units/Eldar/VaulsWrathSupportBatteryFlavor'/>"/>
@@ -615,6 +627,9 @@
 	<entry name="Necrons/Obelisk" value="<string name='Units/Necrons/Obelisk'/>"/>
 	<entry name="Necrons/ObeliskDescription" value="<string name='Units/Necrons/ObeliskDescription'/>"/>
 	<entry name="Necrons/ObeliskFlavor" value="<string name='Units/Necrons/ObeliskFlavor'/>"/>
+	<entry name="Necrons/OphydianDestroyer" value="<string name='Units/Necrons/OphydianDestroyer'/>"/>
+	<entry name="Necrons/OphydianDestroyerDescription" value="<string name='Units/Necrons/OphydianDestroyerDescription'/>"/>
+	<entry name="Necrons/OphydianDestroyerFlavor" value="<string name='Units/Necrons/OphydianDestroyerFlavor'/>"/>
 	<entry name="Necrons/SeraptekHeavyConstruct" value="<string name='Units/Necrons/SeraptekHeavyConstruct'/>"/>
 	<entry name="Necrons/SeraptekHeavyConstructDescription" value="<string name='Units/Necrons/SeraptekHeavyConstructDescription'/>"/>
 	<entry name="Necrons/SeraptekHeavyConstructFlavor" value="<string name='Units/Necrons/SeraptekHeavyConstructFlavor'/>"/>
@@ -690,6 +705,9 @@
 	<entry name="Orks/SquighogBoy" value="<string name='Units/Orks/SquighogBoy'/>"/>
 	<entry name="Orks/SquighogBoyDescription" value="<string name='Units/Orks/SquighogBoyDescription'/>"/>
 	<entry name="Orks/SquighogBoyFlavor" value="<string name='Units/Orks/SquighogBoyFlavor'/>"/>
+	<entry name="Orks/Stompa" value="<string name='Units/Orks/Stompa'/>"/>
+	<entry name="Orks/StompaDescription" value="<string name='Units/Orks/StompaDescription'/>"/>
+	<entry name="Orks/StompaFlavor" value="<string name='Units/Orks/StompaFlavor'/>"/>
 	<entry name="Orks/Tankbusta" value="<string name='Units/Orks/Tankbusta'/>"/>
 	<entry name="Orks/TankbustaDescription" value="<string name='Units/Orks/TankbustaDescription'/>"/>
 	<entry name="Orks/TankbustaFlavor" value="<string name='Units/Orks/TankbustaFlavor'/>"/>
@@ -726,6 +744,9 @@
 	<entry name="SistersOfBattle/CerastusKnightLancer" value="<string name='Units/SistersOfBattle/CerastusKnightLancer'/>"/>
 	<entry name="SistersOfBattle/CerastusKnightLancerDescription" value="<string name='Units/SistersOfBattle/CerastusKnightLancerDescription'/>"/>
 	<entry name="SistersOfBattle/CerastusKnightLancerFlavor" value="<string name='Units/SistersOfBattle/CerastusKnightLancerFlavor'/>"/>
+	<entry name="SistersOfBattle/DeathCultAssassin" value="<string name='Units/SistersOfBattle/DeathCultAssassin'/>"/>
+	<entry name="SistersOfBattle/DeathCultAssassinDescription" value="<string name='Units/SistersOfBattle/DeathCultAssassinDescription'/>"/>
+	<entry name="SistersOfBattle/DeathCultAssassinFlavor" value="<string name='Units/SistersOfBattle/DeathCultAssassinFlavor'/>"/>
 	<entry name="SistersOfBattle/Dialogus" value="<string name='Units/SistersOfBattle/Dialogus'/>"/>
 	<entry name="SistersOfBattle/DialogusDescription" value="<string name='Units/SistersOfBattle/DialogusDescription'/>"/>
 	<entry name="SistersOfBattle/DialogusFlavor" value="<string name='Units/SistersOfBattle/DialogusFlavor'/>"/>
@@ -963,6 +984,9 @@
 	<entry name="Tyranids/Maleceptor" value="<string name='Units/Tyranids/Maleceptor'/>"/>
 	<entry name="Tyranids/MaleceptorDescription" value="<string name='Units/Tyranids/MaleceptorDescription'/>"/>
 	<entry name="Tyranids/MaleceptorFlavor" value="<string name='Units/Tyranids/MaleceptorFlavor'/>"/>
+	<entry name="Tyranids/Neurolictor" value="<string name='Units/Tyranids/Neurolictor'/>"/>
+	<entry name="Tyranids/NeurolictorDescription" value="<string name='Units/Tyranids/NeurolictorDescription'/>"/>
+	<entry name="Tyranids/NeurolictorFlavor" value="<string name='Units/Tyranids/NeurolictorFlavor'/>"/>
 	<entry name="Tyranids/NornEmissary" value="<string name='Units/Tyranids/NornEmissary'/>"/>
 	<entry name="Tyranids/NornEmissaryDescription" value="<string name='Units/Tyranids/NornEmissaryDescription'/>"/>
 	<entry name="Tyranids/NornEmissaryFlavor" value="<string name='Units/Tyranids/NornEmissaryFlavor'/>"/>
@@ -1047,7 +1071,7 @@
 	<entry name="AdeptusMechanicus/FidorumVossPrimeDescription" value="Pavialičvaje vytvorčaść upłyvu budynka za kožny budynak na susiedniaj plitcy."/>
 	<entry name="AdeptusMechanicus/FidorumVossPrimeFlavor" value="<string name='Traits/AdeptusMechanicus/FidorumVossPrimeFlavor'/>"/>
 	<entry name="AdeptusMechanicus/HammerOfWrath" value="<string name='Actions/HammerOfWrath'/>"/>
-	<entry name="AdeptusMechanicus/HammerOfWrathDescription" value="Daje Armihieram Chelvierynam, Žaleznym Krokachodam · Balistaryus, Sidonskim Drahunam, Fulhurytavym Elektražracam, Anahram · Dziunavy Paŭzun, Sterylizataram-Pteraksijam i Rycaram · Kryžak zdolnaść vykonvać bolš razburalnyja ataki."/>
+	<entry name="AdeptusMechanicus/HammerOfWrathDescription" value="Daje Armihieram Chelvierynam, Žaleznym Krokachodam · Balistaryus, Sidonskim Drahunam, Fulhurytavym Elektražracam, Anahram · Dziunavy Paŭzun, Sterylizataram-Pteraksijam, Rycaram · Kryžak i Rycaram · Destryjer zdolnaść vykonvać bolš razburalnyja ataki."/>
 	<entry name="AdeptusMechanicus/HammerOfWrathFlavor" value="<string name='Actions/HammerOfWrathFlavor'/>"/>
 	<entry name="AdeptusMechanicus/HeavyWeaponBonus" value="<string name='Traits/AdeptusMechanicus/HeavyWeaponBonus'/>"/>
 	<entry name="AdeptusMechanicus/HeavyWeaponBonusDescription" value="Pavialičvaje bronieprabivalnaść ciažkaj zbroi."/>
@@ -1099,7 +1123,7 @@
 	<entry name="AdeptusMechanicus/TerranGeneralismFlavor" value="<string name='Traits/AdeptusMechanicus/TerranGeneralismFlavor'/>"/>
 	<entry name="AdeptusMechanicus/ThermoExchangeEfficiency" value="Efiektyŭnaść Termapamienu"/>
 	<entry name="AdeptusMechanicus/ThermoExchangeEfficiencyDescription" value="Pavialičvaje bonus prybytku pavyšeńnia mahutnaści."/>
-	<entry name="AdeptusMechanicus/ThermoExchangeEfficiencyFlavor" value="Jak ni paradaksalna, pamianšeńnie padačy ŭ ciepłaabmieńnik i prapuskańnie plazmy praz druhi kamplekt ciepłavych muftaŭ i kandensataraŭ dazvalaje padoŭžyć jahony čas pracy zvyš naminalnych pakaźnikaŭ — ci prynamsi skaracić ludzkija straty i patrebu ŭ ramoncie."/>
+	<entry name="AdeptusMechanicus/ThermoExchangeEfficiencyFlavor" value="Jak ni paradaksalna, pamianšeńnie padačy ŭ ciepłaabmieńnik i prapuskańnie płazmy praz druhi kamplekt ciepłavych muftaŭ i kandensataraŭ dazvalaje padoŭžyć jahony čas pracy zvyš naminalnych pakaźnikaŭ — ci prynamsi skaracić ludzkija straty i patrebu ŭ ramoncie."/>
 	<entry name="AdeptusMechanicus/TriplexNecessity" value="<string name='Traits/AdeptusMechanicus/TriplexNecessity'/>"/>
 	<entry name="AdeptusMechanicus/TriplexNecessityDescription" value="Pavialičvaje vytvorčaść rudy budynka za kožny budynak na susiedniaj plitcy."/>
 	<entry name="AdeptusMechanicus/TriplexNecessityFlavor" value="<string name='Traits/AdeptusMechanicus/TriplexNecessityFlavor'/>"/>
@@ -1152,10 +1176,10 @@
 	<entry name="AstraMilitarum/ExtraVehicleArmourDescription" value="Pavialičvaje braniu mašynaŭ."/>
 	<entry name="AstraMilitarum/ExtraVehicleArmourFlavor" value="Macavańnie dadatkovych braniavych plitaŭ na tanki dla technažracoŭ moža być viaršyniaj jerasi, ale dla žaŭnieraŭ Astra Militarum heta norma. Ablacyjnaja abšyŭka ci admysłovaja brania dla abarony ad peŭnaj zbroi — zusim nia dziva."/>
 	<entry name="AstraMilitarum/FragGrenade" value="<string name='Weapons/FragGrenade'/>"/>
-	<entry name="AstraMilitarum/FragGrenadeDescription" value="Daje Atyłanskim Mužnym Najeźnikam, Bykrynam, Palavoj Artyleryjnaj Batarei, Hvardziejcam, Ciažkaŭzbrojenamu Raźliku, Łordu-Kamisaru, Prymarys-Psajkieru, Technažrecam-Mašynabačcam i Naščadkam Tempiestus zdolnaść kidać supraćpiachotnyja hranaty."/>
+	<entry name="AstraMilitarum/FragGrenadeDescription" value="Daje Atyłanskim Mužnym Najeźnikam, Bykrynam, Palavoj Artyleryjnaj Batarei, Hvardziejcam, Ciažkaŭzbrojenamu Raźliku, Łordu-Kamisaru, Prymarys-Psajkieru, Technažrecam-Mašynabačcam, Tempiestus Akviłonam i Naščadkam Tempiestus zdolnaść kidać supraćpiachotnyja hranaty."/>
 	<entry name="AstraMilitarum/FragGrenadeFlavor" value="<string name='Weapons/FragGrenadeFlavor'/>"/>
 	<entry name="AstraMilitarum/HammerOfWrath" value="<string name='Actions/HammerOfWrath'/>"/>
-	<entry name="AstraMilitarum/HammerOfWrathDescription" value="Daje Vyviednym Stražam, Braniavanym Stražam, Atyłanskim Mužnym Najeźnikam i Bykrynam zdolnaść ździajśniać bolš razburalnyja ataki."/>
+	<entry name="AstraMilitarum/HammerOfWrathDescription" value="Daje Vyviednym Stražam, Braniavanym Stražam, Atyłanskim Mužnym Najeźnikam, Bykrynam i Tempiestus Akviłonam zdolnaść ździajśniać bolš razburalnyja ataki."/>
 	<entry name="AstraMilitarum/HammerOfWrathFlavor" value="<string name='Actions/HammerOfWrathFlavor'/>"/>
 	<entry name="AstraMilitarum/HunterKillerMissile" value="<string name='Weapons/HunterKillerMissile'/>"/>
 	<entry name="AstraMilitarum/HunterKillerMissileDescription" value="Daje naziemnym mašynam zdolnaść stralać rakietami Palaŭničy-Zabojca."/>
@@ -1167,13 +1191,13 @@
 	<entry name="AstraMilitarum/ImperialStrongpointDescription" value="Daje Technažrecam-Mašynabačcam zdolnaść budavać fartyfikacyi ź ciažkimi bołtarami."/>
 	<entry name="AstraMilitarum/ImperialStrongpointFlavor" value="<string name='Units/AstraMilitarum/ImperialStrongpointFlavor'/>"/>
 	<entry name="AstraMilitarum/KrakGrenade" value="<string name='Weapons/KrakGrenade'/>"/>
-	<entry name="AstraMilitarum/KrakGrenadeDescription" value="Daje Palavoj Artyleryjnaj Batarei, Hvardziejcam, Ciažkaŭzbrojenamu Raźliku, Łordu-Kamisaru, Technažrecam-Mašynabačcam, Naščadkam Tempiestus zdolnaść kidać supraćtankavyja hranaty."/>
+	<entry name="AstraMilitarum/KrakGrenadeDescription" value="Daje Palavoj Artyleryjnaj Batarei, Hvardziejcam, Ciažkaŭzbrojenamu Raźliku, Łordu-Kamisaru, Technažrecam-Mašynabačcam, Tempiestus Akviłonam i Naščadkam Tempiestus zdolnaść kidać supraćtankavyja hranaty."/>
 	<entry name="AstraMilitarum/KrakGrenadeFlavor" value="<string name='Weapons/KrakGrenadeFlavor'/>"/>
 	<entry name="AstraMilitarum/LasDamage" value="<string name='Traits/AstraMilitarum/LasDamage'/>"/>
 	<entry name="AstraMilitarum/LasDamageDescription" value="Pavialičvaje bronieprabivalnaść łaziernaj zbroi."/>
 	<entry name="AstraMilitarum/LasDamageFlavor" value="<string name='Traits/AstraMilitarum/LasDamageFlavor'/>"/>
 	<entry name="AstraMilitarum/MediPack" value="<string name='Actions/MediPack'/>"/>
-	<entry name="AstraMilitarum/MediPackDescription" value="Daje Hvardziejcam dy Naščadkam Tempiestus zdolnaść lačyć siabie padčas boju."/>
+	<entry name="AstraMilitarum/MediPackDescription" value="Daje Hvardziejcam, Tempiestus Akviłonam i Naščadkam Tempiestus zdolnaść lačyć siabie padčas boju."/>
 	<entry name="AstraMilitarum/MediPackFlavor" value="<string name='Actions/MediPackFlavor'/>"/>
 	<entry name="AstraMilitarum/Misfortune" value="<string name='Actions/Misfortune'/>"/>
 	<entry name="AstraMilitarum/MisfortuneDescription" value="Daje Vurdvanskim Psajkieram zdolnaść praklinać varožyja adzinki, jany pačynajuć atrymlivać bolej škody."/>
@@ -1197,7 +1221,7 @@
 	<entry name="AstraMilitarum/VoidShieldGeneratorDescription" value="Daje Technažrecam-Mašynabačcam zdolnaść budavać Hienieratary Ščytoŭ, jakija źnižajuć škodu ad dalokich atak adzinkam u radyusie dziejańnia."/>
 	<entry name="AstraMilitarum/VoidShieldGeneratorFlavor" value="<string name='Units/AstraMilitarum/VoidShieldGeneratorFlavor'/>"/>
 	<entry name="AstraMilitarum/VoxCaster" value="<string name='Traits/VoxCaster'/>"/>
-	<entry name="AstraMilitarum/VoxCasterDescription" value="Źnižaje straty marali Hvardziejcaŭ i Naščadkaŭ Tempiestus."/>
+	<entry name="AstraMilitarum/VoxCasterDescription" value="Źnižaje straty marali Hvardziejcaŭ, Tempiestus Akviłonaŭ i Naščadkaŭ Tempiestus."/>
 	<entry name="AstraMilitarum/VoxCasterFlavor" value="<string name='Traits/VoxCasterFlavor'/>"/>
 	<entry name="ChaosSpaceMarines/ArcaneOcculum" value="<string name='Traits/ChaosSpaceMarines/ArcaneOcculum'/>"/>
 	<entry name="ChaosSpaceMarines/ArcaneOcculumDescription" value="Daje Čempijonam Chaosu šaniec na stałaje pavyšeńnie trapnaści paśla zabojstva voraha (Darunak Chaosu)."/>
@@ -1233,13 +1257,13 @@
 	<entry name="ChaosSpaceMarines/ExtraVehicleArmourDescription" value="Pavialičvaje braniu mašynam."/>
 	<entry name="ChaosSpaceMarines/ExtraVehicleArmourFlavor" value="Macavańnie dadatkovych braniavych plitaŭ na tanki dla technažracoŭ moža być viaršyniaj jerasi, ale dla žaŭnieraŭ Astra Militarum heta norma. Ablacyjnaja abšyŭka ci admysłovaja brania dla abarony ad peŭnaj zbroi — zusim nia dziva."/>
 	<entry name="ChaosSpaceMarines/FragGrenade" value="<string name='Weapons/FragGrenade'/>"/>
-	<entry name="ChaosSpaceMarines/FragGrenadeDescription" value="Daje Łordam Chaosu, Kaśmičnym Marynam Chaosu, Apustečvalnikam, Biersierkam Kchorna, Šumavym Marynam, Majstaram Apantanaści dy Kavalam Varpu zdolnaść kidać supraćpiachotnyja hranaty."/>
+	<entry name="ChaosSpaceMarines/FragGrenadeDescription" value="Daje Matacyklistam Chaosu, Łordam Chaosu, Kaśmičnym Marynam Chaosu, Apustečvalnikam, Biersierkam Kchorna, Šumavym Marynam, Majstaram Apantanaści dy Kavalam Varpu zdolnaść kidać supraćpiachotnyja hranaty."/>
 	<entry name="ChaosSpaceMarines/FragGrenadeFlavor" value="<string name='Weapons/FragGrenadeFlavor'/>"/>
 	<entry name="ChaosSpaceMarines/GiftOfMutation" value="<string name='Traits/ChaosSpaceMarines/GiftOfMutation'/>"/>
-	<entry name="ChaosSpaceMarines/GiftOfMutationDescription" value="Daje Łordam Chaosu, Kaśmičnym Marynam Chaosu, Terminataram Chaosu, Apustečvalnikam, Biersierkam Kchorna, Majstram Apantanaści, Šumavym Marynam, Čumnym Marynam, Rubrykavym Marynam, Kipciuram Varpu i Kavalam Varpu adzin vypadkovy adbłakavany Darunak Chaosu."/>
+	<entry name="ChaosSpaceMarines/GiftOfMutationDescription" value="Daje Matacyklistam Chaosu, Łordam Chaosu, Kaśmičnym Marynam Chaosu, Terminataram Chaosu, Apustečvalnikam, Biersierkam Kchorna, Majstram Apantanaści, Šumavym Marynam, Čumnym Marynam, Rubrykavym Marynam, Kipciuram Varpu i Kavalam Varpu adzin vypadkovy adbłakavany Darunak Chaosu."/>
 	<entry name="ChaosSpaceMarines/GiftOfMutationFlavor" value="<string name='Traits/ChaosSpaceMarines/GiftOfMutationFlavor'/>"/>
 	<entry name="ChaosSpaceMarines/HammerOfWrath" value="<string name='Actions/HammerOfWrath'/>"/>
-	<entry name="ChaosSpaceMarines/HammerOfWrathDescription" value="Daje Demaničnym Pryncam, Apahańnikam, Demanam Kuźni, Vialikim Łatunievym Skarpijonam, Chelbrutam, Demaničnym Katam, Atrutnym Paŭzunam i Kipciuram Varpu zdolnaść vykonvać bolš razburalnyja ataki."/>
+	<entry name="ChaosSpaceMarines/HammerOfWrathDescription" value="Daje Matacyklistam Chaosu, Demaničnym Pryncam, Apahańnikam, Demanam Kuźni, Vialikim Łatunievym Skarpijonam, Chelbrutam, Demaničnym Katam, Atrutnym Paŭzunam i Kipciuram Varpu zdolnaść vykonvać bolš razburalnyja ataki."/>
 	<entry name="ChaosSpaceMarines/HammerOfWrathFlavor" value="<string name='Actions/HammerOfWrathFlavor'/>"/>
 	<entry name="ChaosSpaceMarines/HavocLauncher" value="<string name='Weapons/HavocLauncher'/>"/>
 	<entry name="ChaosSpaceMarines/HavocLauncherDescription" value="Daje Nasaroham Chaosu i Ziamnym Rejdaram Chaosu vybuchovuju zbroju siaredniaj dalokaści."/>
@@ -1260,7 +1284,7 @@
 	<entry name="ChaosSpaceMarines/IconOfWrathDescription" value="<string name='Actions/ChaosSpaceMarines/IconOfWrathDescription'/>"/>
 	<entry name="ChaosSpaceMarines/IconOfWrathFlavor" value="<string name='Actions/ChaosSpaceMarines/IconOfWrathFlavor'/>"/>
 	<entry name="ChaosSpaceMarines/KrakGrenade" value="<string name='Weapons/KrakGrenade'/>"/>
-	<entry name="ChaosSpaceMarines/KrakGrenadeDescription" value="Daje Łordam Chaosu, Kaśmičnym Marynam Chaosu, Apustečvalnikam, Biersierkam Kchorna, Šumavym Marynam, Majstaram Apantanaści, Čumnym Marynam i Kavalam Varpu zdolnaść kidać supraćbraniavyja hranaty."/>
+	<entry name="ChaosSpaceMarines/KrakGrenadeDescription" value="Daje Matacyklistam Chaosu, Łordam Chaosu, Kaśmičnym Marynam Chaosu, Apustečvalnikam, Biersierkam Kchorna, Šumavym Marynam, Majstaram Apantanaści, Čumnym Marynam i Kavalam Varpu zdolnaść kidać supraćbraniavyja hranaty."/>
 	<entry name="ChaosSpaceMarines/KrakGrenadeFlavor" value="<string name='Weapons/KrakGrenadeFlavor'/>"/>
 	<entry name="ChaosSpaceMarines/LasDamage" value="<string name='Traits/ChaosSpaceMarines/LasDamage'/>"/>
 	<entry name="ChaosSpaceMarines/LasDamageDescription" value="Pavialičvaje bronieprabivalnaść łaziernaj i płazmavaj zbroi."/>
@@ -1284,7 +1308,7 @@
 	<entry name="ChaosSpaceMarines/MeleeDamageDescription" value="Pavialičvaje bronieprabivalnaść zbroi blizkaha boju."/>
 	<entry name="ChaosSpaceMarines/MeleeDamageFlavor" value="<string name='Traits/ChaosSpaceMarines/MeleeDamageFlavor'/>"/>
 	<entry name="ChaosSpaceMarines/MeltaBomb" value="<string name='Weapons/MeltaBomb'/>"/>
-	<entry name="ChaosSpaceMarines/MeltaBombDescription" value="Daje Łordam Chaosu, Kaśmičnym Marynam Chaosu, Apustečvalnikam, Biersierkam Kchorna, Čumnym Marynam i Rubrykavym Marynam zdolnaść užyvać mieltabombu, jakaja vielmi efiektyŭnaja suprać ciažkich mašynaŭ i fartyfikacyjaŭ."/>
+	<entry name="ChaosSpaceMarines/MeltaBombDescription" value="Daje Matacyklistam Chaosu, Łordam Chaosu, Kaśmičnym Marynam Chaosu, Apustečvalnikam, Biersierkam Kchorna, Šumavym Marynam, Čumnym Marynam i Rubrykavym Marynam zdolnaść užyvać mieltabombu, jakaja vielmi efiektyŭnaja suprać ciažkich mašynaŭ i fartyfikacyjaŭ."/>
 	<entry name="ChaosSpaceMarines/MeltaBombFlavor" value="<string name='Weapons/MeltaBombFlavor'/>"/>
 	<entry name="ChaosSpaceMarines/OurLivesForTheGods" value="Našyja Žyćci dziela Bahoŭ"/>
 	<entry name="ChaosSpaceMarines/OurLivesForTheGodsDescription" value="Pavialičvaje chutkaść uzrostu horada paśla Achviaravańnia Kultystaŭ."/>
@@ -1483,7 +1507,7 @@
 	<entry name="Eldar/GhostwalkMatrixDescription" value="Dazvalaje Ahniavym Pryzmam, Šeršniam, Hadziukam, Chvalevym Źmiejam i Bajavym Krokachodam prachodzić praz schoviščy."/>
 	<entry name="Eldar/GhostwalkMatrixFlavor" value="Matryca pryvidnaha šlachu vykarystoŭvaje viedy i mudraść, zachavanyja ŭ kamieni dušy, kab vieści mašynu jaje šlacham."/>
 	<entry name="Eldar/HammerOfWrath" value="<string name='Actions/HammerOfWrath'/>"/>
-	<entry name="Eldar/HammerOfWrathDescription" value="Daje Zichatlivym Dzidam, Viaščunam Niabiesnym Biahunam, Avataram Kchajna, Bajavyjam Krokachodam, Pryvidnym Łordam i Pryvidnym Rycaram mahčymaść ździajśniać bolš razburalnyja ataki."/>
+	<entry name="Eldar/HammerOfWrathDescription" value="Daje Aŭtarcham, Zichatlivym Dzidam, Pikiroŭnym Jastrabam, Viaščunam Niabiesnym Biahunam, Avataram Kchajna, Bajavym Krokachodam, Pryvidnym Łordam i Pryvidnym Rycaram mahčymaść ździajśniać bolš razburalnyja ataki."/>
 	<entry name="Eldar/HammerOfWrathFlavor" value="<string name='Actions/HammerOfWrathFlavor'/>"/>
 	<entry name="Eldar/HeavyWeaponBonus" value="<string name='Traits/Eldar/HeavyWeaponBonus'/>"/>
 	<entry name="Eldar/HeavyWeaponBonusDescription" value="Pavialičvaje bronieprabivalnaść ciažkaj zbroi."/>
@@ -1507,14 +1531,14 @@
 	<entry name="Eldar/OreBuildingBonusDescription" value="Pavialičvaje zdabyču rudy ŭ Altmarłach Vauła."/>
 	<entry name="Eldar/OreBuildingBonusFlavor" value="<string name='Traits/Eldar/OreBuildingBonusFlavor'/>"/>
 	<entry name="Eldar/PlasmaGrenade" value="<string name='Weapons/PlasmaGrenade'/>"/>
-	<entry name="Eldar/PlasmaGrenadeDescription" value="Daje Vartavym i Aŭtarcham zdolnaść kidać univiersalnyja hranaty."/>
+	<entry name="Eldar/PlasmaGrenadeDescription" value="Daje Vartavym, Aŭtarcham i Pikiroŭnym Jastrabam zdolnaść kidać univiersalnyja hranaty."/>
 	<entry name="Eldar/PlasmaGrenadeFlavor" value="<string name='Weapons/PlasmaGrenadeFlavor'/>"/>
 	<entry name="Eldar/ResearchBuildingBonus" value="<string name='Traits/Eldar/ResearchBuildingBonus'/>"/>
 	<entry name="Eldar/ResearchBuildingBonusDescription" value="Pavialičvaje efiektyŭnaść daśledavańnia ŭ Sklepach Duš."/>
 	<entry name="Eldar/ResearchBuildingBonusFlavor" value="<string name='Traits/Eldar/ResearchBuildingBonusFlavor'/>"/>
 	<entry name="Eldar/SpiritPreservationBonus" value="Mantaž Hierbavych Ščytoŭ"/>
 	<entry name="Eldar/SpiritPreservationBonusDescription" value="Pavialičvaje enierhiju atrymanuju ad śmierci adzinak Aeldary."/>
-	<entry name="Eldar/SpiritPreservationBonusFlavor" value="Ź niezapamiatnych časoŭ my ŭstaloŭvali kamiani dušaŭ u prostyja apravy, spadziejučysia, što majsterstva ŭładalnikaŭ dazvolić ich źbierahčy. Ale staražytnyja zbudavańni Šlachu Pavucińnia, jakija my znajšli na Hładyusie Prajm, pakazvajuć, što ŭ lubuju apravu z pryvidnaj kostki možna ŭbudavać składanuju systemu ščytoŭ. Heta dazvolić nam vyryvać bolš dušaŭ zahinułych vajaroŭ z paščy Toj, Što Čakaje."/>
+	<entry name="Eldar/SpiritPreservationBonusFlavor" value="Ź niezapamiatnych časoŭ my ŭstaloŭvali kamiani dušaŭ u prostyja apravy, spadziejučysia, što majsterstva ŭładalnikaŭ dazvolić ich źbierahčy. Ale staražytnyja zbudavańni Šlachu Pavucińnia, jakija my znajšli na Hładyusie Prajm, pakazvajuć, što ŭ lubuju apravu z pryvidnaj kostki možna ŭbudavać składanuju sistemu ščytoŭ. Heta dazvolić nam vyryvać bolš dušaŭ zahinułych vajaroŭ z paščy Toj, Što Čakaje."/>
 	<entry name="Eldar/SpiritStones" value="<string name='Traits/Eldar/SpiritStones'/>"/>
 	<entry name="Eldar/SpiritStonesDescription" value="Źnižaje straty marali Ahniavym Pryzmam, Šeršniam, Hadziukam, Chvalevym Źmiejam i Bajavym Krokachodam."/>
 	<entry name="Eldar/SpiritStonesFlavor" value="<string name='Traits/Eldar/SpiritStonesFlavor'/>"/>
@@ -1574,10 +1598,10 @@
 	<entry name="Necrons/DimensionalCorridorFlavor" value="<string name='Actions/Necrons/DimensionalCorridorFlavor'/>"/>
 	<entry name="Necrons/DimensionalCorridor2" value="Prastoravaja Stabilnaść"/>
 	<entry name="Necrons/DimensionalCorridor2Description" value="Źnižaje košt upłyvu dla Prastoravych Kalidoraŭ."/>
-	<entry name="Necrons/DimensionalCorridor2Flavor" value="Vykarystańnie mocy pakinutych technalohijaŭ Staražytnych dazvoliła Niekronam stabilizavać svaju technalohiju viartańnia, značna źniziŭšy vydatki na fazavy pieranos vajaroŭ da Bramaŭ Viečnaści."/>
+	<entry name="Necrons/DimensionalCorridor2Flavor" value="Vykarystańnie mocy pakinutych technałohijaŭ Staražytnych dazvoliła Niekronam stabilizavać svaju technałohiju viartańnia, značna źniziŭšy vydatki na fazavy pieranos vajaroŭ da Bramaŭ Viečnaści."/>
 	<entry name="Necrons/DimensionalCorridor3" value="Prastoravaja Sankcyja"/>
 	<entry name="Necrons/DimensionalCorridor3Description" value="Prybiraje košt dziejańnia i ruchu dla Prastoravych Kalidoraŭ."/>
-	<entry name="Necrons/DimensionalCorridor3Flavor" value="Dazvoł chitraha Krypteka daŭ Niekronam mahčymaść dakładna naładzić technalohiju viartańnia, značna pavysiŭšy dakładnaść vyznačeńnia punktu pryznačeńnia pry fazavym pieranosie."/>
+	<entry name="Necrons/DimensionalCorridor3Flavor" value="Dazvoł chitraha Krypteka daŭ Niekronam mahčymaść dakładna naładzić technałohiju viartańnia, značna pavysiŭšy dakładnaść vyznačeńnia punktu pryznačeńnia pry fazavym pieranosie."/>
 	<entry name="Necrons/EnergyBuildingBonus" value="<string name='Traits/Necrons/EnergyBuildingBonus'/>"/>
 	<entry name="Necrons/EnergyBuildingBonusDescription" value="Pavialičvaje vytvorčaść enierhii ŭ Enierhietyčnych Jadrach."/>
 	<entry name="Necrons/EnergyBuildingBonusFlavor" value="<string name='Traits/Necrons/EnergyBuildingBonusFlavor'/>"/>
@@ -1641,7 +1665,7 @@
 	<entry name="Necrons/RapidRiseBonusFlavor" value="Łord uzmacniaje pratakoły adnosinaŭ pamiž patronam i klijentam, kab jahonyja zahady vykonvali chutčej i ź mienšymi rozdumami — choć i ź mienšaj svabodaj voli."/>
 	<entry name="Necrons/ReanimationProtocols2" value="Efiektyŭnyja Pratakoły Reanimacyi"/>
 	<entry name="Necrons/ReanimationProtocols2Description" value="Pavialičvaje lačeńnie ad Pratakołaŭ Reanimacyi."/>
-	<entry name="Necrons/ReanimationProtocols2Flavor" value="Z hetymi systemami ramontu i adradžeńnia, raspracavanymi Kryptekami, Niekrony jašče čaściej pieražyvajuć paškodžańni, jakija zdajucca śmiarotnymi."/>
+	<entry name="Necrons/ReanimationProtocols2Flavor" value="Z hetymi sistemami ramontu i adradžeńnia, raspracavanymi Kryptekami, Niekrony jašče čaściej pieražyvajuć paškodžańni, jakija zdajucca śmiarotnymi."/>
 	<entry name="Necrons/ResearchBuildingBonus" value="<string name='Traits/Necrons/ResearchBuildingBonus'/>"/>
 	<entry name="Necrons/ResearchBuildingBonusDescription" value="Pavialičvaje ab'jom daśledvańniaŭ Zabaronienych Archivaŭ."/>
 	<entry name="Necrons/ResearchBuildingBonusFlavor" value="<string name='Traits/Necrons/ResearchBuildingBonusFlavor'/>"/>
@@ -1742,13 +1766,13 @@
 	<entry name="Orks/GrabbinKlawDescription" value="Daje Vajavym Furam zdolnaść źnieruchomlivać naziemnyja mašyny voraha."/>
 	<entry name="Orks/GrabbinKlawFlavor" value="<string name='Actions/GrabbinKlawFlavor'/>"/>
 	<entry name="Orks/GrotRiggers" value="Hroty-Takiełažy"/>
-	<entry name="Orks/GrotRiggersDescription" value="Daje pasiŭnuju rehienieracyju zdaroŭja Vajavym Bahi, Blašankam-Zabojcam, Vajavym Furam, Šmiertažacham, Horkanaŭtam i Vybuchałam-Zabojcam."/>
+	<entry name="Orks/GrotRiggersDescription" value="Daje pasiŭnuju rehienieracyju zdaroŭja Vajavym Bahi, Blašankam-Zabojcam, Vajavym Furam, Šmiertažacham, Horkanaŭtam, Vybuchałam-Zabojcam i Taptałam."/>
 	<entry name="Orks/GrotRiggersFlavor" value="<string name='Traits/GrotRiggersFlavor'/>"/>
 	<entry name="Orks/HealingRate" value="Zialonaja Płyń"/>
 	<entry name="Orks/HealingRateDescription" value="Pavialičvaje chutkaść lačeńnia adzinak."/>
 	<entry name="Orks/HealingRateFlavor" value="Z dapamohaj kamandy złych dokaŭ i Pahaniatych vaš vajenačalnik pryznačyŭ novuju, «bolš orčuju» dyjetu, kab Chłopcy chutčej raśli i macnieli. Ci majuć chałodnyja alejnyja skvihi na śniadanak i skvihi-tvaražery na viačeru niejkaje realnaje ŭździejańnie na cieła — niavažna: Chłopcy ŭ heta vierać, i tamu jano dziejničaje."/>
 	<entry name="Orks/HammerOfWrath" value="<string name='Actions/HammerOfWrath'/>"/>
-	<entry name="Orks/HammerOfWrathDescription" value="Daje Šmiertažacham, Šmiertaviortam, Hihanckim Skvihotam, Horkanaŭtam, Blašankam-Zabojcam, Chłopcam-Skvihaviaprukam i Vajavym Matacyklam mahčymaść vykonvać bolš razburalnyja ataki."/>
+	<entry name="Orks/HammerOfWrathDescription" value="Daje Šmiertažacham, Šmiertaviortam, Hihanckim Skvihotam, Horkanaŭtam, Blašankam-Zabojcam, Chłopcam-Skvihaviaprukam, Taptałam i Vajavym Matacyklam mahčymaść vykonvać bolš razburalnyja ataki."/>
 	<entry name="Orks/HammerOfWrathFlavor" value="<string name='Actions/HammerOfWrathFlavor'/>"/>
 	<entry name="Orks/MeleeDamage" value="<string name='Traits/Orks/MeleeDamage'/>"/>
 	<entry name="Orks/MeleeDamageDescription" value="Pavialičvaje bronieprabivalnaść zbroi blizkaha boju."/>
@@ -1824,7 +1848,7 @@
 	<entry name="SistersOfBattle/ExpertFightersFlavor" value="<string name='Traits/SistersOfBattle/ExpertFightersFlavor'/>"/>
 	<entry name="SistersOfBattle/ExtraInfantryArmour" value="<string name='Traits/ExtraInfantryArmour'/>"/>
 	<entry name="SistersOfBattle/ExtraInfantryArmourDescription" value="Pavialičvaje braniu piachoty."/>
-	<entry name="SistersOfBattle/ExtraInfantryArmourFlavor" value="Siłavaja brania Adepta Sarorytas, składzienaja z toŭstych kieramitnych plitaŭ, hruntujecca na tych ža archaičnych systemach, što i brania ichnych bratoŭ z Adeptus Astartes. Jana zabiaśpiečvaje taki samy ŭzrovień braniavoj abarony, ale pazbaŭlenaja bolš daskanałych dapamožnych systemaŭ i mahčymaściaŭ uzmacnieńnia siły: Siostry Bitvy nia zdolnyja niepasredna złučacca z ułasnaj branioj, jak Kaśmičnyja Maryny."/>
+	<entry name="SistersOfBattle/ExtraInfantryArmourFlavor" value="Siłavaja brania Adepta Sarorytas, składzienaja z toŭstych kieramitnych plitaŭ, hruntujecca na tych ža archaičnych sistemach, što i brania ichnych bratoŭ z Adeptus Astartes. Jana zabiaśpiečvaje taki samy ŭzrovień braniavoj abarony, ale pazbaŭlenaja bolš daskanałych dapamožnych sistemaŭ i mahčymaściaŭ uzmacnieńnia siły: Siostry Bitvy nia zdolnyja niepasredna złučacca z ułasnaj branioj, jak Kaśmičnyja Maryny."/>
 	<entry name="SistersOfBattle/ExtraVehicleArmour" value="<string name='Traits/ExtraVehicleArmour'/>"/>
 	<entry name="SistersOfBattle/ExtraVehicleArmourDescription" value="Pavialičvaje braniu mašynam."/>
 	<entry name="SistersOfBattle/ExtraVehicleArmourFlavor" value="Mašyny Adepta Sarorytas — uvasableńnie viery, tamu nadzvyčaj važna dahladać i abaraniać vystaŭlenyja na ich artefakty. Zachavanyja takim čynam mašyny zmohuć lahčej prykryvać nastup bajavych ordenaŭ Adepta Sarorytas."/>
@@ -2071,7 +2095,7 @@
 	<entry name="Tau/FlechetteDischargerFlavor" value="<string name='Traits/Tau/FlechetteDischargerFlavor'/>"/>
 	<entry name="Tau/ForTheGreaterGoodBonus" value="Ambasaspory Čarpakcin"/>
 	<entry name="Tau/ForTheGreaterGoodBonusDescription" value="Źmianšaje košt upłyvu na «U Imia Najvyšejšaha Dabrabytu»."/>
-	<entry name="Tau/ForTheGreaterGoodBonusFlavor" value="Kali našy dyplamaty Kasty Vady pracujuć na miescach, jany časam ličać karysnym brać z saboj našych hrybapadobnych chaŭruśnikaŭ čarpakcin. Ichnyja mihatlivyja ŭltrafijaletavyja syhnały suviazi dziejničajuć zaspakajalna, amal hipnatyčna, na pradstaŭnikoŭ amal usich narodaŭ."/>
+	<entry name="Tau/ForTheGreaterGoodBonusFlavor" value="Kali našy dypłamaty Kasty Vady pracujuć na miescach, jany časam ličać karysnym brać z saboj našych hrybapadobnych chaŭruśnikaŭ čarpakcin. Ichnyja mihatlivyja ŭltrafijaletavyja syhnały suviazi dziejničajuć zaspakajalna, amal hipnatyčna, na pradstaŭnikoŭ amal usich narodaŭ."/>
 	<entry name="Tau/HammerOfWrath" value="<string name='Actions/HammerOfWrath'/>"/>
 	<entry name="Tau/HammerOfWrathDescription" value="Daje bajavym harnituram XV95 Pryvidny Karabiel, XV104 Režučy Strumień, XV107 R'Varna, KV128 Štarmavaja Chvala zdolnaść źdiajśniać bolš razburalnyja ataki."/>
 	<entry name="Tau/HammerOfWrathFlavor" value="<string name='Actions/HammerOfWrathFlavor'/>"/>
@@ -2107,7 +2131,7 @@
 	<entry name="Tau/SeekerMissileFlavor" value="<string name='Weapons/SeekerMissileFlavor'/>"/>
 	<entry name="Tau/SensorSpines" value="Sensarnyja Šypy"/>
 	<entry name="Tau/SensorSpinesDescription" value="Daje technicy mahčymaść ruchu praz chovanki."/>
-	<entry name="Tau/SensorSpinesFlavor" value="Sensarnyja šypy pieradajuć źviestki ŭ pieradavuju systemu kiravańnia palotam z ahinańniem reljefu, jakaja prakładaje biaśpiečnyja maršruty praź niebiaśpiečnuju miascovaść, abminajučy schavanyja pastki i miny."/>
+	<entry name="Tau/SensorSpinesFlavor" value="Sensarnyja šypy pieradajuć źviestki ŭ pieradavuju sistemu kiravańnia palotam z ahinańniem reljefu, jakaja prakładaje biaśpiečnyja maršruty praź niebiaśpiečnuju miascovaść, abminajučy schavanyja pastki i miny."/>
 	<entry name="Tau/ShieldGenerator" value="<string name='Traits/Tau/ShieldGenerator'/>"/>
 	<entry name="Tau/ShieldGeneratorDescription" value="Sistema padtrymki bajavoha harnitura daje nieparažalnaje źnižeńnie škody."/>
 	<entry name="Tau/ShieldGeneratorFlavor" value="<string name='Traits/Tau/ShieldGeneratorFlavor'/>"/>
@@ -2146,7 +2170,7 @@
 	<entry name="Tyranids/BoneMaceFlavor" value="<string name='Weapons/BoneMaceFlavor'/>"/>
 	<entry name="Tyranids/CityCost" value="Mietamarfičnyja Małantropy"/>
 	<entry name="Tyranids/CityCostDescription" value="Źnižaje košt budavańnia novych haradoŭ."/>
-	<entry name="Tyranids/CityCostFlavor" value="Impierskija hienietary mała vyvučali rolu Małantropa ŭ zasnavańni novych vullaŭ Tyranidaŭ: zvyčajna da momantu źjaŭleńnia vulla jany ŭžo miortvyja ci ŭciakajuć. Adnak ličycca, što Małantropy pieranosiać zarodak horadu na novaje miesca, kali patrebnaja piaredniaja baza dla vyvadku. Časam nazirali niezvyčajnych Małantropaŭ z admysłovymi ŭtvareńniami cieła, jakija dazvalajuć vykonvać hetuju zadaču bolš efektyŭna."/>
+	<entry name="Tyranids/CityCostFlavor" value="Impierskija hienietary mała vyvučali rolu Małantropa ŭ zasnavańni novych vullaŭ Tyranidaŭ: zvyčajna da momantu z'jaŭleńnia vulla jany ŭžo miortvyja ci ŭciakajuć. Adnak ličycca, što Małantropy pieranosiać zarodak horadu na novaje miesca, kali patrebnaja piaredniaja baza dla vyvadku. Časam nazirali niezvyčajnych Małantropaŭ z admysłovymi ŭtvareńniami cieła, jakija dazvalajuć vykonvać hetuju zadaču bolš efektyŭna."/>
 	<entry name="Tyranids/CityDamage" value="<string name='Traits/Tyranids/CityDamage'/>"/>
 	<entry name="Tyranids/CityDamageDescription" value="Varožyja adzinki ŭ haradach Tyranidaŭ atrymlivajuć škodu kožny krok."/>
 	<entry name="Tyranids/CityDamageFlavor" value="<string name='Traits/Tyranids/CityDamageFlavor'/>"/>
@@ -2179,7 +2203,7 @@
 	<entry name="Tyranids/ExtraInfantryArmourFlavor" value="Rozum Vulla aščadny. Navošta marnavać resursy na braniu dla vojskaŭ, jakija ŭsio adno buduć pierapracavanyja? Tolki kali ryzyka apraŭdanaja, jon układaje resursy ŭ asabliva toŭsty chityn i kostki dla svajoj faŭny."/>
 	<entry name="Tyranids/ExtraMonstrousCreatureArmour" value="<string name='Traits/ExtraMonstrousCreatureArmour'/>"/>
 	<entry name="Tyranids/ExtraMonstrousCreatureArmourDescription" value="Pavialičvaje braniu žachlivych stvareńniaŭ."/>
-	<entry name="Tyranids/ExtraMonstrousCreatureArmourFlavor" value="Spałučajučy zaćviardziełyja pancyry, pali pieraškodaŭ i prytuplenyja nervovyja kančatki, Rozum Vulla moža lohka źmianiać tryvałaść svaich bujniejšych stvareńniaŭ."/>
+	<entry name="Tyranids/ExtraMonstrousCreatureArmourFlavor" value="Spałučajučy zaćviardziełyja pancyry, pali pieraškodaŭ i prytuplenyja niervovyja kančatki, Rozum Vulla moža lohka źmianiać tryvałaść svaich bujniejšych stvareńniaŭ."/>
 	<entry name="Tyranids/FleshHooks" value="<string name='Weapons/FleshHooks'/>"/>
 	<entry name="Tyranids/FleshHooksDescription" value="Daje Vajaram Tyranidaŭ, Honaru Tyranidaŭ i Liktaram dadatkovuju zbroju dalokaha boju."/>
 	<entry name="Tyranids/FleshHooksFlavor" value="<string name='Weapons/FleshHooksFlavor'/>"/>

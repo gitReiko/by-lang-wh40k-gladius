@@ -202,6 +202,8 @@
 	<entry name="Pace3" value="Павольная"/>
 	<entry name="Pace4" value="Вельмі Павольная"/>
 	<entry name="Quests" value="Квэсты"/>
+	<entry name="Random" value="Выпадкова"/>
+	<entry name="RandomHint" value="Выпадковы варыянт будзе выбраны пры пачатку гульні."/>
 	<entry name="RegionDensity" value="Шчыльнасьць Мясцовасьці"/>
 	<entry name="RegionDensity0" value="Вельмі Нізкая"/>
 	<entry name="RegionDensity1" value="Нізкая"/>
@@ -309,6 +311,11 @@
 	<entry name="Supplement16" value="DLC Набор Націск"/>
 	<entry name="Supplement17" value="DLC Набор Лютасьць"/>
 	<entry name="Supplement18" value="DLC Набор Выкараненьне"/>
+	<entry name="Supplement19" value="DLC Набор Дэцымацыя"/>
+	<entry name="SymmetricMap" value="Сіметрычная Мапа"/>
+	<entry name="SymmetricMapHint" value="Стварае сіметрычную мясцовасьць і парныя стартавыя пазыцыі дзеля больш сумленных спаборніцкіх гульняў."/>
+	<entry name="TeamStarts" value="Камандны Старт"/>
+	<entry name="TeamStartsHint" value="Разьмяшчае гульцоў адной каманды побач, прыблізна за 8 плітак адзін ад аднаго."/>
 	<entry name="TropicalRegionDensity" value="Шчыльнасьць Трапічнай Мясцовасьці"/>
 	<entry name="TropicalRegionDensity0" value="Адсутнічае"/>
 	<entry name="TropicalRegionDensity1" value="Вельмі Нізкая"/>
